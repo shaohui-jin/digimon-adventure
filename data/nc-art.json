@@ -548,7 +548,9 @@
     "wolfmon": "art/new-century/hybrid/wolfmon.png",
     "vritramon": "art/new-century/hybrid/vritramon.png",
     "greymon": "art/new-century/adult/greymon.png",
-    "jupitermon": "art/new-century/ultimate/jupitermon.jpg"
+    "jupitermon": "art/new-century/ultimate/jupitermon.jpg",
+    "kodokugumon": "art/new-century/child/kodokugumon.png",
+    "rapidmon": "art/new-century/perfect/rapidmon.png"
   },
   "skins": {
     "bakemon": [
@@ -558,7 +560,8 @@
       "art/new-century/ultimate/bacchusmon-2.png"
     ],
     "ragna_lordmon": [
-      "art/new-century/ultimate/ragna_lordmon-2.png"
+      "art/new-century/ultimate/ragna_lordmon-2.png",
+      "art/new-century/ultimate/ragna_lordmon-3.png"
     ]
   }
 }
