@@ -1,0 +1,107 @@
+{
+  "title": "Darcmon",
+  "from": [
+    {
+      "name": "Agumon (2006 Anime Version)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Bakumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hippogriffomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Murmukusmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Labramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lucemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Patamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Plotmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Plotmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Terriermon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Angewomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Duramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hippogriffomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lady Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Piccolomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rize Greymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X5",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Silphymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Wisemon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

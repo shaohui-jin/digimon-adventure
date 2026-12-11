@@ -1,0 +1,182 @@
+{
+  "title": "Dinotigermon",
+  "from": [
+    {
+      "name": "Angewomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Anomalocarimon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Bancho Leomon‎‎",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Cannonbeemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "DORUguremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Grappu Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hisyaryumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kaiser Leomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Loader Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mamemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mametyramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megalo Growmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Monzaemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omega Shoutmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Paildramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Panjyamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Panjyamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pumpmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Raihimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Saber Leomon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Skull Baluchimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Skull Satamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Taomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Triceramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Velgrmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Were Garurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Were Garurumon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Were Garurumon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Baihumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Bancho Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Craniummon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dukemon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "JESmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lord Knightmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sleipmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

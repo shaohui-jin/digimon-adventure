@@ -1,0 +1,122 @@
+{
+  "title": "Jijimon",
+  "from": [
+    {
+      "name": "Big Mamemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Death Meramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Etemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Giromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Holy Angemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Holy Angemon: Priest Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Jyureimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mamemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Mamemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Monzaemon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Mummymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pandamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Piccolomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Superstarmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Vamdemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Were Garurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wisemon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "G-Cutemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Golem Jiji Kamemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Jiji Shoutmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Omegamon Zwart Defeat",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Seraphimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Xuanwumon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

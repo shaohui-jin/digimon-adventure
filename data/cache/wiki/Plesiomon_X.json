@@ -1,0 +1,62 @@
+{
+  "title": "Plesiomon X",
+  "from": [
+    {
+      "name": "Anomalocarimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Anomalocarimon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hisyaryumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Jazarichmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mega Seadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mega Seadramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Monzaemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Plesiomon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Rize Greymon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Omegamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sleipmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

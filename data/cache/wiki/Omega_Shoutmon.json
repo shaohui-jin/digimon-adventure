@@ -1,0 +1,167 @@
+{
+  "title": "Omega Shoutmon",
+  "from": [
+    {
+      "name": "Aero V-dramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Bulkmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "DigiXros",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rapidmon Armor",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon (King Ver.)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon + Dorulu Cannon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon + Star Sword",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X2",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X4",
+      "nc": true,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Armamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Durandamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kazuchimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Magna Kidmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omega Shoutmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omegamon Alter-B",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Omegamon Zwart",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Pile Volcamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon + Dorulu Cannon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon + Star Sword",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon DX",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon EX6",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X10",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X2",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X3",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X4",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X5",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X7",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Xros Up Omega Shoutmon (Dorulumon)",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

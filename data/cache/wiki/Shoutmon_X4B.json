@@ -1,0 +1,82 @@
+{
+  "title": "Shoutmon X4B",
+  "from": [
+    {
+      "name": "Ballistamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Beelzebumon (2010 Anime Version)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "DigiXros",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dorulumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon (Black)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon (Blue)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon (King Ver.)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X2",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X3",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X4",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon (Yellow)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Starmons",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Mugendramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X7: Superior Mode",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

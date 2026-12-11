@@ -1,0 +1,52 @@
+{
+  "title": "Death-X-Dorugoramon",
+  "from": [
+    {
+      "name": "Death-X-DORUguremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Death-X-mon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "DORUgoramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "DORUguremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Grademon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Matadrmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Rapidmon Armor",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Death-X-mon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omegamon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

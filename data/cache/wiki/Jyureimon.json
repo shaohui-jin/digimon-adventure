@@ -1,0 +1,202 @@
+{
+  "title": "Jyureimon",
+  "from": [
+    {
+      "name": "Arbormon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dinohumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ebidramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ice Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Igamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kabukimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kabuterimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kiwimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kougamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kuwagamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kyubimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Petaldramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Red Vegimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sorcerimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sunflowmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Togemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vegimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Woodmon",
+      "nc": true,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Ancient Troiamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ceresmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Darkdramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Deathmon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Demon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "El Doradimon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Gran Kuwagamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gulfmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hydramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Jijimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Jyureimon (Christmas Tree)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kuzuhamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Etemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Piemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pinochimon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Pukumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Rosemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Venom Vamdemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Xuanwumon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

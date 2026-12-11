@@ -1,0 +1,72 @@
+{
+  "title": "Tyrant Kabuterimon",
+  "from": [
+    {
+      "name": "Archnemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Atlur Kabuterimon (Blue)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Atlur Kabuterimon (Red)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Chimairamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Dagomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gran Kuwagamon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Herakle Kabuterimon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Metallife Kuwagamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Okuwamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Okuwamon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Tentomon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Tyilinmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Omegamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

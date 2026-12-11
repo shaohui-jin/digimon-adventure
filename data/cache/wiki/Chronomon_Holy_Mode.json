@@ -1,0 +1,57 @@
+{
+  "title": "Chronomon: Holy Mode",
+  "from": [
+    {
+      "name": "Butenmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Chronomon: Destroy Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sinduramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Susanoomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Taomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Valdurmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Chronomon: Destroy Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Chronomon: Destroy Mode (Robot)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shine Greymon: Burst Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Zhuqiaomon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

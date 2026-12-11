@@ -1,0 +1,137 @@
+{
+  "title": "Allomon X",
+  "from": [
+    {
+      "name": "Agumon (Black) (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Allomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Goburimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gomamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gomamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Guilmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Impmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kokuwamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Otamamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Otamamon (Red)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Otamamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Plotmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ryudamon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Hisyaryumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mametyramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mammon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megalo Growmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megalo Growmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Fantomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Orochimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Panjyamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Skull Baluchimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Triceramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vikaralamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Waru Monzaemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zudomon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

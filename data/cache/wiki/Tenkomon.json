@@ -1,0 +1,22 @@
+{
+  "title": "Tenkomon",
+  "from": [
+    {
+      "name": "Wankomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Darumamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shishimamon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

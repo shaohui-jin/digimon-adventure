@@ -1,0 +1,137 @@
+{
+  "title": "Elecmon (Violet)",
+  "from": [
+    {
+      "name": "Pyocomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Aegiomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Boarmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Bomber Nanimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Centalmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cockatrimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Geremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hookmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hyougamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ikkakumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Liamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lighdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mad Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Moosemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Numemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Red Vegimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sheepmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shima Unimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tailmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Thunderballmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tuskmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vegimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Whamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Woodmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zassoumon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

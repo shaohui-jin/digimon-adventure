@@ -1,0 +1,107 @@
+{
+  "title": "Holydramon X",
+  "from": [
+    {
+      "name": "Angewomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Angewomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Bancho Lilimon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Cannonbeemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Crys Paledramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cyberdramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "DORUguremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Garudamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hisyaryumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Holydramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mamemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Monzaemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Paildramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Panjyamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Panjyamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rize Greymon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Venusmon",
+      "nc": true,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Magnamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ulforce V-dramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

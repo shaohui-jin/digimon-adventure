@@ -1,0 +1,52 @@
+{
+  "title": "Upamon",
+  "from": [
+    {
+      "name": "Tsubumon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Agnimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Agumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gizamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gomamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Patamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sangomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Swimmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "V-mon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

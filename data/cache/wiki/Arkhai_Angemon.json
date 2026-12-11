@@ -1,0 +1,32 @@
+{
+  "title": "Arkhai Angemon",
+  "from": [
+    {
+      "name": "Birdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pidmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Dominimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hououmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Xiangpengmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

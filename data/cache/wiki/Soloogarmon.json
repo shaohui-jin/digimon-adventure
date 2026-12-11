@@ -1,0 +1,47 @@
+{
+  "title": "Soloogarmon",
+  "from": [
+    {
+      "name": "Filmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Loogamon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Loogarmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tyranomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Boltmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Callismon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Fenriloogamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rasenmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

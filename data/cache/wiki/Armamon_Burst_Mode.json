@@ -1,0 +1,16 @@
+{
+  "title": "Armamon: Burst Mode",
+  "from": [
+    {
+      "name": "Armamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Barbamon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": []
+}

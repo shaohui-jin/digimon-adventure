@@ -1,0 +1,167 @@
+{
+  "title": "Dukemon: Crimson Mode",
+  "from": [
+    {
+      "name": "Alphamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Chaos Dukemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Craniummon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "DORUmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Duftmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Dukemon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Dukemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dynasmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Examon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gankoomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Growmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Guilmon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "JESmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Lord Knightmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Majiramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mastemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Medieval Dukemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megalo Growmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megalo Growmon (Orange)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megidramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mihiramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ofanimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Saint Galgomon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Sakuyamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Sandiramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shine Greymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Sleipmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ulforce V-dramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Vajramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Vermillimon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Dukemon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "title": "Wingdramon",
+  "from": [
+    {
+      "name": "Airdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Black Growmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Coredramon (Blue)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Coredramon (Green)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Devidramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Dracomon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Fladramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Geo Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon (Blue)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "V-dramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "XV-mon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Breakdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dynasmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Examon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Holydramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mugendramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Plesiomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shine Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Slayerdramon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Ulforce V-dramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Valdurmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "War Greymon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

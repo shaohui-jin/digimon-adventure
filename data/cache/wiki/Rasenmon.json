@@ -1,0 +1,52 @@
+{
+  "title": "Rasenmon",
+  "from": [
+    {
+      "name": "Black War Greymon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Filmon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Herissmon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Rasenmon: Fury Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Soloogarmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Stiffilmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Were Garurumon",
+      "nc": true,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Rasenmon: Fury Mode",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

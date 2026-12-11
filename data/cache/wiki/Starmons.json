@@ -1,0 +1,117 @@
+{
+  "title": "Starmons",
+  "from": [
+    {
+      "name": "Pickmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Agumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Beelzebumon + Starmons",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Dorulumon + Starmons",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mad Leomon: Armed Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Rare Star Sword",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shooting Starmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon + Star Sword",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon SH",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X10",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X4",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X4B",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X4K",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X4S",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X5",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X5B",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X5S",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X6",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X7",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X7: Superior Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Star Axe",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Starmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

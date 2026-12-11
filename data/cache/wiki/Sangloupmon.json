@@ -1,0 +1,167 @@
+{
+  "title": "Sangloupmon",
+  "from": [
+    {
+      "name": "DORUmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dracumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gabumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gaomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gazimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gazimon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hagurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Herissmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Impmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lunamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Penmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Phascomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Plotmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Renamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Angewomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Archnemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Astamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cerberumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cerberumon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Death-X-DORUguremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Garummon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Grand Dracumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Lucemon: Falldown Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Matadrmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mephismon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Oleamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pajiramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Phelesmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scorpiomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Skull Baluchimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vamdemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Were Garurumon (Black)",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "title": "Ofanimon: Falldown Mode",
+  "from": [
+    {
+      "name": "Angewomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lilithmon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Nyaromon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Ofanimon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Tailmon",
+      "nc": false,
+      "label": "warp"
+    }
+  ],
+  "to": [
+    {
+      "name": "Lilithmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ofanimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ofanimon: Falldown Mode (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ordinemon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Lavorvomon",
+  "from": [
+    {
+      "name": "Vorvomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Death Meramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Flaremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lavogaritamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Master Tyranomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Volcamon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

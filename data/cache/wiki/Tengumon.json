@@ -1,0 +1,42 @@
+{
+  "title": "Tengumon",
+  "from": [
+    {
+      "name": "Griffomon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Karatenmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Oboromon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ravmon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Yatagaramon (2006 Anime Version)",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Enmamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shakamon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

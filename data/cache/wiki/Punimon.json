@@ -1,0 +1,47 @@
+{
+  "title": "Punimon",
+  "from": [
+    {
+      "name": "Digitama",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Gekomon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Grappu Leomon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Nyaromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Peti Meramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Plotmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pukamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tunomon",
+      "nc": true,
+      "label": ""
+    }
+  ]
+}

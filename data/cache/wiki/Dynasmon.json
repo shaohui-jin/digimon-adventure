@@ -1,0 +1,122 @@
+{
+  "title": "Dynasmon",
+  "from": [
+    {
+      "name": "Aero V-dramon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Astamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Blizzarmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Daipenmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Fantomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gigadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Grademon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Grappu Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hippogriffomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Knightmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Mamemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mistymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nanomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Panjyamon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Silphymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wingdramon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Dukemon: Crimson Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Dynasmon (X-Antibody)",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Imperialdramon: Paladin Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "JESmon GX",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omegamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ulforce V-dramon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

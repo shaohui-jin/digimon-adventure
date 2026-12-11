@@ -1,0 +1,137 @@
+{
+  "title": "Cerberumon X",
+  "from": [
+    {
+      "name": "Aquilamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Cerberumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cerberumon: Werewolf Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Damemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dobermon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dobermon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Garurumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Garurumon (Black)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Garurumon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gryzmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Leomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Raptordramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sangloupmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Anubimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Baihumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Barbamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Belial Vamdemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "JESmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Garurumon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Platinum Numemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sakuyamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sleipmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "War Greymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Xuanwumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zhuqiaomon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

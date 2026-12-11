@@ -1,0 +1,107 @@
+{
+  "title": "Ancient Sphinxmon",
+  "from": [
+    {
+      "name": "Cerberumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Digitamamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "DigiXros",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ex-Tyranomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gogmamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Jyagamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kaiser Leomon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Loader Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Löwemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mummymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nefertimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Paildramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Raihimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scorpiomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Skull Baluchimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Skull Satamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Triceramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Velgrmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Apocalymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Susanoomon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

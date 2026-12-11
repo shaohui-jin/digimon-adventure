@@ -1,0 +1,172 @@
+{
+  "title": "Arresterdramon",
+  "from": [
+    {
+      "name": "Bushi Agumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "DigiXros",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Guilmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gumdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Huckmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Taomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Anomalocarimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Armamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Arresterdramon: Superior Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Arresterdramon: Superior Mode (Brave Snatcher)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Baalmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Big Mamemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Duramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Hangyomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Megalo Growmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Omegamon Alter-B",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Omegamon Zwart",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Piccolomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Pumpmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Rize Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Savior Huckmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X10",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wingdramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Xros Up Arresterdramon (Astamon)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Xros Up Arresterdramon (Blossomon)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Xros Up Arresterdramon (Dobermon)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Xros Up Arresterdramon (Giga Breakdramon)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Xros Up Arresterdramon (Metal Tyranomon)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Xros Up Arresterdramon (Orgemon)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Xros Up Arresterdramon (Sagomon)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Xros Up Arresterdramon (Sparrowmon)",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

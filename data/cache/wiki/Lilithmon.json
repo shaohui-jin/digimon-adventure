@@ -1,0 +1,157 @@
+{
+  "title": "Lilithmon",
+  "from": [
+    {
+      "name": "Code Key of Lust",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Andiramon (Deva)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Angewomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Archnemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Bastemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Blossomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Digitamamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "DigiXros",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Doumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Holy Angemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lady Devimon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Lilamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lilimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lilimon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Marin Devimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Neo Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ofanimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ofanimon: Falldown Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scorpiomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shutumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Yatagaramon (2006 Anime Version)",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Belphemon: Rage Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Cendrillmon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Dark Knightmon (Lilithmon)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gattai Lilithmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Junomon: Hysteric Mode",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Lilithmon (X-Antibody)",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Majuu Lilithmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ofanimon: Falldown Mode",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Ogudomon",
+      "nc": true,
+      "label": ""
+    }
+  ]
+}

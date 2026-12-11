@@ -1,0 +1,42 @@
+{
+  "title": "Shroudmon",
+  "from": [
+    {
+      "name": "Boutmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Climbmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Divemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pistmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shootmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Tempomon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Fenriloogamon: Takemikazuchi",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

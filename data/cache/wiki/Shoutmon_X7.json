@@ -1,0 +1,16 @@
+{
+  "title": "Shoutmon X7",
+  "from": [
+    {
+      "name": "Beelzebumon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "DigiXros",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": []
+}

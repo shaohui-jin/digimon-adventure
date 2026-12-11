@@ -1,0 +1,162 @@
+{
+  "title": "Majiramon",
+  "from": [
+    {
+      "name": "Coatlmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Devidramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dokugumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Fladramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Geo Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon (2010 Anime Version)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon (Blue)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Growmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Growmon (Orange)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Hookmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Karatuki Numemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kinkakumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mikemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Siesamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "V-dramon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Baihumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Beelzebumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cthyllamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dukemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dukemon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Dukemon: Crimson Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Hououmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megidramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Qinglongmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Vikemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Xuanwumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Zhuqiaomon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

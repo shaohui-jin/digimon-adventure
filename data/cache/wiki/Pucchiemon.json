@@ -1,0 +1,87 @@
+{
+  "title": "Pucchiemon",
+  "from": [
+    {
+      "name": "Gokimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hudiemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Monodramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Petit Mamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Solarmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Stingmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Tyumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wormmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Bancho Stingmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gran Kuwagamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Imperialdramon: Dragon Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Imperialdramon: Paladin Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lilimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Meicrackmon: Vicious Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Phelesmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

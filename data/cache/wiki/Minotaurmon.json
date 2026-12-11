@@ -1,0 +1,147 @@
+{
+  "title": "Minotaurmon",
+  "from": [
+    {
+      "name": "Armadimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Evilmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gabumon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Goburimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gottsumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Junkmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Leomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lopmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Orgemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Piyomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shamamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Terriermon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "V-mon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Callismon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cyberdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Etemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Grappu Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Loader Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Locomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Lucemon: Falldown Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mammon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mummymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Piemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Rebellimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Triceramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vajramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Vikemon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

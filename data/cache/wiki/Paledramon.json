@@ -1,0 +1,67 @@
+{
+  "title": "Paledramon",
+  "from": [
+    {
+      "name": "Blucomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Crescemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Crys Paledramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cyberdramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "DORUguremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Frozomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hisyaryumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mammon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Panjyamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pumpmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rize Greymon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

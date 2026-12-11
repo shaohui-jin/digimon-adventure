@@ -1,0 +1,172 @@
+{
+  "title": "Astamon",
+  "from": [
+    {
+      "name": "Chackmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gryzmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gururumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Icemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Knight Chessmon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mad Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mojyamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Porcupamon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Psychemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sangloupmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shadramon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Ancient Megatheriumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Beelzebumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Belphemon: Rage Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Belphemon: Sleep Mode",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Dynasmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Fros Velgrmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Grand Dracumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Heavy Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Magna Kidmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Megidramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Olegmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Plutomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Quartzmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Saber Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Venom Vamdemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Xros Up Arresterdramon (Astamon)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Xros Up Astamon (Cerberumon)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Xros Up Astamon (Triceramon)",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

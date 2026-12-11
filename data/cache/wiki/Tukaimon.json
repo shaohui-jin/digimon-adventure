@@ -1,0 +1,192 @@
+{
+  "title": "Tukaimon",
+  "from": [
+    {
+      "name": "Kuramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pagumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Peti Meramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tokomon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Tsumemon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Airdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Bakemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Black Tailmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Bullmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cyclomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Death-X-DORUgamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Devidramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Drimogemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Garurumon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Geremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Holsmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ice Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Igamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Moosemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Numemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Orgemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Owlmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pidmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pipismon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Platinum Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rinkmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Saberdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sethmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Soulmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tankmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tocanmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wendimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Witchmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Wizarmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Youkomon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

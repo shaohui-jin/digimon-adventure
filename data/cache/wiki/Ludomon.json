@@ -1,0 +1,42 @@
+{
+  "title": "Ludomon",
+  "from": [
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kakkinmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sakuttomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Black Tailmon Uver.",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Reppamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tia Ludomon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

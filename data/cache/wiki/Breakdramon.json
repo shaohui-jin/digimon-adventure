@@ -1,0 +1,72 @@
+{
+  "title": "Breakdramon",
+  "from": [
+    {
+      "name": "DORUguremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Groundramon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Megalo Growmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megalo Growmon (Orange)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megalo Growmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Tyranomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Savior Huckmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Triceramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wingdramon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Examon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Examon (X-Antibody)",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Zeed Millenniumon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

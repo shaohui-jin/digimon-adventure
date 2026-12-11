@@ -1,0 +1,72 @@
+{
+  "title": "Catch Mamemon",
+  "from": [
+    {
+      "name": "Galgomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Geremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Grottemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Guardromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mamemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Platinum Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Starmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Justimon: Blitz Arm",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mamemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Garurumon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pinochimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Platinum Numemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Prince Mamemon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

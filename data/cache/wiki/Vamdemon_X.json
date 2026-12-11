@@ -1,0 +1,57 @@
+{
+  "title": "Vamdemon X",
+  "from": [
+    {
+      "name": "Filmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Numemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Orgemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vamdemon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Belial Vamdemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Chaosdramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cherubimon (Vice) (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dark Knightmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Piranimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Prince Mamemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

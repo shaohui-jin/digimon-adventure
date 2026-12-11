@@ -1,0 +1,277 @@
+{
+  "title": "Doruguremon",
+  "from": [
+    {
+      "name": "Cyclomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Death-X-DORUgamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "DORUgamon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "DORUmon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Drimogemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Garurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Garurumon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Garurumon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon (2010 Anime Version)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon (Blue)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Growmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kuwagamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Leomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Leomon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Lynxmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Nise Drimogemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Omekamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Paledramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Raptordramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Reppamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rhinomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rhinomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Siesamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Togemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tyranomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Waspmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wizarmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "XV-mon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Alphamon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Alphamon: Ouryuken",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Bolgmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Boltmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Breakdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Death-X-DORUgoramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Death-X-DORUguremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Death-X-mon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dinotigermon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "DORUgoramon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Examon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gaioumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gaioumon: Itto Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Giga Seadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Grandis Kuwagamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Griffomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Holydramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Garurumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Metal Seadramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Plesiomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Saber Leomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Sleipmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Spinomon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

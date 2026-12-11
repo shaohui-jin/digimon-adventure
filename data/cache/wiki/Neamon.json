@@ -1,0 +1,91 @@
+{
+  "title": "Neamon",
+  "from": [],
+  "to": [
+    {
+      "name": "Angemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Clockmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Depthmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dogmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Garurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gesomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gladimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ice Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kyubimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kyubimon (Silver)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Maildramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Manbomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Opossummon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Orgemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Stingmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Togemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Witchmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

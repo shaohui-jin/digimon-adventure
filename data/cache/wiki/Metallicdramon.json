@@ -1,0 +1,57 @@
+{
+  "title": "Metallicdramon",
+  "from": [
+    {
+      "name": "Jazarichmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mamemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Yatagaramon (2006 Anime Version)",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Craniummon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dynasmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Examon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Magnamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sleipmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ulforce V-dramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

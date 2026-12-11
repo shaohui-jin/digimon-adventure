@@ -1,0 +1,37 @@
+{
+  "title": "Megidramon X",
+  "from": [
+    {
+      "name": "Megalo Growmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megalo Growmon (Orange)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megalo Growmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Tyranomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megidramon",
+      "nc": true,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Dukemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

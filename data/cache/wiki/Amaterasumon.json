@@ -1,0 +1,32 @@
+{
+  "title": "Amaterasumon",
+  "from": [
+    {
+      "name": "Darumamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Marin Bullmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Oboromon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shishimamon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Enmamon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

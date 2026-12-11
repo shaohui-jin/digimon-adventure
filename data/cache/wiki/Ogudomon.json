@@ -1,0 +1,42 @@
+{
+  "title": "Ogudomon",
+  "from": [
+    {
+      "name": "Beelzebumon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Beelzebumon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Belphemon: Rage Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Demon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Fusion between the Seven Great Demon Lords",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lilithmon",
+      "nc": true,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Ogudomon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

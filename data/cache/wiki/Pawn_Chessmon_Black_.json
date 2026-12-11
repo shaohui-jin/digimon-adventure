@@ -1,0 +1,67 @@
+{
+  "title": "Pawn Chessmon (Black)",
+  "from": [
+    {
+      "name": "Budmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Caprimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Koromon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Guardromon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Hookmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Knight Chessmon (Black)",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Knight Chessmon (White)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Platinum Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Revolmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rook Chessmon (Black)",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Starmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wizarmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

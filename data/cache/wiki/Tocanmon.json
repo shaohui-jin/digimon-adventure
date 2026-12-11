@@ -1,0 +1,52 @@
+{
+  "title": "Tocanmon",
+  "from": [
+    {
+      "name": "Falcomon (2006 Anime Version)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hawkmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Penmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tukaimon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Devitamamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Griffomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Holsmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X7: Superior Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Taomon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

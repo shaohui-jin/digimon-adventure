@@ -1,0 +1,127 @@
+{
+  "title": "Waspmon",
+  "from": [
+    {
+      "name": "DORUmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Funbeemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hagurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hagurumon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kokuwamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lalamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Morphomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ryudamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tentomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wormmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Atlur Kabuterimon (Blue)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Atlur Kabuterimon (Red)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cannonbeemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "DORUguremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Garudamon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Grademon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hisyaryumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mamemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Fantomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mugendramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Okuwamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rapidmon Perfect",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tankdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tiger Vespamon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

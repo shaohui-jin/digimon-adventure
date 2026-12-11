@@ -1,0 +1,81 @@
+{
+  "title": "Armagemon",
+  "from": [
+    {
+      "name": "Chimairamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Chrysalimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Diablomon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Gundramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Infermon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Keramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Kuramon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Leviamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megidramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Seadramon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Metal Tyranomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mugendramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mummymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Piemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Silphymon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": []
+}

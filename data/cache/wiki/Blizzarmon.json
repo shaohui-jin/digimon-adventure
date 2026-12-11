@@ -1,0 +1,87 @@
+{
+  "title": "Blizzarmon",
+  "from": [
+    {
+      "name": "Chackmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Gryzmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Himi Tomoki",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Icemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Kanbara Takuya",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mojyamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Orimoto Izumi",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Ancient Megatheriumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Chackmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Daipenmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Dynasmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Fros Velgrmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Magna Garurumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Olegmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vritramon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

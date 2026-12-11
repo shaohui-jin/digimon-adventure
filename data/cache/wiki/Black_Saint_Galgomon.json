@@ -1,0 +1,67 @@
+{
+  "title": "Black Saint Galgomon",
+  "from": [
+    {
+      "name": "Bastemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Bishop Chessmon (White)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Black Rapidmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gigadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Tyranomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Tyranomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rapidmon Perfect",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rook Chessmon (Black)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Saint Galgomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Dukemon: Crimson Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Saint Galgomon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

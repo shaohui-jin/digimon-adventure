@@ -1,0 +1,357 @@
+{
+  "title": "Digitamamon",
+  "from": [
+    {
+      "name": "Black Tailmon Uver.",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Buraimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Burgamon Adult",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cockatrimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Digitama",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dogmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Fladramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Flymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gaogamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Garurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gawappamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Geo Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Growmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hover Espimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Karatuki Numemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lighdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mojyamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mori Shellmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Musyamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nanimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nise Drimogemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Numemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Octmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Orgemon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Publimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Reppamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Revolmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Starmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tia Ludomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Tuskmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "V-dramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Vegimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wizarmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "XV-mon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Ancient Sphinxmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Bacchusmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Belphemon: Sleep Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Boltmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Bryweludramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Burpmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Deathmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Deathmon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Diablomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Dukemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gankoomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Griffomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gulfmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Imperialdramon: Dragon Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Imperialdramon: Dragon Mode (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Imperialdramon: Fighter Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "King Etemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lampmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Leviamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lilithmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Magnamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Marin Angemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Garurumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Metal Seadramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Minervamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Piemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pinochimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Plesiomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Plutomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Prince Mamemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Saber Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Saint Galgomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X7: Superior Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Titamon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Ulforce V-dramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zanbamon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

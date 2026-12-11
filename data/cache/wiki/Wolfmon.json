@@ -1,0 +1,172 @@
+{
+  "title": "Wolfmon",
+  "from": [
+    {
+      "name": "Gabumon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Garummon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Garurumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Hopmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kanbara Takuya",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Kimura Kouichi",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Kudamon (2006 Anime Version)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Minamoto Kouji",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Poromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shibayama Junpei",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Strabimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tokomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "V-mon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Ancient Garurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Beowolfmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Calamaramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Eosmon (Adult)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gargomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Garummon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Geo Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Justimon: Blitz Arm",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Knightmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Magna Garurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Parasaurmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Petermon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X3",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sirenmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Splashmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Susanoomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vritramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Were Garurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "XV-mon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

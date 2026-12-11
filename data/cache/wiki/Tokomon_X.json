@@ -1,0 +1,47 @@
+{
+  "title": "Tokomon X",
+  "from": [
+    {
+      "name": "Puttimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tokomon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Agumon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dracomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gabumon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Herissmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Renamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sistermon Blanc",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

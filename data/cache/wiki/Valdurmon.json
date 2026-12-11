@@ -1,0 +1,152 @@
+{
+  "title": "Valdurmon",
+  "from": [
+    {
+      "name": "Ancient Irismon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Delumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Falcomon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Garudamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Garudamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hippogriffomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hououmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Karatenmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lilimon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lucemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mamemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Greymon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Paildramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Silphymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Sinduramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Skull Baluchimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tyilinmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Valkyrimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Were Garurumon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wingdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Yatagaramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Yatagaramon (2006 Anime Version)",
+      "nc": true,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Chaosmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Chaosmon: Valdur Arm",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Chronomon: Holy Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Dukemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ravmon: Burst Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ulforce V-dramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ultimate Chaosmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

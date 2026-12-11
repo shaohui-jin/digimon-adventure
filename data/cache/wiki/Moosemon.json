@@ -1,0 +1,82 @@
+{
+  "title": "Moosemon",
+  "from": [
+    {
+      "name": "Blucomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Elecmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Elecmon (Violet)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gaomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gazimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gazimon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hawkmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lopmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Psychemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tukaimon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Crescemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Crys Paledramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Daipenmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mammon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Panjyamon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

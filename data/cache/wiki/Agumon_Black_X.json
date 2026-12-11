@@ -1,0 +1,77 @@
+{
+  "title": "Agumon (Black) X",
+  "from": [
+    {
+      "name": "Agumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Agumon (2006 Anime Version)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Agumon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Koromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Yarmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Allomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dark Tyranomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Geo Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon (Blue)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kuwagamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Numemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "title": "Rare Raremon",
+  "from": [
+    {
+      "name": "Black Tailmon Uver.",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Hover Espimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Raremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Reppamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tia Ludomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Bryweludramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Deathmon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Devitamamon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

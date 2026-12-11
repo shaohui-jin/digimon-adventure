@@ -1,0 +1,142 @@
+{
+  "title": "Bolgmon",
+  "from": [
+    {
+      "name": "Blade Kuwagamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Blitzmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cerberumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cyberdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Delumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kabuterimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kimura Kouichi",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mercuremon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Minamoto Kouji",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Piccolomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pumpmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shibayama Junpei",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tankmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Thunderballmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tyilinmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Ancient Beatmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ancient Wisemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Atlur Kabuterimon (Blue)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Blitzmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Grandis Kuwagamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Magna Garurumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mugendramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Murmukusmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Rhino Kabuterimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Saint Galgomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vritramon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Betsumon",
+  "from": [
+    {
+      "name": "Black Tailmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mikemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tailmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tailmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": []
+}

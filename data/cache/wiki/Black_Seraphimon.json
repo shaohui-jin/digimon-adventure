@@ -1,0 +1,42 @@
+{
+  "title": "Black Seraphimon",
+  "from": [
+    {
+      "name": "Ancient Wisemon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Holy Angemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Holy Angemon: Priest Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mercuremon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Sephirothmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Seraphimon",
+      "nc": true,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Demon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

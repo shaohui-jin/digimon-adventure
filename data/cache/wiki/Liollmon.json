@@ -1,0 +1,97 @@
+{
+  "title": "Liollmon",
+  "from": [
+    {
+      "name": "Frimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kyaromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Boarmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Centalmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Coelamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cougarmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "DORUgamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kyubimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Liamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Löwemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mad Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pegasmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Revolmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sealsdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wizarmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

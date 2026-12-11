@@ -1,0 +1,122 @@
+{
+  "title": "Digmon",
+  "from": [
+    {
+      "name": "Armadimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Drimogemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sunarizamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tentomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Ankylomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Atlur Kabuterimon (Blue)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Atlur Kabuterimon (Red)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Giromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gogmamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Holy Angemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Jyagamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Magnamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Magnamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mega Seadramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mummymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Okuwamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Paildramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scorpiomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Triceramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Volcamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vulturemon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

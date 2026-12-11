@@ -1,0 +1,102 @@
+{
+  "title": "Death-X-Dorugamon",
+  "from": [
+    {
+      "name": "Agumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Agumon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Agumon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Digitama",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "DORUgamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "DORUmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dracumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Guilmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Guilmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pico Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ryudamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tukaimon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Andromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Death-X-DORUguremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "DORUguremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mega Seadramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Greymon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Tyranomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Okuwamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

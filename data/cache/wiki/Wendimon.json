@@ -1,0 +1,167 @@
+{
+  "title": "Wendimon",
+  "from": [
+    {
+      "name": "DORUmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gazimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gazimon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gizamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Goburimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Keramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Labramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lopmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lopmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Phascomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Strabimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Terriermon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Terriermon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Terriermon Assistant",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tukaimon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Algomon (Perfect)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Andiramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Andiramon (Deva)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Archnemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Bastemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Black Rapidmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Death Meramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Maildramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Makuramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Marin Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Master Tyranomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mephismon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pajiramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Rapidmon Perfect",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shawujinmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sinduramon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

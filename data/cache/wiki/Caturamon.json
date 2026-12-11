@@ -1,0 +1,187 @@
+{
+  "title": "Caturamon",
+  "from": [
+    {
+      "name": "Boarmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dobermon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dobermon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dokugumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Fangmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Garurumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Garurumon (Black)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Garurumon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Goatmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gryzmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ice Devimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Knight Chessmon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Knight Chessmon (White)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kyubimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lighdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lynxmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Monodramon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Numemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Opossummon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Siesamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Youkomon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Baihumon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Beelzebumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Chaosdramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Hi Andromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Justimon: Critical Arm",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kuzuhamon: Miko Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Metal Garurumon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Parasimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Qinglongmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Saber Leomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Sakuyamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Sakuyamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Xuanwumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Zhuqiaomon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

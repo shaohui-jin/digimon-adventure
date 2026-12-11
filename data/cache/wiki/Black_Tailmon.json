@@ -1,0 +1,192 @@
+{
+  "title": "Black Tailmon",
+  "from": [
+    {
+      "name": "Bakumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Floramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gabumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gabumon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gabumon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gaomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gazimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Impmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lopmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Patamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pico Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Piyomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Plotmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Plotmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Psychemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Renamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Terriermon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tukaimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tyumon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Andiramon (Deva)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Bastemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Beel Starmon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Betsumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Black Tailmon Uver.",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cyberdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dark Superstarmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Death Meramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Holy Angemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Knightmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lady Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Meicrackmon: Vicious Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nefertimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Neo Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pandamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Skull Baluchimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Waru Monzaemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Were Garurumon (Black)",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

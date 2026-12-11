@@ -1,0 +1,72 @@
+{
+  "title": "Kokabuterimon",
+  "from": [
+    {
+      "name": "Caprimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Frimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mochimon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Aquilamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Blade Kuwagamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Blitzmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hanumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hudiemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kabuterimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kuwagamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Revolmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Thunderballmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

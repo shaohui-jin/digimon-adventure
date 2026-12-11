@@ -1,0 +1,177 @@
+{
+  "title": "Metal Etemon",
+  "from": [
+    {
+      "name": "Andromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Angewomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Black King Numemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Chimairamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dagomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Etemon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Etemon Chaos",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Garudamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gerbemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Giromon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Great King Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Holy Angemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Insekimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Loader Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Greymon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metallife Kuwagamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Monzaemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nanomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Okuwamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Okuwamon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Orochimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rapidmon Perfect",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Skull Knightmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Tonosama Gekomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Triceramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Volcamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Volcdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Waru Monzaemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Waru Seadramon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "King Etemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omegamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omegamon Alter-B",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Seiten Gokuwmon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Tlalocmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

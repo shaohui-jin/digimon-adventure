@@ -1,0 +1,47 @@
+{
+  "title": "Babydmon",
+  "from": [
+    {
+      "name": "Petitmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Agumon (2006 Anime Version)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Agumon Hakase",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dracomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gumdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Huckmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Otamamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Seadramon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

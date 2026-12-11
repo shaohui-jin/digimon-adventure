@@ -1,0 +1,77 @@
+{
+  "title": "Deathmon (Black)",
+  "from": [
+    {
+      "name": "Chimairamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Cyberdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Deathmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Digitamamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Etemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Fantomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lady Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Manticoremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nanomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Piccolomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ponchomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Raiji Ludomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Rare Raremon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Hadesmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "title": "Swanmon",
+  "from": [
+    {
+      "name": "Betamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Betamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hawkmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Muchomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Patamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Penmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Piyomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Plotmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Plotmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tailmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tailmon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Etemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Holy Angemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Makuramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sinduramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Superstarmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

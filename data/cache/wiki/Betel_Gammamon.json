@@ -1,0 +1,97 @@
+{
+  "title": "Betel Gammamon",
+  "from": [
+    {
+      "name": "Agumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Bokomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gammamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Bombermon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Brachimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Canoweissmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Chimairamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Fumamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ghilliedhumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kaus Gammamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Greymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Metal Mamemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Regulusmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tankdramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Zanmetsumon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

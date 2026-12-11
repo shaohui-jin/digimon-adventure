@@ -1,0 +1,122 @@
+{
+  "title": "Garummon",
+  "from": [
+    {
+      "name": "Bao Huckmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Chackmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dobermon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ebidramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gabumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Growmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gryzmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Kanbara Takuya",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Kimura Kouichi",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Minamoto Kouji",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ranamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Sangloupmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shibayama Junpei",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Wolfmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Zubaeagermon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Ancient Garurumon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Ancient Mermaimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Magna Garurumon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Mugendramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vritramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Were Garurumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Wolfmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

@@ -1,0 +1,367 @@
+{
+  "title": "Mega Seadramon",
+  "from": [
+    {
+      "name": "Airdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Coelamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Coredramon (Blue)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Coredramon (Green)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Devidramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Digmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ebidramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gaogamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Garurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gawappamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gekomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Geo Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gesomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ginryumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gold V-dramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Growmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ikkakumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kabuterimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Karatuki Numemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Monodramon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Peckmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Octmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Reppamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rukamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Seadramon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Shellmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Stingmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Submarimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tesla Jellymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Tobiumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Tuskmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tylomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "V-dramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Whamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Woodmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Aegisdramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Apocalymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Black War Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Boltmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Demon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "DORUgoramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Giga Seadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Griffomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Holydramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Jumbo Gamemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Leviamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Marin Angemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mega Seadramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Garurumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Metal Piranimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Seadramon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Mirage Gaogamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mugendramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Neptunemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ouryumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Piemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Plesiomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Plesiomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pukumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ravmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Regalecusmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Saber Leomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Seraphimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shine Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sleipmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Suijinmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Surfimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Victory Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "War Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "War Greymon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

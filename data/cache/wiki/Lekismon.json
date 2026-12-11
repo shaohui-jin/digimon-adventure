@@ -1,0 +1,232 @@
+{
+  "title": "Lekismon",
+  "from": [
+    {
+      "name": "Gaomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lopmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Lunamon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Patamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pico Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Renamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sistermon Blanc",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Terriermon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Yuki Agumon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Aero V-dramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Andiramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Andiramon (Deva)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Andromon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Anomalocarimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Asuramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Bastemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Beowolfmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Big Mamemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Crescemon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Cyberdramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Dagomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Dark Knightmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Duramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Fantomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Garudamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gerbemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Grappu Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Groundramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Hangyomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Jyagamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Lady Devimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mach Gaogamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megadramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Metal Mamemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Piccolomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Pumpmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Rize Greymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Savior Huckmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Taomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tonosama Gekomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Vamdemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Waru Monzaemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Waru Seadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Were Garurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Whamon Perfect",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

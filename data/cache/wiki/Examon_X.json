@@ -1,0 +1,36 @@
+{
+  "title": "Examon X",
+  "from": [
+    {
+      "name": "Breakdramon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "EBEmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Examon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Goddramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metallicdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Slayerdramon",
+      "nc": true,
+      "label": "jogress"
+    }
+  ],
+  "to": []
+}

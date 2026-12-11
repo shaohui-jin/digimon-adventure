@@ -1,0 +1,57 @@
+{
+  "title": "Archelomon",
+  "from": [
+    {
+      "name": "Armadimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ganimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ganimon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gizamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Muchomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shakomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shakomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wormmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Hangyomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Zudomon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

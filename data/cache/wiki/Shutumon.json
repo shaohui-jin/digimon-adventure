@@ -1,0 +1,107 @@
+{
+  "title": "Shutumon",
+  "from": [
+    {
+      "name": "Arbormon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Cockatrimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Fairimon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Hawkmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Himi Tomoki",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Kanbara Takuya",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Orimoto Izumi",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zassoumon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Ancient Irismon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ancient Troiamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Fairimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Griffomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Jet Silphymon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Junomon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Lilithmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lord Knightmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lotusmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Magna Garurumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Vritramon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

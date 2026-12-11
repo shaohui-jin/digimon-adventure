@@ -1,0 +1,67 @@
+{
+  "title": "Gankoomon",
+  "from": [
+    {
+      "name": "Blue Meramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Death Meramon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Digitamamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mach Gaogamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Panjyamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Savior Huckmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Superstarmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Volcamon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Dukemon: Crimson Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gankoomon (X-Antibody)",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Imperialdramon: Paladin Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "JESmon GX",
+      "nc": true,
+      "label": ""
+    }
+  ]
+}

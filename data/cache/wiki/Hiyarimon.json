@@ -1,0 +1,32 @@
+{
+  "title": "Hiyarimon",
+  "from": [
+    {
+      "name": "Yukimi Botamon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Bearmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Blucomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Penmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Snow Goburimon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

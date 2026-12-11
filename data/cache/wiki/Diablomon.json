@@ -1,0 +1,137 @@
+{
+  "title": "Diablomon",
+  "from": [
+    {
+      "name": "Andiramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Andiramon (Deva)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Arkadimon Perfect",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Black War Greymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Chrysalimon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Digitamamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gigadramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gran Kuwagamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Indaramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Infermon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Keramon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Lady Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Marin Devimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Metal Greymon (Virus)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nanomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Okuwamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pajiramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sandiramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Skull Satamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vamdemon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Ancient Greymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Armagemon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Beelzebumon: Blast Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Chaos Dukemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Diablomon (X-Antibody)",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Quartzmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

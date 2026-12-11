@@ -1,0 +1,267 @@
+{
+  "title": "Gaomon",
+  "from": [
+    {
+      "name": "Budmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dodomon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gummymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Koromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nyaromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pinamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tunomon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Wanyamon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Angemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Aquilamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Baboongamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Black Gaogamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Black Tailmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Centalmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Firamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Galgomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gaogamon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Garurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gawappamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Geo Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gokimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gold Numemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gururumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ikkakumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Karatuki Numemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Knight Chessmon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kyubimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lekismon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mach Gaogamon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Manbomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mirage Gaogamon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Mirage Gaogamon: Burst Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Moosemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nanimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Numemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Orgemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Peckmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pegasmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Reppamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sangloupmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shima Unimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Siesamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Soulmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Strikedramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sunflowmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Togemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Turuiemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Unimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vegimon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

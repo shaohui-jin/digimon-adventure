@@ -1,0 +1,42 @@
+{
+  "title": "Mokumon",
+  "from": [
+    {
+      "name": "Digitama",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Caprimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Koromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Peti Meramon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Sunmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Yarmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Wizarmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

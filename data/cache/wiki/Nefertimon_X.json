@@ -1,0 +1,132 @@
+{
+  "title": "Nefertimon X",
+  "from": [
+    {
+      "name": "Bakumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gabumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gabumon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gabumon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Herissmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nefertimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Patamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Plotmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Plotmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Psychemon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Angewomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Bastemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Etemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Hippogriffomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Insekimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Knightmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Lilamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mametyramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mega Seadramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mephismon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mermaimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scorpiomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shakkoumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Silphymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Taomon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "title": "Volto Bautamon",
+  "from": [
+    {
+      "name": "Archnemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Marin Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Piemon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Vamdemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Venom Vamdemon",
+      "nc": true,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Voltobautamon (Fusion)",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

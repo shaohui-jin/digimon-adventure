@@ -1,0 +1,32 @@
+{
+  "title": "Ryugumon",
+  "from": [
+    {
+      "name": "Karakurumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Marin Bullmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sekkamon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Ariemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Enmamon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

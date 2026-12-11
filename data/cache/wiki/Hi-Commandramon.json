@@ -1,0 +1,47 @@
+{
+  "title": "Hi-Commandramon",
+  "from": [
+    {
+      "name": "Commandramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hagurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kokuwamon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Cargodramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megadramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mugendramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Orochimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tankdramon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

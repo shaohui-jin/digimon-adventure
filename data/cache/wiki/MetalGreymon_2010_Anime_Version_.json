@@ -1,0 +1,137 @@
+{
+  "title": "MetalGreymon (2010 Anime Version)",
+  "from": [
+    {
+      "name": "Ballistamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "DigiXros",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon (2010 Anime Version)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Greymon (Ash)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Greymon (Orange)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Machmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mail Birdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Raremon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Blitz Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Chaosdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Decker Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gaioumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Grand Locomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Grey Knightsmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Heavy Leomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Metal Greymon (Virus) (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Greymon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Greymon + Cyber Launcher",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Greymon: Alterous Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mugendramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Neo Vamdemon Darkness Mode (Metal Greymon)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Rampage Greymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X3GM",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X7: Superior Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "War Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zeke Greymon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

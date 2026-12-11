@@ -1,0 +1,152 @@
+{
+  "title": "Saberdramon",
+  "from": [
+    {
+      "name": "Agumon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Candmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Dot Falcomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Falcomon (2006 Anime Version)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gabumon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ghostmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Impmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Muchomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Penmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pico Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Piyomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tukaimon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Baalmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Cyberdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cyberdramon (2010 Anime Version)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Fantomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Garudamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hippogriffomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Jokermon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Karatenmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lady Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Okuwamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Parrotmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pumpmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Vamdemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Velgrmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Waru Seadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Yatagaramon (2006 Anime Version)",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

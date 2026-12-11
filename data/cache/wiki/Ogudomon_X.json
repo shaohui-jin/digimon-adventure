@@ -1,0 +1,26 @@
+{
+  "title": "Ogudomon X",
+  "from": [
+    {
+      "name": "Beelzebumon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Demon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Diablomon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ogudomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": []
+}

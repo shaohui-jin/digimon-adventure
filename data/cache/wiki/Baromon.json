@@ -1,0 +1,42 @@
+{
+  "title": "Baromon",
+  "from": [
+    {
+      "name": "Goburimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Labramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lopmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Patamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Phascomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Mephismon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zudomon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

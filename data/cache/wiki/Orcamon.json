@@ -1,0 +1,47 @@
+{
+  "title": "Orcamon",
+  "from": [
+    {
+      "name": "Gomamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gomamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hawkmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Penmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Renamon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Bastemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Marin Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mermaimon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

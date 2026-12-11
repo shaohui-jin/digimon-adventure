@@ -1,0 +1,117 @@
+{
+  "title": "Z'd Garurumon",
+  "from": [
+    {
+      "name": "Black Mach Gaogamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Botamon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Cerberumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Crescemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gaogamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Garurumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gigadramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mach Gaogamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mammon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megadramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Metal Garurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pandamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Piccolomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rhinomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Were Garurumon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Were Garurumon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Were Garurumon: Sagittarius Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Yaeger Dorulumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Yuramon",
+      "nc": false,
+      "label": "warp"
+    }
+  ],
+  "to": [
+    {
+      "name": "Loader Leomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Omegamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Omegamon Zwart Defeat",
+      "nc": true,
+      "label": "jogress"
+    }
+  ]
+}

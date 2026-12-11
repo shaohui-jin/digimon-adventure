@@ -1,0 +1,157 @@
+{
+  "title": "Fugamon",
+  "from": [
+    {
+      "name": "Agumon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gabumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gabumon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gabumon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Goburimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hanimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Impmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Muchomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Palmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Palmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Piyomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Renamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shamamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Toy Agumon (Black)",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Black Megalo Growmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Etemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Garudamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Grappu Leomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Karatenmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mach Gaogamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Marin Bullmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Matadrmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mummymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Oboromon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Okuwamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Orgemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Skull Satamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Volcamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Were Garurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Were Garurumon (Black)",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

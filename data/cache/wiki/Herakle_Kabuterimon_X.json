@@ -1,0 +1,42 @@
+{
+  "title": "Herakle Kabuterimon X",
+  "from": [
+    {
+      "name": "Atlur Kabuterimon (Blue)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Atlur Kabuterimon (Red)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Herakle Kabuterimon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Metallife Kuwagamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Okuwamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Okuwamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Tyrant Kabuterimon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

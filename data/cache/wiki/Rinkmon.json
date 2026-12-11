@@ -1,0 +1,97 @@
+{
+  "title": "Rinkmon",
+  "from": [
+    {
+      "name": "Clear Agumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Guilmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Guilmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hagurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hagurumon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hawkmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Kokuwamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kokuwamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pico Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Renamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Terriermon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tukaimon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Andromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Bastemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Chimairamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cyberdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Mamemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Taomon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

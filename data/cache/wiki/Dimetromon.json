@@ -1,0 +1,17 @@
+{
+  "title": "Dimetromon",
+  "from": [
+    {
+      "name": "Elizamon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Lamiamon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

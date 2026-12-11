@@ -1,0 +1,227 @@
+{
+  "title": "Grademon",
+  "from": [
+    {
+      "name": "Black Growmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Buraimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Cyclomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dinohumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "DORUgamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ginryumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Grademon (Vice)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Guardromon (Gold)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Leomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Meramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Musyamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omekamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pegasmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Raptordramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Seadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Seadramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Siesamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tailmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Waspmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zubaeagermon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Death-X-DORUgoramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "DORUgoramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Duftmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Dukemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Durandamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dynasmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "EBEmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gaioumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Giga Seadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Goddramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Grademon (Vice)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Grandis Kuwagamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Justimon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Piranimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Noble Pumpmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omegamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ouryumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sleipmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tiger Vespamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ulforce V-dramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ulforce V-dramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Victory Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "War Greymon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

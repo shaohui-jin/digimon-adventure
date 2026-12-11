@@ -1,0 +1,37 @@
+{
+  "title": "Baboongamon",
+  "from": [
+    {
+      "name": "Agnimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gaomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sunarizamon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Gogmamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Jewelbeemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mach Gaogamon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

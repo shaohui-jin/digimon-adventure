@@ -1,0 +1,117 @@
+{
+  "title": "Bomber Nanimon",
+  "from": [
+    {
+      "name": "Elecmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Elecmon (Violet)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gottsumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Huckmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hagurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Impmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Keramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lopmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mushmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Psychemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Solarmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tentomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tyumon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Ancient Volcamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Asuramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Giromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Insekimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mephismon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Mamemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nanomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Volcamon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

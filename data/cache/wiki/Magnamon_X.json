@@ -1,0 +1,107 @@
+{
+  "title": "Magnamon X",
+  "from": [
+    {
+      "name": "Cannonbeemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hexeblaumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Holydramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kudamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kudamon (2006 Anime Version)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Magnamon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Magnamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metallicdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rapidmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tiger Vespamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "V-mon",
+      "nc": false,
+      "label": "warp"
+    }
+  ],
+  "to": [
+    {
+      "name": "Garudamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Imperialdramon: Paladin Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "JESmon GX",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Knightmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Magna Garurumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Magnamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Magnamon (X-Antibody) (Gold Digizoid Mode)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Paildramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Volcamon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

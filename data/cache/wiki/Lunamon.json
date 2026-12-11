@@ -1,0 +1,107 @@
+{
+  "title": "Lunamon",
+  "from": [
+    {
+      "name": "Moonmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nyaromon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Pukamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wanyamon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Coredramon (Blue)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Culumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Dianamon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Gaogamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Garurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hyougamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Icemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lekismon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Mad Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sangloupmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sistermon Ciel",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sistermon Noir",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sorcerimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tailmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tylomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Yukidarumon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

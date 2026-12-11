@@ -1,0 +1,112 @@
+{
+  "title": "Chaos Dukemon",
+  "from": [
+    {
+      "name": "Andiramon (Deva)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Atlur Kabuterimon (Red)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Black Growmon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Black Megalo Growmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Death-X-DORUguremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Diablomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Dukemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Knightmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megalo Growmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megalo Growmon (Orange)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megalo Growmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megidramon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Mistymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shakkoumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Venom Vamdemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Wisemon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Chaos Dukemon Core",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Dukemon: Crimson Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gallantmon Chaos Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megidramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omegamon Alter-B",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "title": "Gabumon X",
+  "from": [
+    {
+      "name": "Gabumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gabumon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tokomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tunomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Angemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Black Tailmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Boarmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Bullmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Centalmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Damemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dark Lizamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dobermon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dokugumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "DORUgamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Fangmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Fugamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gaogamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Garurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Garurumon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Garurumon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Geo Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gorimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gururumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hanumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Igamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kabuterimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kenkimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Kyubimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kyubimon (Silver)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Leomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lighdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mikemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nefertimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nefertimon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Opossummon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pegasmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Reppamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rhinomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Snimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Stingmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Strikedramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tailmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tailmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Turuiemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tobucatmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tylomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "V-dramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vegimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wizarmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "XV-mon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Yukidarumon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

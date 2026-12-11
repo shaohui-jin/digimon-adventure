@@ -1,0 +1,72 @@
+{
+  "title": "Bulkmon",
+  "from": [
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pulsemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Boutmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Climbmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Divemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metallife Kuwagamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omega Shoutmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pistmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shootmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tempomon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

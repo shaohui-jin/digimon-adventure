@@ -1,0 +1,152 @@
+{
+  "title": "Gran Kuwagamon",
+  "from": [
+    {
+      "name": "Anomalocarimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Atlur Kabuterimon (Blue)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Atlur Kabuterimon (Red)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Bastemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cannonbeemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Chimairamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dinobeemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Herakle Kabuterimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Jewelbeemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Jyureimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kongoumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megadramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mephismon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Okuwamon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Okuwamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Paildramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Piccolomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Pucchiemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Pucchiemon (Green)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shakkoumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tonosama Gekomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Triceramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Waru Monzaemon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Diablomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Grandis Kuwagamon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Imperialdramon: Paladin Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mega Gran Kuwagamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omegamon Alter-B",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Tyrant Kabuterimon",
+      "nc": true,
+      "label": ""
+    }
+  ]
+}

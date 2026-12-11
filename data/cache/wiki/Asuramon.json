@@ -1,0 +1,202 @@
+{
+  "title": "Asuramon",
+  "from": [
+    {
+      "name": "Angemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Bitmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Blimpmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Bomber Nanimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dokugumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Garurumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ginryumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gulus Gammamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Igamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Meramon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Musyamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Octmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Orgemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pidmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shellmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shima Unimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Skull Knightmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Sorcerimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Stingmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Stingmon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Unimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wizarmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Yaksamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zubaeagermon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Boltmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dominimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Durandamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lampmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Marin Angemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Marsmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Garurumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ofanimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Orochimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ouryumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Vulcanusmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "War Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zanbamon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

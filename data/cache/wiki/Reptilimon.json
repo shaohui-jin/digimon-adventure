@@ -1,0 +1,32 @@
+{
+  "title": "Reptilimon",
+  "from": [
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Liskmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rubeusdramon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

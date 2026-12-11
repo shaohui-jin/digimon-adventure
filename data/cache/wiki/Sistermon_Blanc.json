@@ -1,0 +1,62 @@
+{
+  "title": "Sistermon Blanc",
+  "from": [
+    {
+      "name": "Tokomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tokomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Bao Huckmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Damemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Galgomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lekismon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rhinomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sistermon Blanc (Awakened)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sistermon Ciel",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sistermon Noir",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sistermon Noir (Awakened)",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

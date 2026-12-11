@@ -1,0 +1,97 @@
+{
+  "title": "Yatagaramon",
+  "from": [
+    {
+      "name": "Birdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Diatrymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Falcomon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Nohemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Peckmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Reppamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Seahomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tyranomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "XV-mon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "XV-mon (Black)",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Hououmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Minervamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ravmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rosemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Spinomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ulforce V-dramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Valdurmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zhuqiaomon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

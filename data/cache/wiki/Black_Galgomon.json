@@ -1,0 +1,122 @@
+{
+  "title": "Black Galgomon",
+  "from": [
+    {
+      "name": "Clear Agumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Floramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Galgomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Kokuwamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kokuwamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Labramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lopmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lopmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shamamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Strabimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Terriermon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Terriermon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Terriermon Assistant",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Assaultmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Black Rapidmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cyberdramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Megalo Growmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Greymon (Virus)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nanomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Paildramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rapidmon Perfect",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Volcamon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "title": "Mammon X",
+  "from": [
+    {
+      "name": "Allomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Allomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dark Tyranomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kuwagamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mammon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Monochromon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Monochromon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Orgemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Seadramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tobucatmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Beel Starmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cherubimon (Vice) (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Giga Seadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Grandis Kuwagamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Garurumon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ofanimon: Falldown Mode (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Orochimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rosemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Seraphimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Skull Mammon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Skull Mammon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

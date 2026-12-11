@@ -1,0 +1,47 @@
+{
+  "title": "Hover Espimon",
+  "from": [
+    {
+      "name": "Espimon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Digitamamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Manticoremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mugendramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Oblivimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Piccolomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Raiji Ludomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Rare Raremon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

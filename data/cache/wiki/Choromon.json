@@ -1,0 +1,27 @@
+{
+  "title": "Choromon",
+  "from": [
+    {
+      "name": "Digitama",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Caprimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mochimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pagumon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

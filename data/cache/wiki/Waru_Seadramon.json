@@ -1,0 +1,217 @@
+{
+  "title": "Waru Seadramon",
+  "from": [
+    {
+      "name": "Coelamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cyclomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ebidramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Garurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gawappamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gesomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gold Numemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gorimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Hookmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Karatuki Numemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lekismon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nanimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Orgemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Saberdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Seadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Seadramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shellmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Submarimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tesla Jellymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tobiumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tylomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Whamon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Aegisdramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ancient Mermaimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Black War Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cres Garurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Demon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Imperialdramon: Dragon Mode (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gaioumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Giga Seadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Jumbo Gamemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Leviamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megidramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Etemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Garurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Seadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nidhoggmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Platinum Numemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Plesiomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Pukumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Regalecusmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Skull Seadramon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

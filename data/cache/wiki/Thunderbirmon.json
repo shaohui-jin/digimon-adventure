@@ -1,0 +1,112 @@
+{
+  "title": "Thunderbirmon",
+  "from": [
+    {
+      "name": "Candmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Commandramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Falcomon (2006 Anime Version)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Floramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gottsumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gottsumon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Hawkmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Impmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Jazamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Penmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Aero V-dramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Angewomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Garudamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gigadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gravimon Darkness Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Hippogriffomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Jazarichmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Matadrmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Parrotmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scorpiomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Volcamon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

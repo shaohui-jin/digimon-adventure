@@ -1,0 +1,57 @@
+{
+  "title": "Vorvomon",
+  "from": [
+    {
+      "name": "Digitama",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Koromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Peti Meramon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Birdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lavorvomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Maquinamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Meramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tyranomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Volcanicdramon",
+      "nc": false,
+      "label": "warp"
+    }
+  ]
+}

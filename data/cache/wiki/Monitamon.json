@@ -1,0 +1,31 @@
+{
+  "title": "Monitamon",
+  "from": [],
+  "to": [
+    {
+      "name": "Belphemon: Rage Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Deadly Axemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hi-Vision Monitamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shonitamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Skull Knightmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

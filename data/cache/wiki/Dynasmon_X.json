@@ -1,0 +1,77 @@
+{
+  "title": "Dynasmon X",
+  "from": [
+    {
+      "name": "Angewomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "DORUguremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dynasmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Holy Angemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hououmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Fantomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Piranimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metallicdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mistymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Silphymon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Imperialdramon: Paladin Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "JESmon GX",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omegamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ulforce V-dramon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "title": "Andiramon",
+  "from": [
+    {
+      "name": "Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Diatrymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Galgomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Goatmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Harpymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Lekismon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lopmon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Nohemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tailmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Turuiemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wendimon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Baihumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Cherubimon (Vice)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cherubimon (Virtue)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Diablomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Duftmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hououmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mercurymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Minervamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Qinglongmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rapidmon Armor",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ravmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rosemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Saint Galgomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ulforce V-dramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Valkyrimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Xuanwumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Zhuqiaomon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

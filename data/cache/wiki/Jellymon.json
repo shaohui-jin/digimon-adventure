@@ -1,0 +1,67 @@
+{
+  "title": "Jellymon",
+  "from": [
+    {
+      "name": "Pukamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Puyoyomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Ebidramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gesomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ikkakumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kinkakumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Manbomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rukamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Seadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tesla Jellymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Thetismon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Tobiumon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

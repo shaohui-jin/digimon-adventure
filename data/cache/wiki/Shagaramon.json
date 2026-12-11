@@ -1,0 +1,52 @@
+{
+  "title": "Shagaramon",
+  "from": [
+    {
+      "name": "Ancient Mermaimon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Andiramon (Deva)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Calamaramon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Cho·Hakkaimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Huankunmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Pandamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Sagomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Venusmon",
+      "nc": true,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Shakamon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

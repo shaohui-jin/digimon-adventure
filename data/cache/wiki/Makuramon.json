@@ -1,0 +1,112 @@
+{
+  "title": "Makuramon",
+  "from": [
+    {
+      "name": "Galgomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Harpymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lopmon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Opossummon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Starmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Swanmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Turuiemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wendimon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Baihumon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Beelzebumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cherubimon (Vice)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Cherubimon (Virtue)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Hi Andromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Justimon: Critical Arm",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Marsmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Piemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Qinglongmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Rapidmon Armor",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Saint Galgomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Xuanwumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Zhuqiaomon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

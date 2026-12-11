@@ -1,0 +1,72 @@
+{
+  "title": "Prince Mamemon X",
+  "from": [
+    {
+      "name": "Bancho Mamemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mamemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mamemon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mametyramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Greymon (Virus) (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Mamemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Metal Mamemon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Prince Mamemon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Triceramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vamdemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Demon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Diablomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lucemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "title": "Hanimon",
+  "from": [
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kyaromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Onibimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Fugamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kaguyamon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Kokeshimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Manekimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shellmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "title": "Frimon",
+  "from": [
+    {
+      "name": "Popomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Agumon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Bearmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Elecmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gazimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kokabuterimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Liollmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Otamamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Patamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Piyomon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Ginkakumon Promote",
+  "from": [
+    {
+      "name": "Ginkakumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Kinkakumon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": []
+}

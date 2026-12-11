@@ -1,0 +1,56 @@
+{
+  "title": "Done Devimon",
+  "from": [
+    {
+      "name": "Algomon (Perfect)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Andromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Anomalocarimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Chimairamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Demon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mamemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Greymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Metal Tyranomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mummymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Neo Devimon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": []
+}

@@ -1,0 +1,92 @@
+{
+  "title": "Black War Greymon X",
+  "from": [
+    {
+      "name": "Black War Greymon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Mametyramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Greymon (Virus)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Greymon (Virus) (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megalo Growmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megalo Growmon (Orange)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megalo Growmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Stiffilmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "War Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "War Greymon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Barbamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Demon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Imperialdramon: Fighter Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Omegamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Rasenmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

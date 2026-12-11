@@ -1,0 +1,22 @@
+{
+  "title": "Skull Knightmon: Big Axe Mode",
+  "from": [
+    {
+      "name": "Deadly Axemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "DigiXros",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Knightmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "title": "Sephirothmon",
+  "from": [
+    {
+      "name": "Blade Kuwagamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Blitzmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Clockmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kimura Kouichi",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mercuremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nanimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Thunderballmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Thunderballmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Ancient Beatmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ancient Wisemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Black Seraphimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Chimairamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Deathmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Grandis Kuwagamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Magna Garurumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mercuremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Murmukusmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vritramon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

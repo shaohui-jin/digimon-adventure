@@ -1,0 +1,232 @@
+{
+  "title": "Atlur Kabuterimon (Blue)",
+  "from": [
+    {
+      "name": "Birdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Blitzmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Bolgmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Butterflamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Chrysalimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dokugumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Flymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Garurumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Flymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gokimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon: \"G\" Erosion Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Kabuterimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Flymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Monochromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Garurumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Nise Drimogemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Raptordramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Searchmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Stingmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Strikedramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Symbare Angoramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Tailmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tortamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tyranomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Vegimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Youkomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Ancient Beatmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Digimon Pendulum COLOR Godzilla Edition",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Black War Greymon: \"G\" Erosion Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Blastmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Craniummon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dinomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "DORUgoramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "El Doradimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gran Kuwagamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Digimon Pendulum COLOR Godzilla Edition",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Herakle Kabuterimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Herakle Kabuterimon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Holydramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Digimon Pendulum COLOR Godzilla Edition",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Garurumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Saint Galgomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Skull Mammon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Sleipmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tyrant Kabuterimon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

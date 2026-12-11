@@ -1,0 +1,42 @@
+{
+  "title": "Bacchusmon",
+  "from": [
+    {
+      "name": "Bacchusmon: Crapulence Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Digitamamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Orochimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Piccolomon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Tonosama Gekomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Bacchusmon: Crapulence Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Jupitermon: Wrath Mode",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

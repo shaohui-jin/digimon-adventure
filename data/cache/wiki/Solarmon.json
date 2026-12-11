@@ -1,0 +1,142 @@
+{
+  "title": "Solarmon",
+  "from": [
+    {
+      "name": "Caprimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gigimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mochimon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Birdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Blimpmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Bomber Nanimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Clockmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Diatrymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Flare Lizamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Geremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gold Numemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Golemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Guardromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Guardromon (Gold)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gururumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hover Espimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kenkimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Meramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nanimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Numemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pucchiemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Red Vegimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Starmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Trailmon Ball",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Turuiemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Whamon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "title": "Vajramon",
+  "from": [
+    {
+      "name": "Boogiemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Bullmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Centalmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Devidramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Devimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Dinohumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Garurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Garurumon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gladimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Growmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Growmon (Orange)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gryzmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kangarumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kyubimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kyubimon (Silver)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Minotaurmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Monodramon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Musyamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Numemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ponchomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Siesamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Stingmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Stingmon (Black)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Togemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Togemon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Yaksamon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Ancient Garurumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Anubimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Baihumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Beelzebumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Boltmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dukemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dukemon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Dukemon: Crimson Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gaioumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gokumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Grandis Kuwagamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megidramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Qinglongmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Saber Leomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Sakuyamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tactimon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Xuanwumon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Zanbamon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Zhuqiaomon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

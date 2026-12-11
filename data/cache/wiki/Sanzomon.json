@@ -1,0 +1,72 @@
+{
+  "title": "Sanzomon",
+  "from": [
+    {
+      "name": "DigiXros",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hakubamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lianpumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Tailmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Turuiemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Xiquemon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Cho·Hakkaimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Erlangmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gokuwmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nezhamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Sagomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shakamon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Takutoumon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

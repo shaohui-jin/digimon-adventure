@@ -1,0 +1,57 @@
+{
+  "title": "Pulsemon",
+  "from": [
+    {
+      "name": "Bibimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Boutmon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Bulkmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Exermon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Namakemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Runnermon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X4",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Thunderballmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

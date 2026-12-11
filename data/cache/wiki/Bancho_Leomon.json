@@ -1,0 +1,147 @@
+{
+  "title": "Bancho Leomon",
+  "from": [
+    {
+      "name": "Cerberumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Chimairamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dinotigermon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Etemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Grappu Leomon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Loader Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mach Gaogamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Monzaemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pandamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Panjyamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Saber Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tankdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Taomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Volcamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Were Garurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Were Garurumon (Black)",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Baihumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Bancho Leomon: Burst Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Beelzebumon: Blast Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Chaosmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Chaosmon: Valdur Arm",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Dinotigermon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Marsmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omegamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omegamon Zwart Defeat",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ultimate Chaosmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

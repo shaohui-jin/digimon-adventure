@@ -1,0 +1,52 @@
+{
+  "title": "Sepikmon",
+  "from": [
+    {
+      "name": "Agumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Agumon (2006 Anime Version)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Agumon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Agumon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Armadimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Floramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shamamon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Shoutmon X7: Superior Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Vademon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

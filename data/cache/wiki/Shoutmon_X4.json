@@ -1,0 +1,127 @@
+{
+  "title": "Shoutmon X4",
+  "from": [
+    {
+      "name": "DigiXros",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dorulumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pulsemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon (Black)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon (Blue)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon (King Ver.)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon + Star Sword",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X2",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X3",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon (Yellow)",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Boutmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Chimairamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mugendramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omega Shoutmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X4B",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X4K",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X4S",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X5",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X5B",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X5S",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X7",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X7: Superior Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tyilinmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

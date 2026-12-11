@@ -1,0 +1,187 @@
+{
+  "title": "Gryzmon",
+  "from": [
+    {
+      "name": "Bearmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Betamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Betamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Elecmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gabumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gazimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gazimon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Goburimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hawkmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lopmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Strabimon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Astamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Blizzarmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Callismon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Caturamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cerberumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cyberdramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Daipenmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Delumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dinobeemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Garummon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Garudamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Grappu Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Great Gryzmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Loader Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mach Gaogamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mammon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Monzaemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nanomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Pandamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Panjyamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sethmon Wild Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Vajramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Were Garurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Were Garurumon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Were Garurumon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

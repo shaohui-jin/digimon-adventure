@@ -1,0 +1,31 @@
+{
+  "title": "Dondokomon",
+  "from": [],
+  "to": [
+    {
+      "name": "Don Shoutmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "G-Cutemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Metal Etemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shine Greymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Triceramon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

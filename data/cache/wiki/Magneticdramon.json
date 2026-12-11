@@ -1,0 +1,22 @@
+{
+  "title": "Magneticdramon",
+  "from": [
+    {
+      "name": "Proganomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pyramidimon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Flybeemon",
+  "from": [
+    {
+      "name": "Hawkmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tentomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wormmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Archnemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Blossomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dinobeemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Knightmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

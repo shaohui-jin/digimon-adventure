@@ -1,0 +1,87 @@
+{
+  "title": "Jazamon",
+  "from": [
+    {
+      "name": "Chocomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gummymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hopmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Koromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pyocomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Birdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Jazardmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Komondomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Machmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omekamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pegasmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pteranomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Raremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Thunderbirmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tylomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

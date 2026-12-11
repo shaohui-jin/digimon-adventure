@@ -1,0 +1,52 @@
+{
+  "title": "Orgemon X",
+  "from": [
+    {
+      "name": "Duskmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Fugamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hyougamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Impmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Orgemon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Mametyramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mammon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Fantomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vamdemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

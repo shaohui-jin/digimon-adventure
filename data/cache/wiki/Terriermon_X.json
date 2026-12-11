@@ -1,0 +1,77 @@
+{
+  "title": "Terriermon X",
+  "from": [
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gummymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Terriermon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Terriermon Assistant",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Black Galgomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "DORUgamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Galgomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Meramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rapidmon Armor",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Siesamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Togemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Turuiemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wendimon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

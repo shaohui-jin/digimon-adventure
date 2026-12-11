@@ -1,0 +1,147 @@
+{
+  "title": "Yaksamon",
+  "from": [
+    {
+      "name": "DigiXros",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dracumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Goburimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hagurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hagurumon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kotemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mushmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Renamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Snow Goburimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "V-mon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wormmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Yuki Agumon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Asuramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cyberdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Death Meramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dinobeemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Knightmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kyukimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lady Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Magnamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Magnamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mammon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Metal Tyranomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Paildramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Phelesmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Silphymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vajramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zanbamon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "title": "Climbmon",
+  "from": [
+    {
+      "name": "Bulkmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Exermon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Namakemon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Achillesmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ancient Beatmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gran Kuwagamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kazuchimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shivamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shroudmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tyrant Kabuterimon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

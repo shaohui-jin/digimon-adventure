@@ -1,0 +1,92 @@
+{
+  "title": "Beelzemon (2010 Anime Version)",
+  "from": [
+    {
+      "name": "Angemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Baalmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Beelzebumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Cyberdramon (2010 Anime Version)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Fantomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Impmon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Jokermon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Karatenmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Piemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Pumpmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vamdemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Wisemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Wizarmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Beelzebumon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Beelzebumon: Blast Mode",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

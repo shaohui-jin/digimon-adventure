@@ -1,0 +1,17 @@
+{
+  "title": "Algomon (Baby I)",
+  "from": [
+    {
+      "name": "Digitama",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Algomon (Baby II)",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

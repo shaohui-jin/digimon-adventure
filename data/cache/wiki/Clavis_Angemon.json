@@ -1,0 +1,26 @@
+{
+  "title": "Clavis Angemon",
+  "from": [
+    {
+      "name": "Angewomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Holy Angemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Holy Angemon: Priest Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Piccolomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": []
+}

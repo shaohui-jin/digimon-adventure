@@ -1,0 +1,237 @@
+{
+  "title": "Bakumon",
+  "from": [
+    {
+      "name": "Gummymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nyaromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Peti Meramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tokomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wanyamon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Angemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Bakemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Black Tailmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Boarmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Bullmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cockatrimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Darcmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dark Lizamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dark Tyranomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dobermon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dogmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Garurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Garurumon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Golemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gururumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hanumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Holsmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Karatuki Numemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Kyubimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Löwemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Meicoomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Meramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Numemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megadramon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Monochromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mugendramon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Nefertimon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ogremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Opossummon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sagittarimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Siesamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sheepmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shima Unimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sorcerimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tailmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tortamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tyranomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Unimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wizarmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

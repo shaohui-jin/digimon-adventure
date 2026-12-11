@@ -1,0 +1,11 @@
+{
+  "title": "Yggdrasill_7D6",
+  "from": [],
+  "to": [
+    {
+      "name": "Yggdrasill Core",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Shivamon",
+  "from": [
+    {
+      "name": "Boutmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Climbmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Divemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pistmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shootmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tempomon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Tyrant Kabuterimon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

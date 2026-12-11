@@ -1,0 +1,16 @@
+{
+  "title": "Rasielmon",
+  "from": [
+    {
+      "name": "Meicoomon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Meicrackmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": []
+}

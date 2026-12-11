@@ -1,0 +1,137 @@
+{
+  "title": "Sandiramon",
+  "from": [
+    {
+      "name": "Airdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Coatlmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Devidramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dokugumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Growmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Growmon (Orange)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gryzmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kyubimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kyubimon (Silver)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Numemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sagittarimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Siesamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Stingmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Baihumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Beelzebumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Diablomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dukemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Dukemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dukemon: Crimson Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Locomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Megidramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Qinglongmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Xuanwumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Zhuqiaomon",
+      "nc": true,
+      "label": ""
+    }
+  ]
+}

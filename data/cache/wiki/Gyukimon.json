@@ -1,0 +1,47 @@
+{
+  "title": "Gyukimon",
+  "from": [
+    {
+      "name": "Dokugumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ginryumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Musyamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ryudamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zubaeagermon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Durandamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ouryumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zanbamon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

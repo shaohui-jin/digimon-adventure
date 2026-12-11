@@ -1,0 +1,37 @@
+{
+  "title": "Junomon",
+  "from": [
+    {
+      "name": "Angewomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Junomon: Hysteric Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shakkoumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shutumon",
+      "nc": true,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Junomon: Hysteric Mode",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Jupitermon: Wrath Mode",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

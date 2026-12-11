@@ -1,0 +1,62 @@
+{
+  "title": "Dorimon",
+  "from": [
+    {
+      "name": "Digitama",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dodomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Agumon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Agumon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Alraumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Armadimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "DORUmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lopmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Monodramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shamamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Snow Goburimon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

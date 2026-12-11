@@ -1,0 +1,107 @@
+{
+  "title": "Metallife Kuwagamon",
+  "from": [
+    {
+      "name": "Blade Kuwagamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Blitzmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Bulkmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Coelamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kabuterimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kuwagamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kuwagamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mercuremon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Thunderballmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Ancient Beatmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ancient Wisemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gran Kuwagamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Grandis Kuwagamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Herakle Kabuterimon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Metal Etemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Murmukusmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Omegamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Raidenmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Raijinmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tyrant Kabuterimon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

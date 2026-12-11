@@ -1,0 +1,26 @@
+{
+  "title": "Algomon (Child)",
+  "from": [],
+  "to": [
+    {
+      "name": "Algomon (Adult)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Algomon (Perfect)",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mojyamon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

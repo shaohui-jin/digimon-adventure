@@ -1,0 +1,62 @@
+{
+  "title": "Marin Bullmon",
+  "from": [
+    {
+      "name": "Fugamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kokeshimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Sangomon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shellmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Amaterasumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ariemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kaguyamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ryugumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Yukinamon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

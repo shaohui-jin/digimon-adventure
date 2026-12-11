@@ -1,0 +1,157 @@
+{
+  "title": "Mad Leomon",
+  "from": [
+    {
+      "name": "DigiXros",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Elecmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Elecmon (Violet)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gazimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Impmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Liollmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lunamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Phascomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Anomalocarimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Astamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Baalmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Big Mamemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Duramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Grappu Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hangyomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Kaiser Leomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Loader Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lucemon: Falldown Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mad Leomon (Final Mode)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mad Leomon (Orochi Mode)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mad Leomon: Armed Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Piccolomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Pumpmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Raihimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Rize Greymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Skull Satamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Velgrmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Wingdramon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

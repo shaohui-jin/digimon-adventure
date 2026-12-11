@@ -1,0 +1,202 @@
+{
+  "title": "Okuwamon",
+  "from": [
+    {
+      "name": "Coatlmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Flymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Fugamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gekomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gokimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gururumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kabuterimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kuwagamon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Kuwagamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Musyamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Saberdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sand Yanmamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Snimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Stingmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Stingmon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Symbare Angoramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Unimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vegimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Waspmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Woodmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Yanmamon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Ancient Beatmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Bancho Stingmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Darkdramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Diablomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Examon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gran Kuwagamon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Grandis Kuwagamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Herakle Kabuterimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Herakle Kabuterimon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Holydramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Etemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Okuwamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pinochimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Pukumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Saber Leomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Tiger Vespamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tyrant Kabuterimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Venom Vamdemon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

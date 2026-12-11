@@ -1,0 +1,42 @@
+{
+  "title": "Erlangmon",
+  "from": [
+    {
+      "name": "Andiramon (Deva)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Cherubimon (Virtue)",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Metal Garurumon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Pandamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Sanzomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Erlangmon: Blast Mode",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Shakamon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

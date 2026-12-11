@@ -1,0 +1,47 @@
+{
+  "title": "Ariemon",
+  "from": [
+    {
+      "name": "Ancient Mermaimon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Beel Starmon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Darumamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Marin Bullmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ryugumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sekkamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shishimamon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Enmamon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

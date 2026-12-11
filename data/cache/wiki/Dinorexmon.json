@@ -1,0 +1,127 @@
+{
+  "title": "Dinorexmon",
+  "from": [
+    {
+      "name": "Agumon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Gogmamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hisyaryumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Jyagamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Kaiser Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mametyramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megalo Growmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megalo Growmon (Orange)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megalo Growmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mephismon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Fantomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mummymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Skull Baluchimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Triceramon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Triceramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vulturemon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Barbamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Groundramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Huanglongmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Leviamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omegamon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "title": "Modoki Betamon",
+  "from": [],
+  "to": [
+    {
+      "name": "Ankylomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Betamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Deltamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Devidramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gekomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gesomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nise Drimogemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Orgemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Seadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shellmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Starmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Stingmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "V-dramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vegimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Yanmamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zassoumon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

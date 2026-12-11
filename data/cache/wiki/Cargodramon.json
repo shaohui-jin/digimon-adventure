@@ -1,0 +1,52 @@
+{
+  "title": "Cargodramon",
+  "from": [
+    {
+      "name": "Ginryumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hi-Commandramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sealsdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tankmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Brigadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Darkdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mugendramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ouryumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "War Greymon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

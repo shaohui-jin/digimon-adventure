@@ -1,0 +1,42 @@
+{
+  "title": "El Doradimon",
+  "from": [
+    {
+      "name": "Atlur Kabuterimon (Blue)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Jyureimon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Piccolomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shawujinmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Tonosama Gekomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Triceramon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Tlalocmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

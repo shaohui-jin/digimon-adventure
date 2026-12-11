@@ -1,0 +1,162 @@
+{
+  "title": "Grandis Kuwagamon",
+  "from": [
+    {
+      "name": "Anomalocarimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Anomalocarimon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Atlur Kabuterimon (Red)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Bancho Stingmon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Bolgmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Chimairamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Death-X-DORUguremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "DORUguremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Grademon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gran Kuwagamon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Jewelbeemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kumbhiramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Kuwagamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Lady Devimon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mammon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mega Seadramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Greymon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metallife Kuwagamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Okuwamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Okuwamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rhino Kabuterimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sephirothmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Stiffilmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Triceramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Triceramon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Vajramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wisemon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Barbamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Grandis Kuwagamon Honey Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Leviamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tyrant Kabuterimon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

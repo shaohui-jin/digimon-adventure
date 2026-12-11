@@ -1,0 +1,107 @@
+{
+  "title": "Imperialdramon: Paladin Mode",
+  "from": [
+    {
+      "name": "Angewomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dinobeemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dynasmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Dynasmon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gran Kuwagamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Imperialdramon: Dragon Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Imperialdramon: Dragon Mode (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Imperialdramon: Fighter Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Imperialdramon: Fighter Mode (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Jewelbeemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Kongoumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mummymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omegamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Omegamon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Paildramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pucchiemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pucchiemon (Green)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Seraphimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "V-mon",
+      "nc": false,
+      "label": "warp"
+    }
+  ],
+  "to": [
+    {
+      "name": "Ancient Greymon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

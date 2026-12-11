@@ -1,0 +1,52 @@
+{
+  "title": "Bullmon",
+  "from": [
+    {
+      "name": "Bakumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gabumon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Gabumon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gabumon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Psychemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tukaimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wormmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Kumbhiramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vajramon",
+      "nc": true,
+      "label": ""
+    }
+  ]
+}

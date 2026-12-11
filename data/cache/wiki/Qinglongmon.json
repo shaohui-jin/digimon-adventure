@@ -1,0 +1,122 @@
+{
+  "title": "Qinglongmon",
+  "from": [
+    {
+      "name": "Airdramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Andiramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Andiramon (Deva)",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Cherubimon (Virtue)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Goddramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Holy Angemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Holydramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Majiramon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Manticoremon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Marin Angemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mermaimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mihiramon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Raiji Ludomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rize Greymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shakkoumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X5",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Triceramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tyilinmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vikemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Were Garurumon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Huanglongmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Ravmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

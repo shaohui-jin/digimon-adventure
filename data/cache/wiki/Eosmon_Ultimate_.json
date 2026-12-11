@@ -1,0 +1,21 @@
+{
+  "title": "Eosmon (Ultimate)",
+  "from": [
+    {
+      "name": "Cyberdramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Eosmon (Perfect)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Locomon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": []
+}

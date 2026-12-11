@@ -1,0 +1,72 @@
+{
+  "title": "Duftmon X",
+  "from": [
+    {
+      "name": "Duftmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Duftmon: Leopard Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hexeblaumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megalo Growmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megalo Growmon (Orange)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megalo Growmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Noble Pumpmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ofanimon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Panjyamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Panjyamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Duftmon: Leopard Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Imperialdramon: Paladin Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "JESmon GX",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

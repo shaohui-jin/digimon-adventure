@@ -1,0 +1,272 @@
+{
+  "title": "Andiramon (Deva)",
+  "from": [
+    {
+      "name": "Airdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Angemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Aquilamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Bitmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Black Tailmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Centalmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Clockmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Galgomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ginkakumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hanumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Harpymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Lekismon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lianpumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Lopmon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Meicoomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pagumon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Peckmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Prairiemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sorcerimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tuchidarumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Turuiemon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Wendimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Witchmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Wizarmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Baihumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Beelzebumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Belphemon: Sleep Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Chaos Dukemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cherubimon (Vice)",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Cherubimon (Virtue)",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Diablomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dianamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dijiangmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Duftmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Erlangmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Hououmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Jougamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lilithmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Minervamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ofanimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Qinglongmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Queen Chessmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Rapidmon Armor",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Saint Galgomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Seraphimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shagaramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Xuanwumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Valkyrimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zhuqiaomon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

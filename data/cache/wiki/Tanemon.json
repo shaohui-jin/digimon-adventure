@@ -1,0 +1,97 @@
+{
+  "title": "Tanemon",
+  "from": [
+    {
+      "name": "Bubbmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nyokimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pipimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Yuramon",
+      "nc": true,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Alraumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Betamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Floramon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Funbeemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Goburimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kunemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lalamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mushmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Palmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Pico Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Piyomon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Pomumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Renamon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Tinkermon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

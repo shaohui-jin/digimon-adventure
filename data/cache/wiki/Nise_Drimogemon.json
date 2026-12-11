@@ -1,0 +1,52 @@
+{
+  "title": "Nise Drimogemon",
+  "from": [
+    {
+      "name": "Dokunemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gabumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Modoki Betamon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Atlur Kabuterimon (Blue)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Digitamamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "DORUguremon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Insekimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Skull Satamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Vermillimon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

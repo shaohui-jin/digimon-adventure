@@ -1,0 +1,252 @@
+{
+  "title": "Fantomon",
+  "from": [
+    {
+      "name": "Bakemon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Clockmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dokugumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Geremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ghostmon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hyougamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kuwagamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mechanorimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Meramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Musyamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pidmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ponchomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Raremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Saberdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sorcerimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Soulmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Snimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wizarmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zubaeagermon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Apocalymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Barbamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Belphemon: Sleep Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Black War Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Beelzebumon (2010 Anime Version)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Callismon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Darkdramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Deathmon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Demon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Devitamamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Dullahamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dynasmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Etemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Metal Fantomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mugendramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Necromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Neo Vamdemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Noble Pumpmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pharaohmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Piemon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Pinochimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Pukumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ravmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sakuyamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Titamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Venom Vamdemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "War Greymon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

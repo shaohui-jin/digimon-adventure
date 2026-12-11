@@ -1,0 +1,62 @@
+{
+  "title": "Grand Galemon",
+  "from": [
+    {
+      "name": "Galemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kiwimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Pteromon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pinochimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ulforce V-dramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Vortexdramon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Zephagamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zephagamon ACE",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

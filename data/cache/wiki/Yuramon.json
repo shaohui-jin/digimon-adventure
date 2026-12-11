@@ -1,0 +1,21 @@
+{
+  "title": "Yuramon",
+  "from": [],
+  "to": [
+    {
+      "name": "Palmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Whamon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Z'd Garurumon",
+      "nc": false,
+      "label": "warp"
+    }
+  ]
+}

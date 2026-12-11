@@ -1,0 +1,37 @@
+{
+  "title": "Chaperomon",
+  "from": [
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoemon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Shoeshoemon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Cendrillmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nyabootmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

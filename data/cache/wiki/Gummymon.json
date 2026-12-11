@@ -1,0 +1,82 @@
+{
+  "title": "Gummymon",
+  "from": [
+    {
+      "name": "Poyomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zerimon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Armadimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Bakumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Blucomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Clear Agumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "DORUmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gaomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hagurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Jazamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Palmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Renamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Terriermon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Terriermon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Toy Agumon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

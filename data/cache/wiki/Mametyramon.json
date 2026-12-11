@@ -1,0 +1,307 @@
+{
+  "title": "Mametyramon",
+  "from": [
+    {
+      "name": "Airdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Allomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Allomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dark Tyranomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dark Tyranomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ebidramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Filmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gesomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gesomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ginryumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gladimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon (Blue)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Growmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kuwagamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mantaraymon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Monochromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Monochromon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nefertimon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Orgemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pteranomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Pteranomon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Revolmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Seadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Seadramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shellmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Thunderballmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tobucatmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tyranomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Velgrmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Bagramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Black War Greymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Black War Greymon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cannondramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Chaosdramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dark Knightmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Darkdramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Dinomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dinorexmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dinotigermon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gaioumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Medieval Dukemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megidramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Metal Piranimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omegamon Zwart",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ouryumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Prince Mamemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Prince Mamemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Raihimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rasenmon: Fury Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rosemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rust Tyranomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Spinomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tonosama Mamemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ulforce V-dramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ultimate Brachimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Victory Greymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "War Greymon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

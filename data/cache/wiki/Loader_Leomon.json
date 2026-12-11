@@ -1,0 +1,207 @@
+{
+  "title": "Loader Leomon",
+  "from": [
+    {
+      "name": "Aquilamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ballistamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Bao Huckmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Drimogemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Duskmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Eosmon (Adult)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gryzmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Komondomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Leomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Liamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Löwemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Machmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mad Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mail Birdramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Minotaurmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Raremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Reppamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Revolmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sealsdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Strikedramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "XV-mon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Z'd Garurumon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Ancient Sphinxmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Baihumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Bancho Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Chaosdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Darkdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Deathmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Dinotigermon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Grand Locomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Heavy Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Justimon: Blitz Arm",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Metal Etemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Garurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mugendramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Omegamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Saber Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "War Greymon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zeke Greymon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

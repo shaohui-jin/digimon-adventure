@@ -1,0 +1,67 @@
+{
+  "title": "Bishop Chessmon (White)",
+  "from": [
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hookmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Knight Chessmon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Knight Chessmon (White)",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Pawn Chessmon (White)",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wizarmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Black Saint Galgomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Hi Andromon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Jumbo Gamemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "King Chessmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Queen Chessmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

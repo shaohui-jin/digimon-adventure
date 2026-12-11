@@ -1,0 +1,112 @@
+{
+  "title": "Mantaraymon",
+  "from": [
+    {
+      "name": "Gizamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Goburimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Labramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Manbomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Otamamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Otamamon (Red)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Otamamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Patamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shakomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shakomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Anomalocarimon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Dagomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hangyomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Magnamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Magnamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mantaraymon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Marin Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Skull Baluchimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Whamon Perfect",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

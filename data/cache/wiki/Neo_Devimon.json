@@ -1,0 +1,142 @@
+{
+  "title": "Neo Devimon",
+  "from": [
+    {
+      "name": "Angemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Black Tailmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Boogiemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Coelamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Devidramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ice Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mojyamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Orgemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Siesamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Stingmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tailmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Witchmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Beelzebumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Beelzebumon: Blast Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Blitz Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Done Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Deathmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Demon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lilithmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megidramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Metamormon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Neo Vamdemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ofanimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Seraphimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "War Greymon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

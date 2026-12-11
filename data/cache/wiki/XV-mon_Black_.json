@@ -1,0 +1,77 @@
+{
+  "title": "XV-mon (Black)",
+  "from": [
+    {
+      "name": "Flamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mushmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "V-mon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Aero V-dramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Aero V-dramon Zero",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Andromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Brachimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Holy Angemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Paildramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Skull Greymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Skull Satamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Stingmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Yatagaramon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

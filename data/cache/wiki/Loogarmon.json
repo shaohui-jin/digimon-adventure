@@ -1,0 +1,52 @@
+{
+  "title": "Loogarmon",
+  "from": [
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Herissmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Loogamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Helloogarmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Soloogarmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Stiffilmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vamdemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Were Garurumon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

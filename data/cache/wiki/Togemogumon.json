@@ -1,0 +1,87 @@
+{
+  "title": "Togemogumon",
+  "from": [
+    {
+      "name": "Chackmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ganimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ganimon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mushmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Terriermon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wormmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Chimairamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Magnamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Magnamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mammon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Metal Greymon (Virus)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Panjyamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Skull Satamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vermillimon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

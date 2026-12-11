@@ -1,0 +1,32 @@
+{
+  "title": "Bagramon",
+  "from": [
+    {
+      "name": "DigiXros",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kaiser Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mametyramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Stiffilmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Barbamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

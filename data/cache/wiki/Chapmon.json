@@ -1,0 +1,52 @@
+{
+  "title": "Chapmon",
+  "from": [
+    {
+      "name": "Pipimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pitchmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Puwamon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Betamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Elecmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Falcomon (2006 Anime Version)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Goburimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kamemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kudamon (2006 Anime Version)",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

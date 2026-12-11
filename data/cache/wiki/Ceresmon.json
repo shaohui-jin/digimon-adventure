@@ -1,0 +1,47 @@
+{
+  "title": "Ceresmon",
+  "from": [
+    {
+      "name": "Blossomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ceresmon Medium",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Delumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Jyureimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lilimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sirenmon",
+      "nc": true,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Ceresmon Medium",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Jupitermon: Wrath Mode",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

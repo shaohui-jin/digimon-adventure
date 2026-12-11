@@ -1,0 +1,61 @@
+{
+  "title": "Gokumon",
+  "from": [
+    {
+      "name": "Andromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Giromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Infermon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kyukimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Matadrmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Fantomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nanomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shakkoumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Skull Satamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tekkamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vajramon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": []
+}

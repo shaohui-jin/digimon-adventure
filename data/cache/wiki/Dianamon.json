@@ -1,0 +1,72 @@
+{
+  "title": "Dianamon",
+  "from": [
+    {
+      "name": "Andiramon (Deva)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Bastemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Crescemon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Insekimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lunamon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Mach Gaogamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mermaimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Taomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Taomon (Silver)",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Grace Novamon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Jougamon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Jupitermon: Wrath Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rosemon: Burst Mode",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Black Gaogamon",
+  "from": [
+    {
+      "name": "Gabumon (Black)",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Black Mach Gaogamon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

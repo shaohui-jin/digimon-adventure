@@ -1,0 +1,282 @@
+{
+  "title": "Mugendramon",
+  "from": [
+    {
+      "name": "Aero V-dramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Agumon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Andromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Atlur Ballistamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Bakumon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Cargodramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Chimairamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "DigiXros",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ex-Tyranomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Fantomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gigadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Guardromon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Kenkimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Loader Leomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Locomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Marin Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mega Seadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megalo Growmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megalo Growmon (Orange)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megalo Growmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Greymon (2010 Anime Version)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Greymon (Virus)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Greymon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Greymon: Alterous Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Mamemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Tyranomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Tyranomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Monzaemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Muchomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nanomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rebellimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Skull Greymon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Soulmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tankdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tentomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Triceramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vermillimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Volcamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Waru Monzaemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Yuki Agumon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Apocalymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Armagemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Chaosdramon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Chaosdramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dukemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hi Mugendramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Huanglongmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Millenniumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Moon Millenniumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Omegamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Rust Tyranomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "War Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zeed Millenniumon",
+      "nc": true,
+      "label": "jogress"
+    }
+  ]
+}

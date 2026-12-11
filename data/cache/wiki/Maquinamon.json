@@ -1,0 +1,32 @@
+{
+  "title": "Maquinamon",
+  "from": [
+    {
+      "name": "Flickmon (Tool)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Close",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Mugendramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mulemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Turbomon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "title": "Prairiemon",
+  "from": [
+    {
+      "name": "Galgomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Lopmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Patamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Renamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shamamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Terriermon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Andiramon (Deva)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Black Rapidmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cherubimon (Virtue)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Jyagamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kumbhiramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mercurymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Monzaemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Saint Galgomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Taomon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

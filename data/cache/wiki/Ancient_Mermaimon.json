@@ -1,0 +1,122 @@
+{
+  "title": "Ancient Mermaimon",
+  "from": [
+    {
+      "name": "Anomalocarimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Beowolfmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Calamaramon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Cerberumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Coelamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "DigiXros",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Garummon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gusokumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Marin Angemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Marin Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mermaimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Piranimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ranamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Sirenmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Splashmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Thetismon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Waru Seadramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Whamon Perfect",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Apocalymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ariemon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Cendrillmon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Shagaramon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Susanoomon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

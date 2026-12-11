@@ -1,0 +1,187 @@
+{
+  "title": "Jyagamon",
+  "from": [
+    {
+      "name": "Burgamon Adult",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Butterflamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Digmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ebidramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Galgomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Golemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Igamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kabuterimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Monochromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Numemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Orgemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Potamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Prairiemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Starmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Tailmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Togemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tortamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tuchidarumon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Ancient Sphinxmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Blastmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Deathmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Dinorexmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Herakle Kabuterimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Holydramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Minervamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mugendramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Parasimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Pharaohmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Plesiomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Rosemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rosemon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Saber Leomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X7: Superior Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Spinomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ulforce V-dramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "War Greymon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

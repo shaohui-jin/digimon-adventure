@@ -1,0 +1,22 @@
+{
+  "title": "Styracomon",
+  "from": [
+    {
+      "name": "Lamiamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Medusamon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

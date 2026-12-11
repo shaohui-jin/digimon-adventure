@@ -1,0 +1,11 @@
+{
+  "title": "Potamon",
+  "from": [],
+  "to": [
+    {
+      "name": "Jyagamon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

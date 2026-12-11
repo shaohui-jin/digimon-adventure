@@ -1,0 +1,37 @@
+{
+  "title": "Chicomon",
+  "from": [
+    {
+      "name": "Digitama",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Betamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Chibimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Monodramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "V-mon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Yuki Agumon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

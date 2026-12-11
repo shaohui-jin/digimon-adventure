@@ -1,0 +1,92 @@
+{
+  "title": "Mercuremon",
+  "from": [
+    {
+      "name": "Hagurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hagurumon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Human Spirit of Steel",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Kimura Kouichi",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Kokuwamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sephirothmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wormmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Ancient Wisemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Black Seraphimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Bolgmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Magna Garurumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Metallife Kuwagamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Rhino Kabuterimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Sephirothmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sinduramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vritramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Wisemon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

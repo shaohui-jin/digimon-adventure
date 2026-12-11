@@ -1,0 +1,152 @@
+{
+  "title": "Dracumon",
+  "from": [
+    {
+      "name": "Bosamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "DigiXros",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Missimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tsumemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tunomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Arkadimon Adult",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Bakemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Beelzebumon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Death-X-DORUgamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dobermon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dogmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "DORUgamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gekomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Grand Dracumon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Meramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Musyamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Porcupamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Raremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sangloupmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sistermon Ciel",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sistermon Noir",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Soulmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Starmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vamdemon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Wizarmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Yaksamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Yukidarumon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

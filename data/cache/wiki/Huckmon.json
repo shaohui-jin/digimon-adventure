@@ -1,0 +1,157 @@
+{
+  "title": "Huckmon",
+  "from": [
+    {
+      "name": "Babydmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Koromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mochimon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Nyaromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sakuttomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tokomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Arresterdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Bao Huckmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Bomber Nanimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Coredramon (Blue)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Geo Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Geremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gold V-dramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Growmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gururumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "JESmon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "JESmon (X-Antibody)",
+      "nc": true,
+      "label": "warp"
+    },
+    {
+      "name": "Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Monochromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Numemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Platinum Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Red V-dramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sistermon Noir (Awakened)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tailmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Targetmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "XV-mon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zubaeagermon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

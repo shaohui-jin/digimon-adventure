@@ -1,0 +1,21 @@
+{
+  "title": "Aegiochusmon: Dark",
+  "from": [],
+  "to": [
+    {
+      "name": "Chronomon: Destroy Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Jupitermon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Yuki Dan",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

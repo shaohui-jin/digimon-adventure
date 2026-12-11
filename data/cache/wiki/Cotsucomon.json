@@ -1,0 +1,17 @@
+{
+  "title": "Cotsucomon",
+  "from": [
+    {
+      "name": "Digitama",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Kakkinmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

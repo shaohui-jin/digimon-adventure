@@ -1,0 +1,77 @@
+{
+  "title": "Gusokumon",
+  "from": [
+    {
+      "name": "Ankylomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ebidramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Octmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Seadramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shellmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Submarimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Tobiumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Yukidarumon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Aegisdramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ancient Mermaimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Metal Seadramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Neptunemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Plesiomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Regalecusmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

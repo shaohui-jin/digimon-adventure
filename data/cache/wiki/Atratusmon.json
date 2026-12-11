@@ -1,0 +1,27 @@
+{
+  "title": "Atratusmon",
+  "from": [
+    {
+      "name": "Atratusmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gekkomon",
+      "nc": false,
+      "label": "warp"
+    }
+  ],
+  "to": [
+    {
+      "name": "Atratusmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Volvemon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "title": "Lady Devimon X",
+  "from": [
+    {
+      "name": "Lady Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mantaraymon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Numemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Velgrmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Beel Starmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Grandis Kuwagamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ofanimon: Falldown Mode (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rosemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

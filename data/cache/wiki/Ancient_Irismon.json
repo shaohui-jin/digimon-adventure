@@ -1,0 +1,97 @@
+{
+  "title": "Ancient Irismon",
+  "from": [
+    {
+      "name": "DigiXros",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Fairimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Garudamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Jet Silphymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lilamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lilimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Nefertimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Parrotmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Peacockmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Petaldramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shutumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Silphymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Toropiamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Yatagaramon (2006 Anime Version)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Zamielmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Lucemon: Satan Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Susanoomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Valdurmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

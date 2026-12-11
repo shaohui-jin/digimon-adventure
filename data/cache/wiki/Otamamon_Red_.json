@@ -1,0 +1,121 @@
+{
+  "title": "Otamamon (Red)",
+  "from": [],
+  "to": [
+    {
+      "name": "Allomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Depthmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Frogmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gekomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gesomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gladimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hookmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Manbomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mantaraymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mantaraymon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mojyamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Octmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ranamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Seadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Seadramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shellmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Snimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Starmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tailmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tortamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Whamon Adult",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Yanmamon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

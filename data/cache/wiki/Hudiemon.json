@@ -1,0 +1,102 @@
+{
+  "title": "Hudiemon",
+  "from": [
+    {
+      "name": "Lalamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mishima Erika",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Morphomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wormmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Archnemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Atlur Kabuterimon (Blue)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cannonbeemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dinobeemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Eosmon (Perfect)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ex-Tyranomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Jewelbeemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kongoumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Lilamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lilimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Orochimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Paildramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pucchiemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Pucchiemon (Green)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scorpiomon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

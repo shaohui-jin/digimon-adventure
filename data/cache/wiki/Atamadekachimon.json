@@ -1,0 +1,17 @@
+{
+  "title": "Atamadekachimon",
+  "from": [
+    {
+      "name": "Minidekachimon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

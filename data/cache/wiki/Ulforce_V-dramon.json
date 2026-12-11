@@ -1,0 +1,162 @@
+{
+  "title": "Ulforce V-dramon",
+  "from": [
+    {
+      "name": "Aero V-dramon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Blossomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Cyberdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Digitamamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dinobeemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Dynasmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dynasmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Garudamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gold V-dramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Grademon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Grand Galemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Megadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megalo Growmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Tyranomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Paildramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sagittarimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ulforce V-dramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "V-dramon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "V-mon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Wingdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Yatagaramon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Dukemon: Crimson Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Imperialdramon: Paladin Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "JESmon GX",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Parallelmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ulforce V-dramon (X-Antibody)",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Ulforce V-dramon Zero",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ulforce V-dramon Future Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zephagamon",
+      "nc": true,
+      "label": "jogress"
+    }
+  ]
+}

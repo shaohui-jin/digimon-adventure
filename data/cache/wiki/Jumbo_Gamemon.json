@@ -1,0 +1,122 @@
+{
+  "title": "Jumbo Gamemon",
+  "from": [
+    {
+      "name": "Anomalocarimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Big Mamemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Bishop Chessmon (White)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Blossomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gawappamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gerbemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hangyomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mach Gaogamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mammon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mega Seadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megalo Growmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Monzaemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rize Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rook Chessmon (Black)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Seahomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shawujinmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tyilinmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Waru Seadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Whamon Perfect",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Yatagaramon (2006 Anime Version)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zudomon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Shine Greymon: Burst Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Xuanwumon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

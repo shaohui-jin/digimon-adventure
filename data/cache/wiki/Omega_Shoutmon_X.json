@@ -1,0 +1,72 @@
+{
+  "title": "Omega Shoutmon X",
+  "from": [
+    {
+      "name": "Meramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omega Shoutmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omekamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon DX",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Siesamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Alphamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dinotigermon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "EBEmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rapidmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X7: Superior Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tiger Vespamon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

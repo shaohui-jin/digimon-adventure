@@ -1,0 +1,137 @@
+{
+  "title": "Vritramon",
+  "from": [
+    {
+      "name": "Agnimon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Agumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ancient Volcamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Birdramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Blue Meramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Fairimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Flare Lizamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Grottemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Growmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Himi Tomoki",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Kanbara Takuya",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Meramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Minamoto Kouji",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Orimoto Izumi",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Peti Meramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shamamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Starmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Agnimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Aldamon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Ancient Greymon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Ancient Volcamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kaiser Greymon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Magna Garurumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Metal Greymon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "title": "Gladimon",
+  "from": [
+    {
+      "name": "Bearmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kotemon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Neamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Otamamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Otamamon (Red)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Otamamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Terriermon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "V-mon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Dark Knightmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dinobeemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Knightmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Mametyramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Mamemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mummymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mistymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tekkamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Vajramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Volcamon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

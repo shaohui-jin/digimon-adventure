@@ -1,0 +1,132 @@
+{
+  "title": "Savior Huckmon",
+  "from": [
+    {
+      "name": "Angemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Arresterdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Bao Huckmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Coredramon (Green)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Firamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gaogamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Strikedramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Targetmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Boltmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Breakdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gankoomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Griffomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "JESmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "JESmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Magna Kidmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Garurumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Metal Seadramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Plesiomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Saber Leomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Slayerdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tiger Vespamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Valkyrimon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

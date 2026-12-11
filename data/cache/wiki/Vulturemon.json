@@ -1,0 +1,42 @@
+{
+  "title": "Vulturemon",
+  "from": [
+    {
+      "name": "Digmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Golemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Togemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tortamon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Blastmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Dinorexmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pharaohmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

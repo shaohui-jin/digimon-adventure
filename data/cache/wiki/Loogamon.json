@@ -1,0 +1,67 @@
+{
+  "title": "Loogamon",
+  "from": [
+    {
+      "name": "Bowmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Peti Meramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Bakemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dokugumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Filmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hanumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Loogarmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Snatchmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Soloogarmon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Tyranomon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

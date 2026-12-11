@@ -1,0 +1,16 @@
+{
+  "title": "Algomon (Ultimate)",
+  "from": [
+    {
+      "name": "Algomon (Perfect)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mummymon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": []
+}

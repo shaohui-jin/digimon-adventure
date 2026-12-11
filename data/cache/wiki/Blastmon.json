@@ -1,0 +1,72 @@
+{
+  "title": "Blastmon",
+  "from": [
+    {
+      "name": "Atlur Kabuterimon (Blue)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "DigiXros",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gogmamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gravimon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Insekimon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Jyagamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mummymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Scorpiomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Triceramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Vulturemon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Dark Knightmon (Blastmon)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gattai Lilithmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Majuu Lilithmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

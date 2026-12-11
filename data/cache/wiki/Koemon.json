@@ -1,0 +1,117 @@
+{
+  "title": "Koemon",
+  "from": [
+    {
+      "name": "Gurimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pukamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tunomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wanyamon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Depthmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gorimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Grottomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hanumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hookmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Igamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kangarumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kaus Gammamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kiwimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kougamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Maquinamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Revolmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sheepmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shellmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tankmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tuchidarumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wezen Gammamon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

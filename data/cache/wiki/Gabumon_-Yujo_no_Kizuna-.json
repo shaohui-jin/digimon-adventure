@@ -1,0 +1,36 @@
+{
+  "title": "Gabumon -Yujo no Kizuna-",
+  "from": [
+    {
+      "name": "Gabumon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Gabumon (Black)",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Metal Garurumon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Were Garurumon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": []
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Lianpumon",
+  "from": [
+    {
+      "name": "Impmon‎",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Kakamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Takinmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Andiramon (Deva)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Sagomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Sanzomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Xingtianmon",
+      "nc": true,
+      "label": ""
+    }
+  ]
+}

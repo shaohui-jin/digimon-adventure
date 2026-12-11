@@ -1,0 +1,82 @@
+{
+  "title": "Grottemon",
+  "from": [
+    {
+      "name": "Gigasmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Goburimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gottsumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gottsumon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hagurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Koemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shibayama Junpei",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Aldamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ancient Volcamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Catch Mamemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dark Superstarmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gigasmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Magna Garurumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Superstarmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vritramon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

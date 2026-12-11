@@ -1,0 +1,42 @@
+{
+  "title": "Death-X-mon",
+  "from": [
+    {
+      "name": "Alphamon: Ouryuken",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Death-X-DORUgoramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "DORUgoramon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "DORUguremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "DORUmon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Millenniumon",
+      "nc": true,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Death-X-DORUgoramon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

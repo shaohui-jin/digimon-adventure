@@ -1,0 +1,102 @@
+{
+  "title": "Huanglongmon",
+  "from": [
+    {
+      "name": "Baihumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dinorexmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "DORUgoramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Fusion of the Four Holy Beasts",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Goddramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Holydramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Huanglongmon: Ruin Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lucemon: Falldown Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Megadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mugendramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Qinglongmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tyilinmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "War Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Xuanwumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zhuqiaomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Dorbickmon Darkness Mode (Huanglongmon)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Huanglongmon: Ruin Mode",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Master",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ouryumon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

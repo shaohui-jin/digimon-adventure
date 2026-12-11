@@ -1,0 +1,57 @@
+{
+  "title": "Shine Greymon: Burst Mode",
+  "from": [
+    {
+      "name": "Apollomon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Chronomon: Holy Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Dukemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Geo Greymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Imperialdramon: Fighter Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Jumbo Gamemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Koromon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mirage Gaogamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Rize Greymon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

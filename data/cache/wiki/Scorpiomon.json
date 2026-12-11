@@ -1,0 +1,172 @@
+{
+  "title": "Scorpiomon",
+  "from": [
+    {
+      "name": "Ankylomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Digmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dobermon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gaogamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gargomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gekomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gokimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Golemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Hudiemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Meramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sangloupmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sealsdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Snimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Stingmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Stingmon (Black)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Thunderbirmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Togemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Tortamon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Ancient Beatmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ancient Sphinxmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Blastmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dukemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gran Kuwagamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Grand Dracumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hi Mugendramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Holydramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Kuzuhamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lilithmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mirage Gaogamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Nidhoggmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Pharaohmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Seraphimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tyrant Kabuterimon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

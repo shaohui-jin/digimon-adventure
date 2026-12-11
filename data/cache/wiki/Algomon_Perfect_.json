@@ -1,0 +1,92 @@
+{
+  "title": "Algomon (Perfect)",
+  "from": [
+    {
+      "name": "Algomon (Adult)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Algomon (Child)",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Chrysalimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Devimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Flare Lizamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Palmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wendimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Wizarmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Woodmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zassoumon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Algomon (Ultimate)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Deathmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Done Devimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Duftmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Piemon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

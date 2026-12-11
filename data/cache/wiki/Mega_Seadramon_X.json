@@ -1,0 +1,182 @@
+{
+  "title": "Mega Seadramon X",
+  "from": [
+    {
+      "name": "Coelamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Death-X-DORUgamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dobermon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Dobermon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "DORUgamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Filmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gesomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gesomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kuwagamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Manbomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mega Seadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nefertimon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Numemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Raptordramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rukamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Seadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Seadramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shellmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Aegisdramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Black War Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Chaosdramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "DORUgoramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Giga Seadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Grandis Kuwagamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Holydramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Leviamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Marin Angemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Piranimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Seadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Plesiomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Plesiomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Seraphimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Skull Mammon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Suijinmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "War Greymon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

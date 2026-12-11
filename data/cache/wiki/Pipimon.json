@@ -1,0 +1,27 @@
+{
+  "title": "Pipimon",
+  "from": [
+    {
+      "name": "Digitama",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Chapmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pyocomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tanemon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

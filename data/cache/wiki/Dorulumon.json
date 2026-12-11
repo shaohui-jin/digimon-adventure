@@ -1,0 +1,152 @@
+{
+  "title": "Dorulumon",
+  "from": [
+    {
+      "name": "Gabumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gabumon (Black)",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Ballistamon SR",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Cerberumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dorulumon + Starmons",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Numemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pandamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rampage Greymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Rhinomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon + Dorulu Cannon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X10",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X3",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X3GM",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X3SD",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X4",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X4B",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X4K",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X4S",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X5",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X5B",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X5S",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X6",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X7",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X7: Superior Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Were Garurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Were Garurumon (Black)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Xros Up Dorulumon (Pawn Chessmon (White))",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Xros Up Omega Shoutmon (Dorulumon)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Yaeger Dorulumon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

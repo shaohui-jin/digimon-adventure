@@ -1,0 +1,52 @@
+{
+  "title": "Seiten Gokuwmon",
+  "from": [
+    {
+      "name": "Cho·Hakkaimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Dijiangmon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Gokuwmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Metal Etemon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Pandamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Sagomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Xingtianmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Enmamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shakamon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

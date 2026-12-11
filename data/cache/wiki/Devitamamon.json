@@ -1,0 +1,82 @@
+{
+  "title": "Devitamamon",
+  "from": [
+    {
+      "name": "Anomalocarimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Death Meramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Digitamamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Evilmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ex-Tyranomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Fantomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Lady Devimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Manticoremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Piccolomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Raiji Ludomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rare Raremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Triceramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Triceramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Belial Vamdemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Moon Millenniumon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

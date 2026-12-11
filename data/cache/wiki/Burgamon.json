@@ -1,0 +1,21 @@
+{
+  "title": "Burgamon",
+  "from": [],
+  "to": [
+    {
+      "name": "Boarmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Burgamon Adult",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Starmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

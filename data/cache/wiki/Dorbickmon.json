@@ -1,0 +1,21 @@
+{
+  "title": "Dorbickmon",
+  "from": [
+    {
+      "name": "DigiXros",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Triceramon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Volcdramon",
+      "nc": true,
+      "label": "jogress"
+    }
+  ],
+  "to": []
+}

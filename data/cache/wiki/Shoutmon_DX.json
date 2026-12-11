@@ -1,0 +1,57 @@
+{
+  "title": "Shoutmon DX",
+  "from": [
+    {
+      "name": "Boutmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "DigiXros",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omega Shoutmon",
+      "nc": true,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Omega Shoutmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omegamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon EX6",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X6",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X7",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X7: Superior Mode",
+      "nc": true,
+      "label": ""
+    }
+  ]
+}

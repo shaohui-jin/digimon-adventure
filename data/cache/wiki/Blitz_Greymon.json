@@ -1,0 +1,107 @@
+{
+  "title": "Blitz Greymon",
+  "from": [
+    {
+      "name": "Agumon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Agumon (2006 Anime Version)",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Agumon (Black)",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Andromon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Anomalocarimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Greymon (2010 Anime Version)",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Greymon (Blue)",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Mamemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Greymon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Metal Greymon (2010 Anime Version)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Greymon (Virus)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Greymon + Cyber Launcher",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Greymon: Alterous Mode‎‎",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Tyranomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Neo Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Omegamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Omegamon Alter-B",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omegamon Alter-S",
+      "nc": true,
+      "label": ""
+    }
+  ]
+}

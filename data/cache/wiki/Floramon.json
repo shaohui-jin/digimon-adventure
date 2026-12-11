@@ -1,0 +1,217 @@
+{
+  "title": "Floramon",
+  "from": [
+    {
+      "name": "Pyocomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tanemon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Yuramon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Akatorimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Angemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Birdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Black Galgomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Black Tailmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ceresmon Medium",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Cockatrimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dobermon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ebidramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Flymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Galemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Garurumon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Harpymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Igamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kabukimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Kabuterimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kiwimon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Kyubimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kyubimon (Silver)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lotusmon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Meicoomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Numemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ponchomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Raremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Red Vegimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Searchmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sepikmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shellmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Stingmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Stingmon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sunflowmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Thunderbirmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Togemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tuchidarumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "V-dramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vegimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Woodmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Youkomon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

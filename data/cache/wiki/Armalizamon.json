@@ -1,0 +1,17 @@
+{
+  "title": "Armalizamon",
+  "from": [
+    {
+      "name": "Gekkomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Monarch Lizamon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

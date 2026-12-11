@@ -1,0 +1,72 @@
+{
+  "title": "Skull Knightmon",
+  "from": [
+    {
+      "name": "Chrysalimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Knightmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Skull Knightmon: Cavalier Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vamdemon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Andromon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Asuramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Belphemon: Rage Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Greymon + Skull Knightmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Hagurumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Knightmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lucemon: Satan Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Marin Devimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Metal Etemon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

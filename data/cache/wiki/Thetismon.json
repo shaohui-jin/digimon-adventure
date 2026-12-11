@@ -1,0 +1,72 @@
+{
+  "title": "Thetismon",
+  "from": [
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Jellymon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Manbomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rukamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tesla Jellymon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Amphimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ancient Mermaimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cthyllamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Marin Angemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Seadramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Platinum Numemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pukumon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

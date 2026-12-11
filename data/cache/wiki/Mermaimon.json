@@ -1,0 +1,177 @@
+{
+  "title": "Mermaimon",
+  "from": [
+    {
+      "name": "Ankylomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Coatlmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Coelamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Depthmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ebidramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Hookmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ikkakumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Karatuki Numemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Nefertimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nefertimon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Octmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Orcamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rukamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Seadramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shakomon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Shellmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Submarimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Tobiumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tylomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tylomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Yukidarumon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Aegisdramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ancient Megatheriumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ancient Mermaimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Babamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dianamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Leviamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Marin Angemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Seadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Neptunemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Plesiomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Qinglongmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Regalecusmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Vikemon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

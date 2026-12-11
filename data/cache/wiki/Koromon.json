@@ -1,0 +1,242 @@
+{
+  "title": "Koromon",
+  "from": [
+    {
+      "name": "Botamon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Digitama",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mokumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nyokimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Yuramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zurumon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Agumon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Agumon (2006 Anime Version)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Agumon (Black)",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Agumon (Black) (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Agumon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Agumon Hakase",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Digital Monster COLOR Godzilla 70th Edition",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Betamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Bushi Agumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Candmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dot Agumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dracomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Falcomon (2006 Anime Version)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gabumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gaomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Geo Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Goburimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Guilmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Huckmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Jazamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kamemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kotemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kudamon (2006 Anime Version)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kunemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lalamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lucemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Monochromon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Monodramon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Digimon Pendulum COLOR Godzilla Edition",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pawn Chessmon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pico Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shine Greymon: Burst Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Tortamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Toy Agumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tyumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "V-mon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Vorvomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "War Greymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Yuki Agumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Yuki Agumon (2006 Anime Version)",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

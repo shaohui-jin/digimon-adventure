@@ -1,0 +1,21 @@
+{
+  "title": "Takutoumon: Wrath Mode",
+  "from": [
+    {
+      "name": "Beowolfmon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Bryweludramon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Takutoumon",
+      "nc": true,
+      "label": ""
+    }
+  ],
+  "to": []
+}

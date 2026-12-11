@@ -1,0 +1,47 @@
+{
+  "title": "Zephagamon",
+  "from": [
+    {
+      "name": "Fujinmon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Gerbemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Grand Galemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pteromon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Ulforce V-dramon",
+      "nc": true,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vortexdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zephagamon ACE",
+      "nc": true,
+      "label": ""
+    }
+  ]
+}

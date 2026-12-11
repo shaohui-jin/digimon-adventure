@@ -1,0 +1,107 @@
+{
+  "title": "Omegamon Zwart Defeat",
+  "from": [
+    {
+      "name": "Bancho Leomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Boltmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Cherubimon (Virtue)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gran Kuwagamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Jijimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Justimon: Blitz Arm",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mirage Gaogamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omegamon Zwart",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ofanimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Platinum Numemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Rust Tyranomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Saint Galgomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Sakuyamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shine Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Venom Vamdemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Victory Greymon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Z'd Garurumon‎",
+      "nc": true,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Omegamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omegamon Alter-B",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omegamon: Merciful Mode",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

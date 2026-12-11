@@ -1,0 +1,27 @@
+{
+  "title": "Fenriloogamon",
+  "from": [
+    {
+      "name": "Helloogarmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mach Gaogamon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Soloogarmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Fenriloogamon: Takemikazuchi",
+      "nc": true,
+      "label": "jogress"
+    }
+  ]
+}

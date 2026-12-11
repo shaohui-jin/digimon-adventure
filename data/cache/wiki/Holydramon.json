@@ -1,0 +1,252 @@
+{
+  "title": "Holydramon",
+  "from": [
+    {
+      "name": "Airdramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Angewomon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Atlur Kabuterimon (Blue)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Atlur Kabuterimon (Red)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Big Mamemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cherubimon (Virtue)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Dinobeemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Garudamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gogmamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Hisyaryumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Holy Angemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Holy Angemon: Priest Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Jewelbeemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Jyagamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Kudamon (2006 Anime Version)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Kyukimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Lamortmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Lilamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Lilimon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Lilimon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mach Gaogamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mega Seadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mega Seadramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ofanimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Okuwamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Okuwamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Orochimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Paildramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Panjyamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Panjyamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Patamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Piccolomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Scorpiomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Seraphimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shakkoumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Silphymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tailmon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Terriermon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Were Garurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Were Garurumon (Black)",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dracomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Holydramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Huanglongmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Imperialdramon: Fighter Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Lucemon: Satan Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omegamon: Merciful Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Qinglongmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

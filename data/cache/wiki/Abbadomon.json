@@ -1,0 +1,11 @@
+{
+  "title": "Abbadomon",
+  "from": [],
+  "to": [
+    {
+      "name": "Abbadomon Core",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

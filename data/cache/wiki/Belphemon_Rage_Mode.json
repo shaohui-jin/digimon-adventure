@@ -1,0 +1,137 @@
+{
+  "title": "Belphemon: Rage Mode",
+  "from": [
+    {
+      "name": "Code Key of Sloth",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Astamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Barbamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Beelzebumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Belphemon: Sleep Mode",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Black Megalo Growmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Crescemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dark Knightmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Demon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "DORUmon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Leviamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Lilithmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Lucemon: Satan Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mammon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megalo Growmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megalo Growmon (Orange)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megalo Growmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mephismon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pandamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Skull Baluchimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Skull Knightmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Titamon",
+      "nc": true,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Belphemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Belphemon: Sleep Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lucemon: Satan Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ogudomon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

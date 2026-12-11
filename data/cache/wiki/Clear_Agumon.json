@@ -1,0 +1,162 @@
+{
+  "title": "Clear Agumon",
+  "from": [
+    {
+      "name": "Gummymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pukamon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Angemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Black Galgomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Clockmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dark Tyranomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dogmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Elephamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Flare Lizamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Geo Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Geremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon (Blue)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Growmon (Orange)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Guardromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Guardromon (Gold)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hyougamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ice Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Igamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Maildramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Numemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Peacockmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Pidmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Revolmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rinkmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shima Unimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tankmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tortamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "V-dramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "XV-mon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

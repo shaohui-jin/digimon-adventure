@@ -1,0 +1,72 @@
+{
+  "title": "Cyberdramon (2010 Anime Version)",
+  "from": [
+    {
+      "name": "Bakemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Devimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Saberdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wizarmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Beelzebumon (2010 Anime Version)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cyberdramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dracomon + Cyberdramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Justimon: Accel Arm",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Greymon + Cyber Launcher",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Neo Vamdemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Noble Pumpmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Piemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "War Greymon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

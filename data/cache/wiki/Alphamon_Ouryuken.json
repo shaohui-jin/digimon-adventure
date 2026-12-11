@@ -1,0 +1,47 @@
+{
+  "title": "Alphamon: Ouryuken",
+  "from": [
+    {
+      "name": "Alphamon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "DORUguremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gaioumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Piranimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ouryumon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Tiger Vespamon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Alphamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Death-X-mon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

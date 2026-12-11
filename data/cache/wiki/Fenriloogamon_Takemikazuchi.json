@@ -1,0 +1,16 @@
+{
+  "title": "Fenriloogamon: Takemikazuchi",
+  "from": [
+    {
+      "name": "Fenriloogamon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Kazuchimon",
+      "nc": true,
+      "label": "jogress"
+    }
+  ],
+  "to": []
+}

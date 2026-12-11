@@ -1,0 +1,72 @@
+{
+  "title": "Atlur Ballistamon",
+  "from": [
+    {
+      "name": "Machmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mail Birdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Raremon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Grand Locomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Heavy Leomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mugendramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X2",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X3",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X4",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X5",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X7",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X7: Superior Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zeke Greymon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

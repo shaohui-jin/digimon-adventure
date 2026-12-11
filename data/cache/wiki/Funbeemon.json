@@ -1,0 +1,107 @@
+{
+  "title": "Funbeemon",
+  "from": [
+    {
+      "name": "Mochimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Puroromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tanemon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Dokugumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "DORUgamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Forgebeemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Flymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ginryumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gold Numemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Guardromon (Gold)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hudiemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kabuterimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kuwagamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omekamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Raptordramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Stingmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Thunderballmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Togemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vespamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Waspmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

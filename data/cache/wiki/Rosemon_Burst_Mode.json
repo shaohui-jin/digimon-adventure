@@ -1,0 +1,56 @@
+{
+  "title": "Rosemon: Burst Mode",
+  "from": [
+    {
+      "name": "Babamon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Dianamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Lalamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Lilamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mastemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Minervamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ofanimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Rosemon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Sakuyamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Sunflowmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": []
+}

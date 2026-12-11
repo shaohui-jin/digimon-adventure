@@ -1,0 +1,172 @@
+{
+  "title": "Mephismon",
+  "from": [
+    {
+      "name": "Apocalymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Baromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Black Growmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Bomber Nanimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Boogiemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Devidramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dinohumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dokugumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Duskmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Evilmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gargomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kyubimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kyubimon (Silver)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Meramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Orgemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Porcupamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sangloupmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wendimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wizarmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Barbamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Belphemon: Rage Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Demon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gran Kuwagamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Grand Dracumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gulfmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Marsmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mephismon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Metal Seadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Piemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sakuyamon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

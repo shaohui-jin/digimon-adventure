@@ -1,0 +1,47 @@
+{
+  "title": "Sakuyamon: Miko Mode",
+  "from": [
+    {
+      "name": "Kuzuhamon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Panjyamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sakuyamon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Taomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Taomon (Silver)",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Kuzuhamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sakuyamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sakuyamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

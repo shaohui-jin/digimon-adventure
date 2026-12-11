@@ -1,0 +1,92 @@
+{
+  "title": "Sirenmon",
+  "from": [
+    {
+      "name": "Angemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dobermon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ebidramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gekomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hookmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Karatuki Numemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kiwimon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Ranamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wolfmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Yukidarumon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Ancient Garurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ancient Megatheriumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ancient Mermaimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ceresmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Magna Garurumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Marin Angemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Regalecusmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

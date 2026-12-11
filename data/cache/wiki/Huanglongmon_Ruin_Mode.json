@@ -1,0 +1,22 @@
+{
+  "title": "Huanglongmon: Ruin Mode",
+  "from": [
+    {
+      "name": "Huanglongmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Master",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Huanglongmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

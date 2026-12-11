@@ -1,0 +1,147 @@
+{
+  "title": "Goddramon",
+  "from": [
+    {
+      "name": "Aero V-dramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cyberdramon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Duramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Flaremon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gigadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hisyaryumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Holy Angemon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Holy Angemon: Priest Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Karatenmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Master Tyranomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Paildramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Raiji Ludomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Seahomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shakkoumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X5",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Superstarmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Triceramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Triceramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vermillimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Yatagaramon (2006 Anime Version)",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Goddramon (X-Antibody)",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Hououmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Huanglongmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mirage Gaogamon: Burst Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Qinglongmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Xuanwumon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

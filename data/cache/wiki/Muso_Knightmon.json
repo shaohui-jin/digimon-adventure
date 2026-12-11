@@ -1,0 +1,37 @@
+{
+  "title": "Muso Knightmon",
+  "from": [
+    {
+      "name": "DigiXros",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Dark Knightmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Darkness Bagramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Grey Knightsmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lord Knightmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mega Muso Knightmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "title": "Chaosmon",
+  "from": [
+    {
+      "name": "Bancho Leomon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Darkdramon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Mercurymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Sleipmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Valdurmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Dukemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omegamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ulforce V-dramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ultimate Chaosmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

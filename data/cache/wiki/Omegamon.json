@@ -1,0 +1,172 @@
+{
+  "title": "Omegamon",
+  "from": [
+    {
+      "name": "Agumon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Angewomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Black War Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dinorexmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Dynasmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Dynasmon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gabumon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Garurumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Holy Angemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Master Tyranomon‎",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Garurumon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Metal Garurumon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Garurumon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mirage Gaogamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mugendramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Omegamon Alter-S",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omegamon Shuang Wu",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omegamon Zwart",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omegamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shine Greymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "War Greymon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "War Greymon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Were Garurumon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Imperialdramon: Dragon Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Imperialdramon: Paladin Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Omegamon Alter-B",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omegamon Shuang Wu",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Omegamon Zwart",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omegamon: Merciful Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omegamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omega Shoutmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

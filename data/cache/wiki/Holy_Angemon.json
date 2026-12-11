@@ -1,0 +1,412 @@
+{
+  "title": "Holy Angemon",
+  "from": [
+    {
+      "name": "Angemon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Ankylomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Baalmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Bakemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Black Tailmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Centalmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Clockmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Digmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Fladramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Garurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Garurumon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Garurumon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gulus Gammamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gururumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Harpymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Holy Angemon: Priest Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Liamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lighdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lopmon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Patamon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Pegasmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pidmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Raptordramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Reppamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rhinomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rhinomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Siesamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sorcerimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Starmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Sunflowmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Swanmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tailmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tailmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tokomon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Turuiemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Unimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Witchmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wizarmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "XV-mon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "XV-mon (Black)",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Alphamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Barbamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Beelzebumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Belial Vamdemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Black Seraphimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cherubimon (Virtue)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Clavis Angemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Demon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dominimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dukemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dynasmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Goddramon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Holy Angemon: Priest Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Holydramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hououmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "JESmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Jijimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Jupitermon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lilithmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lord Knightmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lucemon: Falldown Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lucemon: Satan Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Magnamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Marin Angemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Etemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Garurumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Metamormon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Murmukusmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Ofanimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omegamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Omegamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Qinglongmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Seraphimon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Shakamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shine Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Slash Angemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Valkyrimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vikemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "War Greymon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

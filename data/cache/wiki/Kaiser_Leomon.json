@@ -1,0 +1,167 @@
+{
+  "title": "Kaiser Leomon",
+  "from": [
+    {
+      "name": "Duskmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Filmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gaogamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Kimura Kouichi",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Leomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Liamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Löwemon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Mad Leomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Minamoto Kouji",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Numemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Saber Leomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sheepmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shibayama Junpei",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Velgrmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Ancient Sphinxmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Bagramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Beel Starmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cherubimon (Vice) (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Deathmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dinorexmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dinotigermon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Grappu Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Loader Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Löwemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Magna Garurumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mugendramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ofanimon: Falldown Mode (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Raihimon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Ultimate Brachimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vritramon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

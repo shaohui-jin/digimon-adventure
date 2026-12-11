@@ -1,0 +1,22 @@
+{
+  "title": "Chaosmon: Valdur Arm",
+  "from": [
+    {
+      "name": "Bancho Leomon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Valdurmon",
+      "nc": true,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Ultimate Chaosmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

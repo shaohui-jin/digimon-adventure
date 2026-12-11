@@ -1,0 +1,47 @@
+{
+  "title": "Bubbmon",
+  "from": [
+    {
+      "name": "Sapotama",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Lady Devimon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Metal Mamemon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Mochimon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Nyaromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Otamamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pyocomon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Tanemon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

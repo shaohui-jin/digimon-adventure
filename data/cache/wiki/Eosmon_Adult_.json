@@ -1,0 +1,52 @@
+{
+  "title": "Eosmon (Adult)",
+  "from": [
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Monodramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Morphomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wolfmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Eosmon (Perfect)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Loader Leomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Locomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Rebellimon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

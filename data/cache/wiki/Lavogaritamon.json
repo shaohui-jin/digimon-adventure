@@ -1,0 +1,52 @@
+{
+  "title": "Lavogaritamon",
+  "from": [
+    {
+      "name": "Birdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lavorvomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Meramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Tyranomon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Ancient Volcamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Cannondramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Marsmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Volcanicdramon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "title": "Shoutmon X2",
+  "from": [
+    {
+      "name": "Ballistamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "DigiXros",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon (Black)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon (Blue)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon (King Ver.)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon (Yellow)",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Omega Shoutmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon + Dorulu Cannon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon + Star Sword",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X2 Plus M",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X3",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X3GM",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X3SD",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X4",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X4B",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X4S",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X5",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X5B",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X7",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

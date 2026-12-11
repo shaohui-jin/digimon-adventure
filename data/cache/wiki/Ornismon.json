@@ -1,0 +1,51 @@
+{
+  "title": "Ornismon",
+  "from": [
+    {
+      "name": "Entmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Garudamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hippogriffomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hououmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Insekimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lilamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Parrotmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shakkoumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Silphymon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": []
+}

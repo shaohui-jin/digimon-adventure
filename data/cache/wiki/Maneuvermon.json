@@ -1,0 +1,17 @@
+{
+  "title": "Maneuvermon",
+  "from": [
+    {
+      "name": "Turbomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Dalphomon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

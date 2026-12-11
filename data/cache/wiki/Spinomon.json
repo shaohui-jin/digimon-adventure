@@ -1,0 +1,107 @@
+{
+  "title": "Spinomon",
+  "from": [
+    {
+      "name": "Ajatarmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Archnemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Blossomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Bombermon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Canoweissmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "DORUguremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ghilliedhumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Jewelbeemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Jyagamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lilimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mametyramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Skull Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Toropiamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Triceramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Triceramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Volcdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Yatagaramon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ulforce V-dramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

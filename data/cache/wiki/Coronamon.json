@@ -1,0 +1,112 @@
+{
+  "title": "Coronamon",
+  "from": [
+    {
+      "name": "Peti Meramon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Pukamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sunmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tokomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wanyamon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Agnimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Apollomon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Bao Huckmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Birdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Coredramon (Green)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Firamon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Gaogamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Geo Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Growmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Growmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lynxmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Meramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pidmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Sorcerimon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

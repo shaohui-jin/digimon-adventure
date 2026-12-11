@@ -1,0 +1,17 @@
+{
+  "title": "Aegiochusmon: Green",
+  "from": [
+    {
+      "name": "Aegiomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Jupitermon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

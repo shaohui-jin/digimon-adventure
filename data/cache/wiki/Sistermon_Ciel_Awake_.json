@@ -1,0 +1,22 @@
+{
+  "title": "Sistermon Ciel (Awake)",
+  "from": [
+    {
+      "name": "Sistermon Ciel",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sistermon Noir",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Savior Huckmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

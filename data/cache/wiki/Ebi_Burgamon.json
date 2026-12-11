@@ -1,0 +1,31 @@
+{
+  "title": "Ebi Burgamon",
+  "from": [],
+  "to": [
+    {
+      "name": "Burgamon Adult",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cockatrimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ebidramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kabuterimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Octmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

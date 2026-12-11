@@ -1,0 +1,22 @@
+{
+  "title": "Hi-Vision Monitamon",
+  "from": [
+    {
+      "name": "DigiXros",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Monitamon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Mervamon Wide Hi-Vision Sword",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

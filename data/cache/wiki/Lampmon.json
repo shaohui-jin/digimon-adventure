@@ -1,0 +1,46 @@
+{
+  "title": "Lampmon",
+  "from": [
+    {
+      "name": "Asuramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Digitamamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Insekimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mamemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mamemon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Metal Mamemon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Metal Mamemon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shakkoumon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": []
+}

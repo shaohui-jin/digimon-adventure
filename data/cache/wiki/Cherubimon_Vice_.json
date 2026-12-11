@@ -1,0 +1,92 @@
+{
+  "title": "Cherubimon (Vice)",
+  "from": [
+    {
+      "name": "Andiramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Andiramon (Deva)",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Cherubimon (Virtue)",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Great Gryzmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Infermon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lopmon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Makuramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Metal Greymon (Virus)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mistymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pajiramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Rapidmon Perfect",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Sinduramon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Cherubimon (Vice) (X-Antibody)",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Cherubimon (Virtue)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Chronomon: Destroy Mode (Robot)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Jougamon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Shine Greymon: Ruin Mode",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

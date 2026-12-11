@@ -1,0 +1,47 @@
+{
+  "title": "Sistermon Noir",
+  "from": [
+    {
+      "name": "Dracumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lunamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sistermon Blanc",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Lady Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pandamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Savior Huckmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sistermon Ciel (Awakened)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sistermon Noir (Awakened)",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

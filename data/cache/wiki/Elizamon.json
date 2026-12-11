@@ -1,0 +1,21 @@
+{
+  "title": "Elizamon",
+  "from": [],
+  "to": [
+    {
+      "name": "Dimetromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lamiamon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Medusamon",
+      "nc": false,
+      "label": "warp"
+    }
+  ]
+}

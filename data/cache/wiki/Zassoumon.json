@@ -1,0 +1,87 @@
+{
+  "title": "Zassoumon",
+  "from": [
+    {
+      "name": "Alraumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dokunemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Elecmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Elecmon (Violet)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Modoki Betamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tinkermon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Algomon (Perfect)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Blossomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Brachimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Jet Silphymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Lilamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Peacockmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Petaldramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shutumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Tonosama Gekomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zamielmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

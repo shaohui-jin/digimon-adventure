@@ -1,0 +1,16 @@
+{
+  "title": "Taotiemon",
+  "from": [
+    {
+      "name": "Belphemon: Sleep Mode",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Raijinmon",
+      "nc": true,
+      "label": "jogress"
+    }
+  ],
+  "to": []
+}

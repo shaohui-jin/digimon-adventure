@@ -1,0 +1,82 @@
+{
+  "title": "Pteranomon",
+  "from": [
+    {
+      "name": "Armadimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Falcomon (2006 Anime Version)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kokuwamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kokuwamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Muchomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Patamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Piyomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Andromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Blossomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Garudamon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mad Leomon: Armed Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mametyramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Pteranomon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Triceramon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Zeed Millenniumon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

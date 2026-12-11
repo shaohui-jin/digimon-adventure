@@ -1,0 +1,22 @@
+{
+  "title": "Gaossmon",
+  "from": [
+    {
+      "name": "Chibickmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Greymon (2010 Anime Version)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Imperialdramon: Fighter Mode",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

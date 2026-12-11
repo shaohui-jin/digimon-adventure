@@ -1,0 +1,107 @@
+{
+  "title": "Louwemon",
+  "from": [
+    {
+      "name": "Bakumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Duskmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kaiser Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kimura Kouichi",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Liollmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Minamoto Kouji",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Monodramon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shibayama Junpei",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Terriermon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Ancient Sphinxmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Duskmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Justimon: Blitz Arm",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kaiser Leomon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Loader Leomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Magna Garurumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Raihimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Skull Satamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Velgrmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Vritramon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

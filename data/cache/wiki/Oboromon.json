@@ -1,0 +1,62 @@
+{
+  "title": "Oboromon",
+  "from": [
+    {
+      "name": "Dokugumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Fugamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ginryumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kokeshimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Musyamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zubaeagermon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Amaterasumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Durandamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ouryumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tengumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Zanbamon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

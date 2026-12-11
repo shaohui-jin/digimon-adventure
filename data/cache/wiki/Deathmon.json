@@ -1,0 +1,152 @@
+{
+  "title": "Deathmon",
+  "from": [
+    {
+      "name": "Algomon (Perfect)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Barbamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Cerberumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Chimairamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Devimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Digitamamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Dinobeemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ex-Tyranomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Giromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Jyagamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Jyureimon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Kaiser Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Loader Leomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Megadramon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Monzaemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mummymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nanomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Neo Devimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Paildramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Pandamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Phascomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Raihimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Sephirothmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Skull Satamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Soundbirdmon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Velgrmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Belial Vamdemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Deathmon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hadesmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

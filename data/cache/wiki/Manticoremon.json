@@ -1,0 +1,77 @@
+{
+  "title": "Manticoremon",
+  "from": [
+    {
+      "name": "Angemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Baluchimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Black Tailmon Uver.",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Growmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Hover Espimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mimicmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Reppamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tia Ludomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Ancient Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Bryweludramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Deathmon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Devitamamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dukemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Qinglongmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

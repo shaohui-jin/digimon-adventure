@@ -1,0 +1,47 @@
+{
+  "title": "Bryweludramon",
+  "from": [
+    {
+      "name": "Digitamamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Manticoremon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Piccolomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Raiji Ludomon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Rare Raremon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Ragna Lordmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Takutoumon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Takutoumon: Wrath Mode",
+      "nc": true,
+      "label": "jogress"
+    }
+  ]
+}

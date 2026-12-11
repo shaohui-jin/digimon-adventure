@@ -1,0 +1,62 @@
+{
+  "title": "Exermon",
+  "from": [
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pulsemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Atlur Kabuterimon (Blue)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Boutmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Climbmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Divemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Okuwamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pistmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shootmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tempomon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

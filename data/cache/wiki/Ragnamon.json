@@ -1,0 +1,67 @@
+{
+  "title": "Ragnamon",
+  "from": [
+    {
+      "name": "Andromon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Arcturusmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Big Mamemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Cyberdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Destromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Knightmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Master Tyranomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "EX11-046 Ragnamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Siriusmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Snatchmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Gaiamon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

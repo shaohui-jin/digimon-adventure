@@ -1,0 +1,47 @@
+{
+  "title": "Ajatarmon",
+  "from": [
+    {
+      "name": "Parasaurmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Snimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Sunflowmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Vegimon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Bloom Lordmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hydramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Rafflesimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Spinomon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

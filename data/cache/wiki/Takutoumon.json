@@ -1,0 +1,42 @@
+{
+  "title": "Takutoumon",
+  "from": [
+    {
+      "name": "Beowolfmon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Bryweludramon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Sagomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sanzomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Xingtianmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Shakamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Takutoumon: Wrath Mode",
+      "nc": true,
+      "label": ""
+    }
+  ]
+}

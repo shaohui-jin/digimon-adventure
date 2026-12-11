@@ -1,0 +1,152 @@
+{
+  "title": "Parrotmon",
+  "from": [
+    {
+      "name": "Akatorimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Algomon (Adult)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Aquilamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Birdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cockatrimon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Dokugumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Garurumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gorimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Harpymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Meicoomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Numemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Peckmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Petermon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Raptordramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Saberdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Thunderbirmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Unimon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Ancient Irismon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ancient Troiamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Cres Garurumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Crossmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Griffomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hououmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Garurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nidhoggmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ornismon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ravmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Seraphimon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

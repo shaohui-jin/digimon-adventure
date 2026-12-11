@@ -1,0 +1,37 @@
+{
+  "title": "Lilithmon X",
+  "from": [
+    {
+      "name": "Lilithmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Metal Piranimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ofanimon: Falldown Mode (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rosemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Ogudomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ogudomon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

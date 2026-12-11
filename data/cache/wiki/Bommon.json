@@ -1,0 +1,22 @@
+{
+  "title": "Bommon",
+  "from": [
+    {
+      "name": "Digitama",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Commandramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Missimon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

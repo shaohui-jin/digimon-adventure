@@ -1,0 +1,157 @@
+{
+  "title": "Vermillimon",
+  "from": [
+    {
+      "name": "Ankylomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Cyclomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dark Tyranomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ebidramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Fladramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Flare Lizamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Geo Greymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon (Blue)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Monochromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Monochromon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mori Shellmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nise Drimogemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Stegomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Togemogumon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Ancient Volcamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Black War Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cannondramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dukemon: Crimson Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Examon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gaioumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Goddramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Imperialdramon: Dragon Mode (Black)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mugendramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omegamon Zwart",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Rosemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Skull Mammon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Victory Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "War Greymon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

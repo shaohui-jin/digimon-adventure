@@ -1,0 +1,47 @@
+{
+  "title": "Venusmon",
+  "from": [
+    {
+      "name": "Angewomon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Piccolomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shellmon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Taomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Holydramon (X-Antibody)",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Jupitermon: Wrath Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shagaramon",
+      "nc": true,
+      "label": "jogress"
+    }
+  ]
+}

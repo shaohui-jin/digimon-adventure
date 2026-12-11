@@ -1,0 +1,167 @@
+{
+  "title": "Superstarmon",
+  "from": [
+    {
+      "name": "Agnimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Geremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Grottemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Igamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Knight Chessmon (White)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Marin Angemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Meramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Nanimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Numemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omekamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Revolmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shima Unimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Starmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Starmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Swanmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Thunderballmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Thunderballmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vademon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Ancient Greymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ancient Volcamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ancient Wisemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gankoomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Goddramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gold Numemon (Ultimate)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Justimon: Blitz Arm",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kaiser Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Marin Angemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Platinum Numemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Prince Mamemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Susanoomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Xros Up Tuwarmon (Superstarmon)",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

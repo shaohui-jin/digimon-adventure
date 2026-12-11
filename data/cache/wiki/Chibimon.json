@@ -1,0 +1,17 @@
+{
+  "title": "Chibimon",
+  "from": [
+    {
+      "name": "Chicomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "V-mon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

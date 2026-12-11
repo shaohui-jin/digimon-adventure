@@ -1,0 +1,27 @@
+{
+  "title": "Puroromon",
+  "from": [
+    {
+      "name": "Pupumon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "DORUmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Funbeemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ryudamon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "title": "Fujinmon",
+  "from": [
+    {
+      "name": "Cyberdramon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Garudamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Garudamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Justimon: Blitz Arm",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nanomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Silphymon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Raidenmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Yihumon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Zephagamon",
+      "nc": true,
+      "label": "jogress"
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "title": "Ancient Volcamon",
+  "from": [
+    {
+      "name": "Aldamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Blue Meramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Bomber Nanimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Dark Superstarmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Death Meramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "DigiXros",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Etemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Flaremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gigasmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gogmamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Golemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Groundramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Insekimon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Kenkimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Lavogaritamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mach Gaogamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Master Tyranomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Orochimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Pile Volcamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Superstarmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vermillimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Volcamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vritramon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Apocalymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Chaosdramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gattai Ancient Volcamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Susanoomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Vritramon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

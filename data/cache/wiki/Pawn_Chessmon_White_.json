@@ -1,0 +1,102 @@
+{
+  "title": "Pawn Chessmon (White)",
+  "from": [
+    {
+      "name": "Budmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Puttimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wanyamon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Angemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ankylomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Bishop Chessmon (White)",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "G-Cutemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gold V-dramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Guardromon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Hookmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Knight Chessmon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Knight Chessmon (White)",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Pawn Gaossmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Pawn Shoutmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Platinum Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Revolmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X4K",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Starmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Xros Up Dorulumon (Pawn Chessmon (White))",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

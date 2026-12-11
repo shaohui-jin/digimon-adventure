@@ -1,0 +1,31 @@
+{
+  "title": "Chicchimon",
+  "from": [],
+  "to": [
+    {
+      "name": "Dot Falcomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Falcomon (2006 Anime Version)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hyokomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Muchomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Penmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

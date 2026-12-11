@@ -1,0 +1,147 @@
+{
+  "title": "Cherubimon (Virtue)",
+  "from": [
+    {
+      "name": "Andiramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Andiramon (Deva)",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Bastemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Cherubimon (Vice)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Crescemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ex-Tyranomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Holy Angemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Insekimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lopmon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Makuramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Metal Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Monzaemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Pajiramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Piccolomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Prairiemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Rapidmon Perfect",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shakkoumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Silphymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sinduramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Terriermon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Cherubimon (Vice)",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Cherubimon (Vice) (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cherubimon (Virtue) (X-Antibody)",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Erlangmon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Erlangmon: Blast Mode",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Holydramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Omegamon Zwart Defeat",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Qinglongmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

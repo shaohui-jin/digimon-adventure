@@ -1,0 +1,16 @@
+{
+  "title": "Nyabootmon",
+  "from": [
+    {
+      "name": "Cendrillmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Chaperomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": []
+}

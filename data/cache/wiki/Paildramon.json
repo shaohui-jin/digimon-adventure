@@ -1,0 +1,387 @@
+{
+  "title": "Paildramon",
+  "from": [
+    {
+      "name": "Angemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ankylomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Black Galgomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Chamelemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cyclomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Dinohumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Digmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Fladramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Garurumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Garurumon (Black)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Garurumon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Geo Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gokimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon (2010 Anime Version)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Greymon (Blue)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Greymon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Hudiemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kabuterimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Kuwagamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Kuwagamon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lighdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Magnamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Magnamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Maildramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Meicoomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Monodramon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Reppamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sethmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shadramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Snimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Stingmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Stingmon (Black)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Strikedramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Submarimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tuskmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tylomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tylomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tyranomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "V-dramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "V-dramon (Black)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "V-mon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "XV-mon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "XV-mon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Yaksamon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Ancient Greymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ancient Sphinxmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Anubimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Bancho Stingmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Chaosdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Darkdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Deathmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "DORUgoramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dukemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Goddramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gran Kuwagamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Grand Locomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gundramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Heavy Leomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Herakle Kabuterimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Imperialdramon: Dragon Mode",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Imperialdramon: Dragon Mode (Black)",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Imperialdramon: Fighter Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Imperialdramon: Paladin Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Magnamon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Megidramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mercurymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Metal Garurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Seadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pile Volcamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Seraphimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ulforce V-dramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Valdurmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "War Greymon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

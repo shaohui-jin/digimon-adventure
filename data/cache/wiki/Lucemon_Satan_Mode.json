@@ -1,0 +1,92 @@
+{
+  "title": "Lucemon: Satan Mode",
+  "from": [
+    {
+      "name": "Ancient Garurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ancient Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ancient Irismon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ancient Troiamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ancient Wisemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Beelzebumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Belphemon: Rage Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Holy Angemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Holydramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lucemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lucemon: Falldown Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Piemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sinduramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Skull Knightmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Belphemon: Rage Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Lucemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lucemon: Larva",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

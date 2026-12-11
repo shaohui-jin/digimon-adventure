@@ -1,0 +1,82 @@
+{
+  "title": "Rafflesimon",
+  "from": [
+    {
+      "name": "Aero V-dramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ajatarmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Archnemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Blossomon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Gerbemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Jewelbeemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lilimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lilimon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lotusmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Lucemon: Falldown Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rosemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Toropiamon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Bloom Lordmon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Lord Knightmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Minervamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

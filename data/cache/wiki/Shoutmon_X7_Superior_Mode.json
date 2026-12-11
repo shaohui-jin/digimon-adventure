@@ -1,0 +1,26 @@
+{
+  "title": "Shoutmon X7: Superior Mode",
+  "from": [
+    {
+      "name": "Beelzebumon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "DigiXros",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon (2010 Anime Version)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon DX",
+      "nc": true,
+      "label": "jogress"
+    }
+  ],
+  "to": []
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Shoutmon + Jet Sparrow",
+  "from": [
+    {
+      "name": "Shoutmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Sparrowmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Shoutmon X5",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X5B",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

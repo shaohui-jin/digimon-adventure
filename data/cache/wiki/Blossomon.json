@@ -1,0 +1,272 @@
+{
+  "title": "Blossomon",
+  "from": [
+    {
+      "name": "Bakemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Birdramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Blade Kuwagamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dokugumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Floramon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Flybeemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gawappamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kiwimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kuwagamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Kuwagamon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mothmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Octmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Parasaurmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Peckmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pteranomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Pteranomon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Red Vegimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Reppamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shellmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Snimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Starmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sunflowmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Togemon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Togemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tylomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tylomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vegimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Woodmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zassoumon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Anubimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Barbamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Bloom Lordmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Boltmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ceresmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ceresmon Medium",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Crossmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Griffomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hydramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Jumbo Gamemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lilithmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Lotusmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Garurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Seadramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Plesiomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Rafflesimon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Ravmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rosemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Saber Leomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Sleipmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Spinomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ulforce V-dramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Xros Up Arresterdramon (Blossomon)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Xuanwumon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

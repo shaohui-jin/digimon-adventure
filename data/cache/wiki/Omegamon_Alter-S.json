@@ -1,0 +1,57 @@
+{
+  "title": "Omegamon Alter-S",
+  "from": [
+    {
+      "name": "Agumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Blitz Greymon‎‎",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Cres Garurumon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Gabumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Omegamon Shuang Wu",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Omegamon Alter-B",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Omegamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omegamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omegamon Alter-B‎‎",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omegamon: Merciful Mode",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

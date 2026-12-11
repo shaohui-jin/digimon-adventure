@@ -1,0 +1,16 @@
+{
+  "title": "Chikurimon",
+  "from": [],
+  "to": [
+    {
+      "name": "Mad Leomon: Armed Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pile Volcamon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

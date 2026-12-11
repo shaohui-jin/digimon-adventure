@@ -1,0 +1,22 @@
+{
+  "title": "Sistermon Blanc (Awake)",
+  "from": [
+    {
+      "name": "Sistermon Blanc",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Bao Huckmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sistermon Noir (Awakened)",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

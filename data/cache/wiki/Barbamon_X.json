@@ -1,0 +1,82 @@
+{
+  "title": "Barbamon X",
+  "from": [
+    {
+      "name": "Bagramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Barbamon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Black War Greymon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cherubimon (Vice) (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dark Knightmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dinorexmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Giga Seadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Grandis Kuwagamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Piranimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ofanimon: Falldown Mode (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rosemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Skull Mammon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ultimate Brachimon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Ogudomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ogudomon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

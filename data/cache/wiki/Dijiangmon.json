@@ -1,0 +1,52 @@
+{
+  "title": "Dijiangmon",
+  "from": [
+    {
+      "name": "Andiramon (Deva)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Cho·Hakkaimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Digitama",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Gokuwmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Huankunmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Xingtianmon",
+      "nc": true,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Enmamon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Seiten Gokuwmon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Shakamon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

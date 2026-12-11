@@ -1,0 +1,42 @@
+{
+  "title": "Hopmon",
+  "from": [
+    {
+      "name": "Ketomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Gabumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Jazamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Junkmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Monodramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "V-mon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wolfmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

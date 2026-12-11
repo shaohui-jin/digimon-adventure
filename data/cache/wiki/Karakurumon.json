@@ -1,0 +1,47 @@
+{
+  "title": "Karakurumon",
+  "from": [
+    {
+      "name": "Kokeshimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Musyamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shellmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Siesamon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Kaguyamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ravmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ryugumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Yukinamon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

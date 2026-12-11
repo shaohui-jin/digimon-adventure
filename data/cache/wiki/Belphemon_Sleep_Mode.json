@@ -1,0 +1,87 @@
+{
+  "title": "Belphemon: Sleep Mode",
+  "from": [
+    {
+      "name": "Andiramon (Deva)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Astamon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Belphemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Belphemon: Rage Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Digitama",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Digitamamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ex-Tyranomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Fantomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Insekimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wisemon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Belphemon: Rage Mode",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Belphemon (X-Antibody)",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Ogudomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Taotiemon",
+      "nc": true,
+      "label": "jogress"
+    }
+  ]
+}

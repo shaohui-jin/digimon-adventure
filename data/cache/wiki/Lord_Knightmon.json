@@ -1,0 +1,97 @@
+{
+  "title": "Lord Knightmon",
+  "from": [
+    {
+      "name": "Angewomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Crescemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Grappu Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Holy Angemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Jet Silphymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Kishibe Rie",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Knightmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Mistymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Peacockmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Petaldramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shutumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Taomon (Silver)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zamielmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Bloom Lordmon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Dukemon: Crimson Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Imperialdramon: Paladin Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "JESmon GX",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lord Knightmon (X-Antibody)",
+      "nc": true,
+      "label": ""
+    }
+  ]
+}

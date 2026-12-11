@@ -1,0 +1,27 @@
+{
+  "title": "Xiangpengmon",
+  "from": [
+    {
+      "name": "Arkhai Angemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Huankunmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Sagomon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Shakamon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

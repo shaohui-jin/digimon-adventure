@@ -1,0 +1,42 @@
+{
+  "title": "Cutemon",
+  "from": [
+    {
+      "name": "Pyocomon",
+      "nc": true,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Asuramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "G-Cutemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "ShouCutemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Tyranomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Unimon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "V-mon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

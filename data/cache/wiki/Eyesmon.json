@@ -1,0 +1,22 @@
+{
+  "title": "Eyesmon",
+  "from": [
+    {
+      "name": "Eyesmon: Scatter Mode",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Orochimon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

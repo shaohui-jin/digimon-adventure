@@ -1,0 +1,11 @@
+{
+  "title": "Gravimon",
+  "from": [],
+  "to": [
+    {
+      "name": "Blastmon",
+      "nc": true,
+      "label": "jogress"
+    }
+  ]
+}

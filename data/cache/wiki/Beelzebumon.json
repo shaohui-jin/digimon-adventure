@@ -1,0 +1,292 @@
+{
+  "title": "Beelzebumon",
+  "from": [
+    {
+      "name": "Code Key of Gluttony",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Andiramon (Deva)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Angewomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Archnemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Astamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Baalmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Bastemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Beelzebumon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Beelzebumon: Blast Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Black Megalo Growmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Caturamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cerberumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dark Knightmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Death Meramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dracumon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Garudamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Holy Angemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Impmon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Impmon (X-Antibody)",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Indaramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Infermon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kumbhiramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lady Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Majiramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Makuramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mammon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Matadrmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mihiramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mummymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Neo Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pajiramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pumpmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sandiramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sinduramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Skull Satamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vajramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vamdemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vikaralamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Waru Monzaemon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Beelzebumon (2010 Anime Version)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Beelzebumon (X-Antibody)",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Beelzebumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Beelzebumon: Blast Mode",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Belphemon: Rage Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Enmamon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Jet Mervamon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Lucemon: Satan Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nezhamon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Nezhamon: Crimson Mode",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Ogudomon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Ogudomon (X-Antibody)",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X4B",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X5B",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X7",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X7: Superior Mode",
+      "nc": true,
+      "label": "jogress"
+    }
+  ]
+}

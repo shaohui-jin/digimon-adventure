@@ -1,0 +1,21 @@
+{
+  "title": "Minervamon X",
+  "from": [
+    {
+      "name": "Minervamon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Rafflesimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sleipmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": []
+}

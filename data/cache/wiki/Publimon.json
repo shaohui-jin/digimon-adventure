@@ -1,0 +1,22 @@
+{
+  "title": "Publimon",
+  "from": [
+    {
+      "name": "Angoramon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Digitamamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Oleamon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

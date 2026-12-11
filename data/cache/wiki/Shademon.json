@@ -1,0 +1,42 @@
+{
+  "title": "Shademon",
+  "from": [
+    {
+      "name": "DigiXros",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Chimairamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Luminamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Luminamon (Nene Ver.)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mugendramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shademon (Haruko Ver.)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shademon (Nene Ver.)",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

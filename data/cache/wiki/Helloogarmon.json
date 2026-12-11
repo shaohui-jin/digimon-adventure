@@ -1,0 +1,32 @@
+{
+  "title": "Helloogarmon",
+  "from": [
+    {
+      "name": "Loogarmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Snatchmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tyranomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Fenriloogamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rasenmon: Fury Mode",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

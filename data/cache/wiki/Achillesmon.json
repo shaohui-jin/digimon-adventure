@@ -1,0 +1,36 @@
+{
+  "title": "Achillesmon",
+  "from": [
+    {
+      "name": "Boutmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Climbmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Divemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Pistmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shootmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tempomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": []
+}

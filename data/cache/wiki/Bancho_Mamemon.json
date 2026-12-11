@@ -1,0 +1,17 @@
+{
+  "title": "Bancho Mamemon",
+  "from": [
+    {
+      "name": "Mamemon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Prince Mamemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

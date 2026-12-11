@@ -1,0 +1,42 @@
+{
+  "title": "Rasenmon: Fury Mode",
+  "from": [
+    {
+      "name": "Helloogarmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Herissmon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Mametyramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rasenmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Stiffilmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Diablomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rasenmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

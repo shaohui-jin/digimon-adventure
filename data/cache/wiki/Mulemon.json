@@ -1,0 +1,27 @@
+{
+  "title": "Mulemon",
+  "from": [
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Maquinamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Mockingbirdmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

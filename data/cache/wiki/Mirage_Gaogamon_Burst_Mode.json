@@ -1,0 +1,46 @@
+{
+  "title": "Mirage Gaogamon: Burst Mode",
+  "from": [
+    {
+      "name": "Beowolfmon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Gaogamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gaomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Goddramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mach Gaogamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sleipmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Prince Mamemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Vikemon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": []
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Shoutmon X5S",
+  "from": [
+    {
+      "name": "Shoutmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon (King Ver.)",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": []
+}

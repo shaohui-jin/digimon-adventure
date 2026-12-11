@@ -1,0 +1,56 @@
+{
+  "title": "Fros Velgrmon",
+  "from": [
+    {
+      "name": "Astamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Blizzarmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Crescemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Crys Paledramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Daipenmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Frozomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mammon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Nanomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Panjyamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Panjyamon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": []
+}

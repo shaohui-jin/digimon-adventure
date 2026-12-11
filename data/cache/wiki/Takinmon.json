@@ -1,0 +1,32 @@
+{
+  "title": "Takinmon",
+  "from": [
+    {
+      "name": "Mococomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Hakubamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kinkakumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lianpumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Turuiemon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

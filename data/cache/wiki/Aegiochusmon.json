@@ -1,0 +1,16 @@
+{
+  "title": "Aegiochusmon",
+  "from": [],
+  "to": [
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Jupitermon",
+      "nc": true,
+      "label": ""
+    }
+  ]
+}

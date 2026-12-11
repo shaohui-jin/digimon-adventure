@@ -1,0 +1,27 @@
+{
+  "title": "Bowmon",
+  "from": [
+    {
+      "name": "Fusamon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "BEMmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Herissmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Loogamon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Titamon + Skull Baluchimon",
+  "from": [
+    {
+      "name": "Skull Baluchimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Titamon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": []
+}

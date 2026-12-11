@@ -1,0 +1,37 @@
+{
+  "title": "Shishimamon",
+  "from": [
+    {
+      "name": "Peckmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Siesamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tenkomon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Amaterasumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ariemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Zanbamon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

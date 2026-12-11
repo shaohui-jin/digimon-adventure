@@ -1,0 +1,26 @@
+{
+  "title": "Brigadramon",
+  "from": [
+    {
+      "name": "Cargodramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hisyaryumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megadramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Tankdramon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": []
+}

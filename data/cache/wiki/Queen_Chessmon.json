@@ -1,0 +1,41 @@
+{
+  "title": "Queen Chessmon",
+  "from": [
+    {
+      "name": "Andiramon (Deva)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Bishop Chessmon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Bishop Chessmon (White)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Crescemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Cyberdramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mach Gaogamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rook Chessmon (Black)",
+      "nc": true,
+      "label": ""
+    }
+  ],
+  "to": []
+}

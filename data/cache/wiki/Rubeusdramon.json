@@ -1,0 +1,17 @@
+{
+  "title": "Rubeusdramon",
+  "from": [
+    {
+      "name": "Reptilimon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

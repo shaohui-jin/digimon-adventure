@@ -1,0 +1,72 @@
+{
+  "title": "Rook Chessmon (Black)",
+  "from": [
+    {
+      "name": "Golemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Knight Chessmon (Black)",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Knight Chessmon (White)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mechanorimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Pawn Chessmon (Black)",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Ancient Troiamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Black Saint Galgomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Hi Andromon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Jumbo Gamemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "King Chessmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Queen Chessmon",
+      "nc": true,
+      "label": ""
+    }
+  ]
+}

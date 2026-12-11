@@ -1,0 +1,17 @@
+{
+  "title": "Arresterdramon: Superior Mode",
+  "from": [
+    {
+      "name": "Arresterdramon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Arresterdramon: Superior Mode (Brave Snatcher)",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

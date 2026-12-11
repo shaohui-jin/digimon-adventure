@@ -1,0 +1,21 @@
+{
+  "title": "Cernumon",
+  "from": [
+    {
+      "name": "Griffomon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Hydramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Pinochimon",
+      "nc": true,
+      "label": "jogress"
+    }
+  ],
+  "to": []
+}

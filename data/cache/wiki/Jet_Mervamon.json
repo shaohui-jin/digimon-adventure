@@ -1,0 +1,27 @@
+{
+  "title": "Jet Mervamon",
+  "from": [
+    {
+      "name": "Beelzebumon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "DigiXros",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Minervamon",
+      "nc": true,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Shoutmon X7: Superior Mode",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

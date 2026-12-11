@@ -1,0 +1,17 @@
+{
+  "title": "Fluffymon",
+  "from": [
+    {
+      "name": "Yolkmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Pteromon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

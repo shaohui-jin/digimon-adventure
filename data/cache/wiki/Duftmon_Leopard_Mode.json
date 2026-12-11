@@ -1,0 +1,52 @@
+{
+  "title": "Duftmon: Leopard Mode",
+  "from": [
+    {
+      "name": "Duftmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Duftmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Garurumon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Were Garurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Were Garurumon (Black)",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Duftmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Duftmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Imperialdramon: Paladin Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "JESmon GX",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

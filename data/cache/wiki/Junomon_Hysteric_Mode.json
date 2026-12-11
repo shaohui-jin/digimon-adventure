@@ -1,0 +1,22 @@
+{
+  "title": "Junomon: Hysteric Mode",
+  "from": [
+    {
+      "name": "Junomon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Lilithmon",
+      "nc": true,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Junomon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

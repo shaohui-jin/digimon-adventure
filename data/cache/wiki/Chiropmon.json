@@ -1,0 +1,21 @@
+{
+  "title": "Chiropmon",
+  "from": [],
+  "to": [
+    {
+      "name": "Night Chiropmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nosferamon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Scourge Chiropmon",
+      "nc": false,
+      "label": "warp"
+    }
+  ]
+}

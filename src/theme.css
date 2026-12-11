@@ -1,0 +1,39 @@
+/* 图鉴视觉令牌。表面、文字、间距集中在这里，组件只引用变量。 */
+
+:root {
+  color-scheme: dark;
+
+  --dx-fs-micro: 10px;
+  --dx-fs-meta: 11px;
+  --dx-fs-body: 12px;
+  --dx-fs-title: 13px;
+  --dx-fs-page: 16px;
+  --dx-control: 28px;
+
+  --dx-s1: 4px;
+  --dx-s2: 8px;
+  --dx-s3: 12px;
+  --dx-s4: 16px;
+
+  --dx-r-tag: 4px;
+  --dx-r: 6px;
+
+  --dx-page: #10141c;
+  --dx-card: #161c28;
+  --dx-overlay: #1c2433;
+  --dx-line: #2c3444;
+  --dx-line-strong: #3a465c;
+  --dx-btn-hover: #232c3b;
+
+  --dx-text: #e7edf7;
+  --dx-text-2: #a4b0c2;
+  --dx-text-3: #7c8698;
+
+  --dx-accent: #f0b429;
+  --dx-accent-text: #f6d27a;
+  --dx-accent-weak: rgba(240, 180, 41, 0.14);
+  --dx-accent-ink: #2a2108;
+  --dx-ok: #7dcea0;
+
+  --dx-font: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+}

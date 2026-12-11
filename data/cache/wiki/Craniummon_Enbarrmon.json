@@ -1,0 +1,16 @@
+{
+  "title": "Craniummon + Enbarrmon",
+  "from": [
+    {
+      "name": "Craniummon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Enbarrmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": []
+}

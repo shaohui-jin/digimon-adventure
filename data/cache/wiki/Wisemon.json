@@ -1,0 +1,142 @@
+{
+  "title": "Wisemon",
+  "from": [
+    {
+      "name": "Blade Kuwagamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Blitzmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Clockmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Darcmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Fla Wizarmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mercuremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Revolmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sorcerimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Thunderballmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Witchmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wizarmon",
+      "nc": true,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Ancient Beatmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ancient Wisemon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Beelzebumon (2010 Anime Version)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Belphemon: Sleep Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Chaos Dukemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Demon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Duftmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Grandis Kuwagamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Jijimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Knightmon Wise Sword Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Medieval Dukemon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Mervamon Wide Hi-Vision Sword",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Murmukusmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Piemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tactimon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Venom Vamdemon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

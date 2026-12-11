@@ -1,0 +1,77 @@
+{
+  "title": "Beelzebumon X",
+  "from": [
+    {
+      "name": "Beel Starmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Beelzebumon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Beelzebumon (2010 Anime Version)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Death Meramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Impmon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Lucemon: Falldown Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Matadrmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Tyranomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Raihimon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Beelzebumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Beelzebumon: Blast Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Diablomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ogudomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ogudomon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

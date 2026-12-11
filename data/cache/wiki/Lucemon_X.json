@@ -1,0 +1,57 @@
+{
+  "title": "Lucemon X",
+  "from": [
+    {
+      "name": "Barbamon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Chaosdramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dark Knightmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Leviamon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Lucemon: Falldown Mode",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Lucemon: Larva",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lucemon: Satan Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Prince Mamemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Ogudomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ogudomon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "title": "Moon Millenniumon",
+  "from": [
+    {
+      "name": "Chimairamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Devitamamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Grand Dracumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Metal Greymon (Virus)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Millenniumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mugendramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shademon (Nene Ver.)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vamdemon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Millenniumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Zeed Millenniumon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

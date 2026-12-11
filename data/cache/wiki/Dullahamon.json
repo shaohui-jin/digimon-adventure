@@ -1,0 +1,16 @@
+{
+  "title": "Dullahamon",
+  "from": [
+    {
+      "name": "Fantomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Necromon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": []
+}

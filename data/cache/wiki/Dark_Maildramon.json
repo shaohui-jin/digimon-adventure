@@ -1,0 +1,27 @@
+{
+  "title": "Dark Maildramon",
+  "from": [
+    {
+      "name": "Maildramon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Dark Knightmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Knightmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mugendramon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

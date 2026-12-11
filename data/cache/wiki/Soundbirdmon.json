@@ -1,0 +1,16 @@
+{
+  "title": "Soundbirdmon",
+  "from": [],
+  "to": [
+    {
+      "name": "Deathmon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Eyesmon: Scatter Mode",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

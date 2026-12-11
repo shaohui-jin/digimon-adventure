@@ -1,0 +1,96 @@
+{
+  "title": "Shakamon",
+  "from": [
+    {
+      "name": "Angewomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cho·Hakkaimon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "DigiXros",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dijiangmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dominimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Erlangmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gokuwmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Holy Angemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Jougamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nezhamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sagomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sanzomon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Seiten Gokuwmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shagaramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shawujinmon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Takutoumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tengumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Xiangpengmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": []
+}

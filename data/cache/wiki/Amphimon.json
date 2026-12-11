@@ -1,0 +1,21 @@
+{
+  "title": "Amphimon",
+  "from": [
+    {
+      "name": "Thetismon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Toropiamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zudomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": []
+}

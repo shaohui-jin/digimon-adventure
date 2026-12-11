@@ -1,0 +1,107 @@
+{
+  "title": "Arbormon",
+  "from": [
+    {
+      "name": "Alraumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Armadimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dokunemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Himi Tomoki",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mushmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Petaldramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pomumon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Ancient Troiamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Jet Silphymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Jyureimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Magna Garurumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mugendramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nanomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Peacockmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Petaldramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shutumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Vikaralamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vritramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Zamielmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zeke Greymon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

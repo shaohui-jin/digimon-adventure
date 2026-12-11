@@ -1,0 +1,17 @@
+{
+  "title": "Gizmon: XT",
+  "from": [
+    {
+      "name": "Gizmon: AT",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

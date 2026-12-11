@@ -1,0 +1,37 @@
+{
+  "title": "Hououmon X",
+  "from": [
+    {
+      "name": "Cyberdramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Garudamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hououmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Jazarichmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Dynasmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lord Knightmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Polar Bearmon",
+  "from": [
+    {
+      "name": "Yukidarumon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Skadimon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

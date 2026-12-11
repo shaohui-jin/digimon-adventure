@@ -1,0 +1,112 @@
+{
+  "title": "Locomon",
+  "from": [
+    {
+      "name": "Ballistamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Blimpmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Eosmon (Adult)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Guardromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Komondomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Machmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mail Birdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mechanorimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Minotaurmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Raremon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Sandiramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Strikedramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tankmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "XV-mon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Ancient Wisemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Eosmon (Ultimate)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Grand Locomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Heavy Leomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Hi Andromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mugendramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Zeke Greymon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

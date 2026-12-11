@@ -1,0 +1,247 @@
+{
+  "title": "Master Tyranomon",
+  "from": [
+    {
+      "name": "Birdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cyclomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dark Tyranomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dodomon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "DORUgamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Elephamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Flymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Greymon: \"G\" Erosion Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Lavorvomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Meramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Snatchmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Strikedramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Tuskmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tyranomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wendimon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Agumon -Yuki no Kizuna-",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ancient Greymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ancient Volcamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Digimon Pendulum COLOR Godzilla Edition",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Black War Greymon: \"G\" Erosion Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Cannondramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Chaosdramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Chaosdramon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dinomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Examon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gaioumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Goddramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon (2010 Anime Version)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Digimon Pendulum COLOR Godzilla Edition",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Digimon Pendulum COLOR Godzilla Edition",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Marsmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Digimon Pendulum COLOR Godzilla Edition",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Metal Garurumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Metal Tyranomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omegamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omegamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omegamon: Merciful Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ragnamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rust Tyranomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shine Greymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Skull Mammon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Volcanicdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "War Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "War Greymon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "War Greymon: \"G\" Erosion Mode",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "title": "Xingtianmon",
+  "from": [
+    {
+      "name": "Gawappamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ginkakumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Lianpumon",
+      "nc": true,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Dijiangmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Seiten Gokuwmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Takutoumon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

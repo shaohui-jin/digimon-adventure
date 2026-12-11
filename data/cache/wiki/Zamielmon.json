@@ -1,0 +1,47 @@
+{
+  "title": "Zamielmon",
+  "from": [
+    {
+      "name": "Arbormon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cockatrimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Fairimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Zassoumon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Ancient Irismon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ancient Troiamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lord Knightmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lotusmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "title": "King Chessmon",
+  "from": [
+    {
+      "name": "Bishop Chessmon (White)",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Mamemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Rize Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rook Chessmon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rook Chessmon (White)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tonosama Gekomon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": []
+}

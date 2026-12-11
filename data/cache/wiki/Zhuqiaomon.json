@@ -1,0 +1,122 @@
+{
+  "title": "Zhuqiaomon",
+  "from": [
+    {
+      "name": "Birdramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Cerberumon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Chimairamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Chronomon: Holy Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Delumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Garudamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Garudamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Grappu Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hippogriffomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hououmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Indaramon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Mihiramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pajiramon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Sandiramon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Shine Greymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Silphymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Toropiamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Valkyrimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Were Garurumon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Yatagaramon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Beelzebumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Hououmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Huanglongmon",
+      "nc": true,
+      "label": ""
+    }
+  ]
+}

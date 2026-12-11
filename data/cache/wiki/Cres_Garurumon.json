@@ -1,0 +1,97 @@
+{
+  "title": "Cres Garurumon",
+  "from": [
+    {
+      "name": "Big Mamemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gabumon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Gabumon (Black)",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Garurumon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Garurumon (Black)",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Mamemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Orochimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Parrotmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Valvemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Waru Seadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Were Garurumon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Were Garurumon (Black)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Were Garurumon: Sagittarius Mode",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Omegamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Omegamon Alter-B",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Omegamon Alter-S",
+      "nc": true,
+      "label": ""
+    }
+  ]
+}

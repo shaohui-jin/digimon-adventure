@@ -1,0 +1,117 @@
+{
+  "title": "Omegamon Alter-B",
+  "from": [
+    {
+      "name": "Ancient Garurumon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Ancient Greymon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Arresterdramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Black War Greymon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Blitz Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Chaos Dukemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Cres Garurumon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Gaioumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gran Kuwagamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Kuzuhamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mastemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Metal Etemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Metal Seadramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Omega Shoutmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Omegamon Alter-S",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omegamon Zwart Defeat",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rust Tyranomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Titamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Venom Vamdemon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Omegamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omegamon Alter-S",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omegamon: Merciful Mode",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

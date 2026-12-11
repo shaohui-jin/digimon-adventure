@@ -1,0 +1,26 @@
+{
+  "title": "Bearcatmon",
+  "from": [
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pristimon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wolvermon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": []
+}

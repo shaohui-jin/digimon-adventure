@@ -1,0 +1,47 @@
+{
+  "title": "Kaduchimon",
+  "from": [
+    {
+      "name": "Climbmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Divemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Omega Shoutmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pistmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shootmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Tempomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Yatagaramon (2006 Anime Version)",
+      "nc": true,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Fenriloogamon: Takemikazuchi",
+      "nc": true,
+      "label": "jogress"
+    }
+  ]
+}

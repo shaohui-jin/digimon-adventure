@@ -1,0 +1,32 @@
+{
+  "title": "Manekimon",
+  "from": [
+    {
+      "name": "Gasamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hanimon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Darumamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sekkamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Yatagaramon (2006 Anime Version)",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

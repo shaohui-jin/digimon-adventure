@@ -1,0 +1,87 @@
+{
+  "title": "Kaus Gammamon",
+  "from": [
+    {
+      "name": "Betel Gammamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gabumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gammamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Koemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Bombermon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Brachimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Canoweissmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Fumamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ghilliedhumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Regulusmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Were Garurumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Wezen Gammamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zanmetsumon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

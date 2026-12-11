@@ -1,0 +1,27 @@
+{
+  "title": "Sekkamon",
+  "from": [
+    {
+      "name": "Manekimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shellmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Ariemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ryugumon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Abbadomon Core",
+  "from": [
+    {
+      "name": "Abbadomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Negamon (Evolved Form)",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": []
+}

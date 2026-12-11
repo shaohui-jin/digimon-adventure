@@ -1,0 +1,36 @@
+{
+  "title": "Manbomon",
+  "from": [],
+  "to": [
+    {
+      "name": "Giromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hangyomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mantaraymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mega Seadramon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Rize Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Thetismon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

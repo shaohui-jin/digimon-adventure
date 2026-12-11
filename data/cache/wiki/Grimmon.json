@@ -1,0 +1,17 @@
+{
+  "title": "Grimmon",
+  "from": [
+    {
+      "name": "Digimon Story: Sunburst",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Chaos Grimmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

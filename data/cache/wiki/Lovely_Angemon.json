@@ -1,0 +1,16 @@
+{
+  "title": "Lovely Angemon",
+  "from": [
+    {
+      "name": "Angewomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Plotmon",
+      "nc": false,
+      "label": "warp"
+    }
+  ],
+  "to": []
+}

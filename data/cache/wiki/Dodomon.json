@@ -1,0 +1,37 @@
+{
+  "title": "Dodomon",
+  "from": [
+    {
+      "name": "Digitama",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Dorimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gaomon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Master Tyranomon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Megalo Growmon (Orange)",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Wanyamon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

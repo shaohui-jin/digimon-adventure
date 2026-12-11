@@ -1,0 +1,51 @@
+{
+  "title": "Bloom Lordmon",
+  "from": [
+    {
+      "name": "Ajatarmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Archnemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Blossomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Jewelbeemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lilimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lord Knightmon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Piccolomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rafflesimon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Toropiamon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": []
+}

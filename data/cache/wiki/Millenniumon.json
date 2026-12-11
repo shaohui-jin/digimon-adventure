@@ -1,0 +1,52 @@
+{
+  "title": "Millenniumon",
+  "from": [
+    {
+      "name": "Chimairamon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "DigiXros",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Megadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Moon Millenniumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mugendramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Skull Greymon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Death-X-mon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Moon Millenniumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zeed Millenniumon",
+      "nc": true,
+      "label": ""
+    }
+  ]
+}

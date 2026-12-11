@@ -1,0 +1,32 @@
+{
+  "title": "Gurimon",
+  "from": [
+    {
+      "name": "Curimon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Bokomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gammamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Koemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sistermon Blanc (Awakened)",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Mitamamon",
+  "from": [
+    {
+      "name": "Hououmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Kudamon (2006 Anime Version)",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Kyukimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Marin Angemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Tyilinmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": []
+}

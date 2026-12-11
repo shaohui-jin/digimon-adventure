@@ -1,0 +1,77 @@
+{
+  "title": "Piranimon",
+  "from": [
+    {
+      "name": "Ankylomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Hookmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Karatuki Numemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Octmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Seadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shellmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Submarimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Tobiumon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Ancient Mermaimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Leviamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Seadramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Neptunemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Plesiomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Regalecusmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

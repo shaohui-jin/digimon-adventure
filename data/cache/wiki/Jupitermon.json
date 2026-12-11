@@ -1,0 +1,52 @@
+{
+  "title": "Jupitermon",
+  "from": [
+    {
+      "name": "Aegiochusmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Aegiochusmon: Blue‎",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Aegiochusmon: Dark‎",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Aegiochusmon: Green‎",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Aegiochusmon: Holy‎",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Aegiomon‎",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Holy Angemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Holy Angemon: Priest Mode",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Jupitermon: Wrath Mode",
+      "nc": true,
+      "label": ""
+    }
+  ]
+}

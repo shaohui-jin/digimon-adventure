@@ -1,0 +1,17 @@
+{
+  "title": "Mockingbirdmon",
+  "from": [
+    {
+      "name": "Mulemon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Metatromon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

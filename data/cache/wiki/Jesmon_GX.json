@@ -1,0 +1,26 @@
+{
+  "title": "Jesmon GX",
+  "from": [
+    {
+      "name": "Gankoomon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Gankoomon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "JESmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "JESmon (X-Antibody)",
+      "nc": true,
+      "label": "jogress"
+    }
+  ],
+  "to": []
+}

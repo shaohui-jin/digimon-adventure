@@ -1,0 +1,87 @@
+{
+  "title": "Lotusmon",
+  "from": [
+    {
+      "name": "Archnemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Blossomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Floramon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Jet Silphymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kabukimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Lady Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lilamon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Lilimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Peacockmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Petaldramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pumpmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shurimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shutumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Zamielmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Queenbeemon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Rafflesimon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Vortexdramon",
+  "from": [
+    {
+      "name": "Grand Galemon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Zephagamon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

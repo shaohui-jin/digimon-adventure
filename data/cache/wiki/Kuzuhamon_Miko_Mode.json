@@ -1,0 +1,52 @@
+{
+  "title": "Kuzuhamon: Miko Mode",
+  "from": [
+    {
+      "name": "Caturamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Doumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Indaramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kumbhiramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Kuzuhamon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Ravmon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Taomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vikaralamon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Kuzuhamon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

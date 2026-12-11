@@ -1,0 +1,62 @@
+{
+  "title": "Butenmon",
+  "from": [
+    {
+      "name": "Birdramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Buraimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cockatrimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ginryumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Musyamon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Chronomon: Destroy Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Chronomon: Holy Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gaioumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Griffomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hououmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Sleipmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

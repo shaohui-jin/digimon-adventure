@@ -1,0 +1,57 @@
+{
+  "title": "Calamaramon",
+  "from": [
+    {
+      "name": "Dobermon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ebidramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Orimoto Izumi",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Wolfmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Ancient Garurumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ancient Mermaimon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Magna Garurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ranamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shagaramon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Vritramon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

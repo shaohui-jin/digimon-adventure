@@ -1,0 +1,17 @@
+{
+  "title": "Tomorimon",
+  "from": [
+    {
+      "name": "Digitama",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Onibimon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

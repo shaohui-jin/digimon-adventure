@@ -1,0 +1,87 @@
+{
+  "title": "Shoutmon (King Ver.)",
+  "from": [
+    {
+      "name": "DigiXros",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Omega Shoutmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X2",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X3",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X3GM",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X3SD",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X4",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X4B",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X4K",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X4S",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X5",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X5B",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X5S",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Xros Up Shoutmon (Chibi Kamemon)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Xros Up Shoutmon (Pinochimon)",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

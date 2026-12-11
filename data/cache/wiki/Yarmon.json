@@ -1,0 +1,77 @@
+{
+  "title": "Yarmon",
+  "from": [
+    {
+      "name": "Digitama",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Keemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mokumon",
+      "nc": true,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Agumon (Black) (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "DORUmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Duskmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gomamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Herissmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Impmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Impmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Keramon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Kokuwamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Otamamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Plotmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

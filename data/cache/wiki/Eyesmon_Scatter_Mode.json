@@ -1,0 +1,27 @@
+{
+  "title": "Eyesmon: Scatter Mode",
+  "from": [
+    {
+      "name": "Digitama",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Soundbirdmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Eyesmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

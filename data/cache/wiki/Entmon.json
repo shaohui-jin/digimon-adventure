@@ -1,0 +1,42 @@
+{
+  "title": "Entmon",
+  "from": [
+    {
+      "name": "Cockatrimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Parasaurmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Petermon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Vegimon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Ancient Troiamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ornismon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Xuanwumon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

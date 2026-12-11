@@ -1,0 +1,22 @@
+{
+  "title": "Apollomon: Whispered",
+  "from": [
+    {
+      "name": "Apollomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Grappu Leomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Apollomon Darkness Mode",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Armamon",
+  "from": [
+    {
+      "name": "Arresterdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omega Shoutmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zeke Greymon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Armamon: Burst Mode",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Kakkinmon",
+  "from": [
+    {
+      "name": "Cotsucomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Espimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ludomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Spadamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zubamon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

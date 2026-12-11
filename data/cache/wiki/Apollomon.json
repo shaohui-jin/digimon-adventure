@@ -1,0 +1,52 @@
+{
+  "title": "Apollomon",
+  "from": [
+    {
+      "name": "Agnimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Coronamon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Fladramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Flaremon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Grappu Leomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lynxmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Volcamon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Jupitermon: Wrath Mode",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Shine Greymon: Burst Mode",
+      "nc": true,
+      "label": "jogress"
+    }
+  ]
+}

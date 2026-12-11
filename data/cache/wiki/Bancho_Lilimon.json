@@ -1,0 +1,27 @@
+{
+  "title": "Bancho Lilimon",
+  "from": [
+    {
+      "name": "Eosmon (Perfect)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lilamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lilimon",
+      "nc": true,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Holydramon (X-Antibody)",
+      "nc": true,
+      "label": "jogress"
+    }
+  ]
+}

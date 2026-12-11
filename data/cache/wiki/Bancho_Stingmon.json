@@ -1,0 +1,77 @@
+{
+  "title": "Bancho Stingmon",
+  "from": [
+    {
+      "name": "Atlur Kabuterimon (Red)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dinobeemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Jewelbeemon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Kongoumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kunemon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Okuwamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Paildramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Pucchiemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Pucchiemon (Green)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Stingmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Grandis Kuwagamon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Imperialdramon: Fighter Mode (Black)",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Queenbeemon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Tyrant Kabuterimon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

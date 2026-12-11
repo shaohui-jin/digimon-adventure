@@ -1,0 +1,67 @@
+{
+  "title": "Plutomon",
+  "from": [
+    {
+      "name": "Astamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cerberumon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Cerberumon: Werewolf Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Digitamamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hippogriffomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Labramon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Lamortmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Matadrmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Oleamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Were Garurumon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Plutomon (Fusion)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Zombie Plutomon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

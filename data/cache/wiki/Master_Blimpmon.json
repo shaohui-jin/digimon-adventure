@@ -1,0 +1,27 @@
+{
+  "title": "Master Blimpmon",
+  "from": [
+    {
+      "name": "Blimpmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Guardromon (Gold)",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Grand Locomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gundramon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

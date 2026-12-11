@@ -1,0 +1,22 @@
+{
+  "title": "Leafmon",
+  "from": [
+    {
+      "name": "Digitama",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Kodokugumon Baby",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Minomon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

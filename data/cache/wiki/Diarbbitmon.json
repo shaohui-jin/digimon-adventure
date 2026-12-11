@@ -1,0 +1,21 @@
+{
+  "title": "Diarbbitmon",
+  "from": [
+    {
+      "name": "Bastemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cerberumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lamortmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": []
+}

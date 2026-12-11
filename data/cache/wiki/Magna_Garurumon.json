@@ -1,0 +1,122 @@
+{
+  "title": "Magna Garurumon",
+  "from": [
+    {
+      "name": "Beowolfmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Calamaramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Garummon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Kanbara Takuya",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Kimura Kouichi",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mach Gaogamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Magna Garurumon (Detached)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Magnamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Magnamon (X-Antibody)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Metal Mamemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Minamoto Kouji",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rapidmon Perfect",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shibayama Junpei",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Sirenmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Spirit of Magna Garurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Splashmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Were Garurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wolfmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Magna Garurumon (Detached)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omegamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Susanoomon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Vritramon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Raguelmon",
+  "from": [
+    {
+      "name": "Meicoomon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Meicrackmon: Vicious Mode",
+      "nc": true,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Ordinemon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

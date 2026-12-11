@@ -1,0 +1,62 @@
+{
+  "title": "Eosmon (Perfect)",
+  "from": [
+    {
+      "name": "Eosmon (Adult)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hudiemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Komondomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Raremon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Sunflowmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Ancient Wisemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Bancho Lilimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Eosmon (Ultimate)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Grand Locomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Justimon: Blitz Arm",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Tiger Vespamon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

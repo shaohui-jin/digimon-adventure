@@ -1,0 +1,42 @@
+{
+  "title": "Darumamon",
+  "from": [
+    {
+      "name": "Kokeshimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Manekimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Siesamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Tenkomon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Amaterasumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ariemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zanbamon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

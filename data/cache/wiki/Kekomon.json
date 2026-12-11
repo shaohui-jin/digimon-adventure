@@ -1,0 +1,17 @@
+{
+  "title": "Kekomon",
+  "from": [
+    {
+      "name": "Sapotama",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Kekkomon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Bombermon",
+  "from": [
+    {
+      "name": "Betel Gammamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gulus Gammamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kaus Gammamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wezen Gammamon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Kuzuhamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Siriusmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Spinomon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

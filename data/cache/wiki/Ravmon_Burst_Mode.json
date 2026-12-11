@@ -1,0 +1,41 @@
+{
+  "title": "Ravmon: Burst Mode",
+  "from": [
+    {
+      "name": "Falcomon (2006 Anime Version)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Peckmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ravmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Slash Angemon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Valdurmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Valkyrimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Yatagaramon (2006 Anime Version)",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": []
+}

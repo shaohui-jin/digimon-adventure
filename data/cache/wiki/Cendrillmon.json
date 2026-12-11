@@ -1,0 +1,27 @@
+{
+  "title": "Cendrillmon",
+  "from": [
+    {
+      "name": "Ancient Mermaimon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Chaperomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lilithmon",
+      "nc": true,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Nyabootmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

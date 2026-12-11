@@ -1,0 +1,26 @@
+{
+  "title": "Deckerdramon",
+  "from": [],
+  "to": [
+    {
+      "name": "Deckerdramon Float Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Decker Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mugendramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X7: Superior Mode",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

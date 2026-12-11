@@ -1,0 +1,16 @@
+{
+  "title": "Skull Knightmon: Cavalier Mode",
+  "from": [],
+  "to": [
+    {
+      "name": "Knightmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Skull Knightmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

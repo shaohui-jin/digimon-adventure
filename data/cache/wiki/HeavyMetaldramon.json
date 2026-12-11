@@ -1,0 +1,22 @@
+{
+  "title": "HeavyMetaldramon",
+  "from": [
+    {
+      "name": "Impmon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Loudmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

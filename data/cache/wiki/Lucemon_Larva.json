@@ -1,0 +1,22 @@
+{
+  "title": "Lucemon: Larva",
+  "from": [
+    {
+      "name": "Lucemon: Falldown Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lucemon: Satan Mode",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Lucemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

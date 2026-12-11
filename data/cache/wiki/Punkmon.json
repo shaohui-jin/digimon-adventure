@@ -1,0 +1,22 @@
+{
+  "title": "Punkmon",
+  "from": [
+    {
+      "name": "Impmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Loudmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

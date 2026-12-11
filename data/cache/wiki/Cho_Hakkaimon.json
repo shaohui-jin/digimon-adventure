@@ -1,0 +1,127 @@
+{
+  "title": "Cho·Hakkaimon",
+  "from": [
+    {
+      "name": "Damemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "DigiXros",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Growmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hakubamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Kinkakumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Opossummon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sistermon Ciel",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tobucatmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Turuiemon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Beel Starmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Belial Vamdemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Craniummon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dijiangmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gokuwmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Jougamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Metal Garurumon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nezhamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Platinum Numemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sagomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sanzomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Seiten Gokuwmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shagaramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shakamon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Skull Mammon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "title": "Tialudomon",
+  "from": [
+    {
+      "name": "Gabumon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Ludomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Digitamamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Manticoremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Piccolomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Raiji Ludomon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Rare Raremon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

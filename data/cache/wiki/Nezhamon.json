@@ -1,0 +1,47 @@
+{
+  "title": "Nezhamon",
+  "from": [
+    {
+      "name": "Beelzebumon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Cho·Hakkaimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gokuwmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Pandamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sanzomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Vulcanusmon",
+      "nc": true,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Nezhamon: Crimson Mode",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Shakamon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

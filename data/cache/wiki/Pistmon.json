@@ -1,0 +1,42 @@
+{
+  "title": "Pistmon",
+  "from": [
+    {
+      "name": "Bulkmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Exermon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Runnermon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Achillesmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kazuchimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shivamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shroudmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

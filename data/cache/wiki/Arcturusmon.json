@@ -1,0 +1,52 @@
+{
+  "title": "Arcturusmon",
+  "from": [
+    {
+      "name": "Canoweissmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Metal Greymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Metal Greymon (Virus)",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Metal Mamemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Regulusmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vamdemon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Proximamon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Ragnamon",
+      "nc": true,
+      "label": ""
+    }
+  ]
+}

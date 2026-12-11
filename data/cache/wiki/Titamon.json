@@ -1,0 +1,52 @@
+{
+  "title": "Titamon",
+  "from": [
+    {
+      "name": "Cyberdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dark Superstarmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Digitamamon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Skull Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zudomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Belphemon: Rage Mode",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Berserk Titamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omegamon Alter-B",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Titamon + Skull Baluchimon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

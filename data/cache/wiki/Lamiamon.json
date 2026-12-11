@@ -1,0 +1,42 @@
+{
+  "title": "Lamiamon",
+  "from": [
+    {
+      "name": "Dimetromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Elizamon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Medusamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Styracomon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

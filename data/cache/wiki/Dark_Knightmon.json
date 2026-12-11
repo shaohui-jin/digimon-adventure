@@ -1,0 +1,122 @@
+{
+  "title": "Dark Knightmon",
+  "from": [
+    {
+      "name": "Deadly Axemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "DigiXros",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Porcupamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shadramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Skull Knightmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Skull Knightmon (Blue)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Skull Knightmon (Red)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Skull Knightmon:  Big Axe Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Skull Knightmon:  Cavalier Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tailmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Troopmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Beelzebumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Belphemon: Rage Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dark Knightmon (Duskmon)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Dark Knightmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Darkness Bagramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Darkness Bagramon (Dark Knightmon)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Grey Knightsmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Lord Knightmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mega Dark Knightmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Muso Knightmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X3SD",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Super Dark Knightmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

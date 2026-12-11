@@ -1,0 +1,52 @@
+{
+  "title": "Zeed Millenniumon",
+  "from": [
+    {
+      "name": "Chaosdramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Chimairamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Cyberdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dark Knightmon (Lilithmon)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gulfmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Millenniumon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Moon Millenniumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mugendramon",
+      "nc": true,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Cyberdramon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

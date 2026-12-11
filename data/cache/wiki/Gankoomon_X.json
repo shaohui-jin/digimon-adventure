@@ -1,0 +1,37 @@
+{
+  "title": "Gankoomon X",
+  "from": [
+    {
+      "name": "EBEmon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Gankoomon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Hexeblaumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Justimon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Imperialdramon: Paladin Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "JESmon GX",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

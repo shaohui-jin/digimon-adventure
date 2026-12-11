@@ -1,0 +1,27 @@
+{
+  "title": "Gekkomon",
+  "from": [
+    {
+      "name": "Kekkomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Arma Lizamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Atratusmon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Monarch Lizamon",
+      "nc": false,
+      "label": "warp"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Taowumon",
+  "from": [
+    {
+      "name": "Skull Mammon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Suijinmon",
+      "nc": true,
+      "label": "jogress"
+    }
+  ],
+  "to": []
+}

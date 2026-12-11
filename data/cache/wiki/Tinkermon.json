@@ -1,0 +1,52 @@
+{
+  "title": "Tinkermon",
+  "from": [
+    {
+      "name": "Nyaromon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Poromon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tanemon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Cockatrimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Fairimon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Parasaurmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Petermon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vegimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zassoumon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

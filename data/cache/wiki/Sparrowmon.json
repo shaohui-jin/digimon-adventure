@@ -1,0 +1,51 @@
+{
+  "title": "Sparrowmon",
+  "from": [],
+  "to": [
+    {
+      "name": "Jet Mervamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Raptor Sparrowmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon + Jet Sparrow",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X10",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X5",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X5B",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X5S",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Sparrowmon AB",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Xros Up Arresterdramon (Sparrowmon)",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

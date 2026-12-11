@@ -1,0 +1,16 @@
+{
+  "title": "Bancho Golemon",
+  "from": [
+    {
+      "name": "Golemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Insekimon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": []
+}

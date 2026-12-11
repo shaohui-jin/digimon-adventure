@@ -1,0 +1,16 @@
+{
+  "title": "Proximamon",
+  "from": [
+    {
+      "name": "Arcturusmon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Siriusmon",
+      "nc": true,
+      "label": ""
+    }
+  ],
+  "to": []
+}

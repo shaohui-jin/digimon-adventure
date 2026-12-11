@@ -1,0 +1,41 @@
+{
+  "title": "Agumon -Yuki no Kizuna-",
+  "from": [
+    {
+      "name": "Agumon",
+      "nc": true,
+      "label": "warp"
+    },
+    {
+      "name": "Agumon (2006 Anime Version)",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Agumon (Black)",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Master Tyranomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "War Greymon",
+      "nc": true,
+      "label": ""
+    }
+  ],
+  "to": []
+}

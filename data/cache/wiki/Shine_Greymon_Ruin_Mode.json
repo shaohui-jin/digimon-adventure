@@ -1,0 +1,32 @@
+{
+  "title": "Shine Greymon: Ruin Mode",
+  "from": [
+    {
+      "name": "Cherubimon (Vice)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Darkdramon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Megidramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shine Greymon",
+      "nc": true,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

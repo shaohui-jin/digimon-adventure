@@ -1,0 +1,22 @@
+{
+  "title": "Puyoyomon",
+  "from": [
+    {
+      "name": "Puyomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Jellymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kodokugumon Child",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

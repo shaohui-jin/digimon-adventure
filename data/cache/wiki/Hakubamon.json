@@ -1,0 +1,32 @@
+{
+  "title": "Hakubamon",
+  "from": [
+    {
+      "name": "Kamemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Takinmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Cho·Hakkaimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Huankunmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Sanzomon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

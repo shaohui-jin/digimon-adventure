@@ -1,0 +1,22 @@
+{
+  "title": "Luminamon",
+  "from": [
+    {
+      "name": "Shademon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Luminamon (Nene Ver.)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X7: Superior Mode",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

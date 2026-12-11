@@ -1,0 +1,32 @@
+{
+  "title": "Forgebeemon",
+  "from": [
+    {
+      "name": "Funbeemon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Atlur Kabuterimon (Blue)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Okuwamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mugendramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vespamon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

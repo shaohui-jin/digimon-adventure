@@ -1,0 +1,22 @@
+{
+  "title": "Chamblemon",
+  "from": [
+    {
+      "name": "Kodokugumon Child",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Marin Chimairamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Toropiamon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

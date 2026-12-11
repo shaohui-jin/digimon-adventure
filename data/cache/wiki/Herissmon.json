@@ -1,0 +1,87 @@
+{
+  "title": "Herissmon",
+  "from": [
+    {
+      "name": "Bowmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pusurimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tokomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Yarmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Damemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Filmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kuwagamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Loogarmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Maquinamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Nefertimon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Numemon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rasenmon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Rasenmon: Fury Mode",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Sangloupmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Stiffilmon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Tyranomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

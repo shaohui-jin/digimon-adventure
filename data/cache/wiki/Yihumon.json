@@ -1,0 +1,16 @@
+{
+  "title": "Yihumon",
+  "from": [
+    {
+      "name": "Fujinmon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Saber Leomon",
+      "nc": true,
+      "label": "jogress"
+    }
+  ],
+  "to": []
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Ultimate Chaosmon",
+  "from": [
+    {
+      "name": "Bancho Leomon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Darkdramon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Sleipmon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Valdurmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": []
+}

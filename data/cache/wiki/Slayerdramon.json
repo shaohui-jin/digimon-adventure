@@ -1,0 +1,52 @@
+{
+  "title": "Slayerdramon",
+  "from": [
+    {
+      "name": "Aero V-dramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Groundramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Rize Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Savior Huckmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wingdramon",
+      "nc": true,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Examon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Examon (X-Antibody)",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Ravmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

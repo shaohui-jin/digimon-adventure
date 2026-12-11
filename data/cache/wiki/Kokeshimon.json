@@ -1,0 +1,37 @@
+{
+  "title": "Kokeshimon",
+  "from": [
+    {
+      "name": "Hanimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Wankomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Darumamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Karakurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Marin Bullmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Oboromon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "title": "Pteromon",
+  "from": [
+    {
+      "name": "Digitama",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Fluffymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pyocomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Birdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Galemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Grand Galemon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Togemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "V-dramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zephagamon",
+      "nc": false,
+      "label": "warp"
+    }
+  ]
+}

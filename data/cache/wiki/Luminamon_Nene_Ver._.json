@@ -1,0 +1,52 @@
+{
+  "title": "Luminamon (Nene Ver.)",
+  "from": [
+    {
+      "name": "Amano Nene",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Amano Yuu",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "DigiXros",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Aonuma Kiriha",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Luminamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shademon (Nene Ver.)",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Mugendramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X7: Superior Mode",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

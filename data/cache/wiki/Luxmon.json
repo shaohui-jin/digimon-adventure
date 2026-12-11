@@ -1,0 +1,27 @@
+{
+  "title": "Luxmon",
+  "from": [
+    {
+      "name": "Pyocomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Birdramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pidmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Xiquemon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

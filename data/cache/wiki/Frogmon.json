@@ -1,0 +1,36 @@
+{
+  "title": "Frogmon",
+  "from": [
+    {
+      "name": "Armadimon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Otamamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Otamamon (Red)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Otamamon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shakomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shakomon (X-Antibody)",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": []
+}

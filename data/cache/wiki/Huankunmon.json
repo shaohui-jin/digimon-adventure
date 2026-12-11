@@ -1,0 +1,52 @@
+{
+  "title": "Huankunmon",
+  "from": [
+    {
+      "name": "Gawappamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Hakubamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Kinkakumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Pidmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Xiquemon",
+      "nc": true,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Dijiangmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Ravmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shagaramon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Xiangpengmon",
+      "nc": true,
+      "label": ""
+    }
+  ]
+}

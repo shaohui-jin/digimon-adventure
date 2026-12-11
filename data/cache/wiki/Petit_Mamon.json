@@ -1,0 +1,21 @@
+{
+  "title": "Petit Mamon",
+  "from": [],
+  "to": [
+    {
+      "name": "Devimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Igamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pucchiemon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

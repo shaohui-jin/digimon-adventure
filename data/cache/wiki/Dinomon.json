@@ -1,0 +1,47 @@
+{
+  "title": "Dinomon",
+  "from": [
+    {
+      "name": "Agumon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Atlur Kabuterimon (Blue)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Master Tyranomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Greymon (Virus): \"G\" Erosion Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Metal Greymon: \"G\" Erosion Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Were Garurumon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Tactimon",
+  "from": [
+    {
+      "name": "DigiXros",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Vajramon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Wisemon",
+      "nc": true,
+      "label": "jogress"
+    }
+  ],
+  "to": []
+}

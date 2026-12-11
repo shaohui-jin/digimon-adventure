@@ -1,0 +1,26 @@
+{
+  "title": "Parallelmon",
+  "from": [
+    {
+      "name": "Callismon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dagomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Infermon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ulforce V-dramon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": []
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Pristimon",
+  "from": [],
+  "to": [
+    {
+      "name": "Artiomon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Bearcatmon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Wolvermon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

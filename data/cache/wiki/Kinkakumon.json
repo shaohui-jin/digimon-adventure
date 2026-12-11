@@ -1,0 +1,52 @@
+{
+  "title": "Kinkakumon",
+  "from": [
+    {
+      "name": "Fujamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Jellymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Takinmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Cho·Hakkaimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ginkakumon Promote",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gokuwmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Huankunmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Majiramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zudomon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

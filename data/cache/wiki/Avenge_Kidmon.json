@@ -1,0 +1,52 @@
+{
+  "title": "Avenge Kidmon",
+  "from": [
+    {
+      "name": "Beel Starmon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Black Tailmon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Death Meramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Magna Kidmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Mummymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Revolmon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Vademon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

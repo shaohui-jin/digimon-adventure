@@ -1,0 +1,57 @@
+{
+  "title": "Aegiomon",
+  "from": [
+    {
+      "name": "Elecmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Elecmon (Violet)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Aegiochusmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Aegiochusmon: Blue",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Aegiochusmon: Dark",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Aegiochusmon: Green",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Aegiochusmon: Holy",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Jupitermon",
+      "nc": false,
+      "label": "warp"
+    }
+  ]
+}

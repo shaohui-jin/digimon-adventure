@@ -1,0 +1,32 @@
+{
+  "title": "Wankomon",
+  "from": [
+    {
+      "name": "Onibimon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Kokeshimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Musyamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Siesamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tenkomon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

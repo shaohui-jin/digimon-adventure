@@ -1,0 +1,61 @@
+{
+  "title": "Enmamon",
+  "from": [
+    {
+      "name": "Amaterasumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ariemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Beelzebumon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Dijiangmon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Kaguyamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ravmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ryugumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Seiten Gokuwmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Tengumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Yukinamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Zanbamon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": []
+}

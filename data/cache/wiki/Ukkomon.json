@@ -1,0 +1,22 @@
+{
+  "title": "Ukkomon",
+  "from": [
+    {
+      "name": "Digitama",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Poromon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Big Ukkomon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

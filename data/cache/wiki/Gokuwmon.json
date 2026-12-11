@@ -1,0 +1,72 @@
+{
+  "title": "Gokuwmon",
+  "from": [
+    {
+      "name": "DigiXros",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Hanumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kakamon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Kinkakumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Turuiemon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Cho·Hakkaimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Dijiangmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "King Etemon",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Nezhamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Sagomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Sanzomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Seiten Gokuwmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Shakamon",
+      "nc": true,
+      "label": ""
+    }
+  ]
+}

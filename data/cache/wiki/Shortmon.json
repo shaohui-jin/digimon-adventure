@@ -1,0 +1,11 @@
+{
+  "title": "Shortmon",
+  "from": [],
+  "to": [
+    {
+      "name": "Reverse Weddinmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ]
+}

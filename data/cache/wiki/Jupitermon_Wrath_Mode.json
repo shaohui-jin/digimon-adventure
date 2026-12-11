@@ -1,0 +1,11 @@
+{
+  "title": "Jupitermon: Wrath Mode",
+  "from": [
+    {
+      "name": "Apollomon",
+      "nc": true,
+      "label": "jogress"
+    }
+  ],
+  "to": []
+}

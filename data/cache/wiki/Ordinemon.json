@@ -1,0 +1,16 @@
+{
+  "title": "Ordinemon",
+  "from": [
+    {
+      "name": "Ofanimon: Falldown Mode",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Raguelmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": []
+}

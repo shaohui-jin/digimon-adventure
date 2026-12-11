@@ -1,0 +1,287 @@
+{
+  "title": "Shoutmon",
+  "from": [
+    {
+      "name": "Agumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Bibimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Coronamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Gigimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Guilmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Impmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Koromon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Pickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Plotmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Tokomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "V-mon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Agumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Bulkmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Darcmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Don Shoutmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Dorbickmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Galgomon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Geremon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Growmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Guardromon (Gold)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Guilmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Jiji Shoutmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Mimicmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Mugendramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Neo Vamdemon Darkness Mode (Shoutmon)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Numemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Omega Shoutmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pawn Shoutmon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Red V-dramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Reppamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shine Greymon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shonitamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "ShouCutemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon (King Ver.)",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon + Dorulu Cannon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon + Jet Sparrow",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon + Star Sword",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon DX",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon SH",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X2",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X2 (Incomplete X3)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X3",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X3GM",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X3SD",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X4",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X4B",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X4K",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X4S",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X5",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X5B",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X5S",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Shoutmon X7: Superior Mode",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "V-mon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Zubaeagermon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

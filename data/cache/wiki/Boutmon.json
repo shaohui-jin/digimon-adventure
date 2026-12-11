@@ -1,0 +1,62 @@
+{
+  "title": "Boutmon",
+  "from": [
+    {
+      "name": "Bulkmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Exermon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Namakemon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Pulsemon",
+      "nc": false,
+      "label": "warp"
+    },
+    {
+      "name": "Runnermon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon X4",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Thunderballmon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Achillesmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shivamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shoutmon DX",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shroudmon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

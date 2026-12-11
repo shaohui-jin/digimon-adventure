@@ -1,0 +1,32 @@
+{
+  "title": "Fujamon",
+  "from": [
+    {
+      "name": "Mococomon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Gawappamon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ginkakumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Kinkakumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Xiquemon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

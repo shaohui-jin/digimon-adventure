@@ -1,0 +1,21 @@
+{
+  "title": "Erlangmon: Blast Mode",
+  "from": [
+    {
+      "name": "Cherubimon (Virtue)",
+      "nc": true,
+      "label": "jogress"
+    },
+    {
+      "name": "Erlangmon",
+      "nc": true,
+      "label": ""
+    },
+    {
+      "name": "Metal Garurumon",
+      "nc": true,
+      "label": "jogress"
+    }
+  ],
+  "to": []
+}

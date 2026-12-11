@@ -1,0 +1,52 @@
+{
+  "title": "Splashmon",
+  "from": [
+    {
+      "name": "Dobermon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ebidramon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ranamon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Wolfmon",
+      "nc": false,
+      "label": "jogress"
+    }
+  ],
+  "to": [
+    {
+      "name": "Ancient Garurumon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Ancient Mermaimon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Magna Garurumon",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Splashmon Darkness Mode (Drippins)",
+      "nc": false,
+      "label": "jogress"
+    },
+    {
+      "name": "Splashmon Darkness Mode",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

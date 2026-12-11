@@ -1,0 +1,17 @@
+{
+  "title": "Goromon",
+  "from": [
+    {
+      "name": "Sunamon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Sunarizamon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}

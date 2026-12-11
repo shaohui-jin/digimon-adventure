@@ -1,0 +1,57 @@
+{
+  "title": "Runnermon",
+  "from": [
+    {
+      "name": "Elecmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Greymon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pulsemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Scumon",
+      "nc": false,
+      "label": ""
+    }
+  ],
+  "to": [
+    {
+      "name": "Boutmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Climbmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Divemon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Pistmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Shootmon",
+      "nc": false,
+      "label": ""
+    },
+    {
+      "name": "Tempomon",
+      "nc": false,
+      "label": ""
+    }
+  ]
+}
