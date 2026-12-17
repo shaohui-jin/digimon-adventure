@@ -4,6 +4,8 @@
 
 Vue 3 + TypeScript + Vue Flow，纯静态站点，所有数据在构建时就位，运行时不请求任何第三方接口。
 
+![数码兽图鉴](docs/screenshots/main.png)
+
 ## 能做什么
 
 **按名搜索**
